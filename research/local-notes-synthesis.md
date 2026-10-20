@@ -21,6 +21,11 @@ I also inspected selected method/result pages in the three supplied research pap
 
 ## Competition constraints change how these ideas can be used
 
+**Downloaded-harness clarification:** packaged helper files must use the allowed
+extensions, so `.sh` files are rejected even though shell commands can be executed
+through `run_command`. Use `.py` for packaged scripts. The similarity tool resolves
+symbol-name queries against supplied vectors; it is not a free-text query encoder.
+
 The official competition text recovered in this workspace states that every agent/subagent must share one of the four allowed Gemma 4 bases; different roles may use different permitted LoRA adapters. Submission configuration is declarative ADK, with harness tools, `agent_tool` subagents, and skills whose Python/bash scripts run through `run_skill_script` inside the persistent sandbox. Script execution shares filesystem state and consumes the central budget. The evaluation has a 12-hour overall generation/setup limit. These details are supported by the local copies of the [model/harness rules](</C:/Users/Shubhi Dixit/Downloads/kaggle_gemma/tmp/official/text/gemma-4-developer-agent-pages-model-selection,-budget,-and-harness-rules.md>) and [evaluation](</C:/Users/Shubhi Dixit/Downloads/kaggle_gemma/tmp/official/text/gemma-4-developer-agent-pages-evaluation.md>).
 
 The [official data description](</C:/Users/Shubhi Dixit/Downloads/kaggle_gemma/tmp/official/text/gemma-4-developer-agent-pages-data-description.md>) provides 129 development tasks from FastAPI, Rich, Requests and HTTPX, along with call/dependency graphs and 256-dimensional symbol embeddings. About 120 hidden tasks come from private repositories and are divided between public/private leaderboard splits. Therefore, the public tasks are a development resource, **not an untouched benchmark** once used for prompts, training, or model selection.

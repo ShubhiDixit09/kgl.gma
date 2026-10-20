@@ -8,7 +8,7 @@
     "created_utc": "2026-10-20T15:52:38.802404+00:00",
     "modified_utc": "2026-10-20T15:49:20.926086+00:00",
     "priority_latest_four": true,
-    "review_status": "text_extracted_not_yet_read"
+    "review_status": "all_extracted_text_read_selected_pages_visually_checked"
   },
   {
     "file": "Deep Learning 2.pdf",
@@ -19,7 +19,7 @@
     "created_utc": "2026-10-20T15:52:38.735352+00:00",
     "modified_utc": "2026-10-20T15:49:32.672118+00:00",
     "priority_latest_four": true,
-    "review_status": "text_extracted_not_yet_read"
+    "review_status": "all_extracted_text_read_selected_pages_visually_checked"
   },
   {
     "file": "Deep Learning 1.pdf",
@@ -30,7 +30,7 @@
     "created_utc": "2026-10-20T15:52:38.668070+00:00",
     "modified_utc": "2026-10-20T15:49:36.891247+00:00",
     "priority_latest_four": true,
-    "review_status": "text_extracted_not_yet_read"
+    "review_status": "all_extracted_text_read_selected_pages_visually_checked"
   },
   {
     "file": "PDF Notes for Machine Learning Course.pdf",
@@ -41,7 +41,7 @@
     "created_utc": "2026-10-20T15:52:38.601061+00:00",
     "modified_utc": "2026-10-20T15:49:10.482148+00:00",
     "priority_latest_four": true,
-    "review_status": "text_extracted_not_yet_read"
+    "review_status": "all_extracted_text_read_selected_pages_visually_checked"
   },
   {
     "file": "R3_ML_DL_Final_Interview_Revision (1).pdf",
