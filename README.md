@@ -1,0 +1,34 @@
+# Gemma 4 Developer Agent Research
+
+Research and implementation workspace for [Google's Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
+
+**Status, 20 October 2026:** official rules recovered and checked; local notes inventoried; primary literature and prior art under review. No model has been trained, no competition score has been measured, and no submission has been made by this project.
+
+## Start here
+
+- [Competition rules and submission guide](docs/competition-guide.md)
+- [Software engineering agent evidence review](research/agent-literature.md)
+- [Local PDF inventory](research/local-notes-manifest.json)
+
+Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
+
+## Deadlines
+
+| Milestone | UTC | India (IST) |
+|---|---|---|
+| Optional paper submission | 12 Nov 2026, 23:59 | 13 Nov 2026, 05:29 |
+| Main entry and team merger | 25 Nov 2026, 23:59 | 26 Nov 2026, 05:29 |
+| Main final submission | 2 Dec 2026, 23:59 | 3 Dec 2026, 05:29 |
+
+The hosts can revise dates. The competition website is authoritative.
+
+## Repository practice
+
+- Commit and push each completed research or implementation milestone.
+- Record source versions, exact configurations, task split hashes, seeds and budgets.
+- Separate discovery-only search results from sources actually read.
+- Keep local reference PDFs, extracted text, competition data, credentials and model weights out of Git.
+- Keep gold patches and grading tests separate from all production agent observations.
+- The repository is private; code sharing outside the registered team is governed by the competition rules.
+
+The scripts require Python. PDF cataloguing additionally requires `pypdf`. Public rule recovery uses Python's standard library; its internal Kaggle read-only endpoints can change.

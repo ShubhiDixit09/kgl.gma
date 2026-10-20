@@ -1,0 +1,19 @@
+# Local reference materials stay local; publish our analysis and code.
+/*.pdf
+tmp/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/
+models/
+checkpoints/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+results/raw/
