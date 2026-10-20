@@ -2,12 +2,15 @@
 
 Research and implementation workspace for [Google's Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
 
-**Status, 20 October 2026:** official rules recovered and checked; local notes inventoried; primary literature and prior art under review. No model has been trained, no competition score has been measured, and no submission has been made by this project.
+**Status, 20 October 2026:** official rules and downloaded harness reviewed; 129 public tasks downloaded; the newest four note PDFs read and connected to testable hypotheses. Primary-source reviews are linked below. No model has been trained, no competition score has been measured, and no submission has been made by this project.
 
 ## Start here
 
 - [Competition rules and submission guide](docs/competition-guide.md)
 - [Software engineering agent evidence review](research/agent-literature.md)
+- [Verification and compute allocation review](research/verification-literature.md)
+- [Gemma and direct competition prior art](research/gemma-and-competition-prior-art.md)
+- [Local notes: concepts, corrections and experiments](research/local-notes-synthesis.md)
 - [Local PDF inventory](research/local-notes-manifest.json)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.

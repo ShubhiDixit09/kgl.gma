@@ -156,9 +156,25 @@ Five equally weighted criteria, each scored 0–5 and averaged:
 
 Rubric scores will not be shared. Ties favor the earlier entry. The rules list three award categories, while the evaluation page says the three highest-scoring papers receive awards; exact category assignment is not explained in the recovered text.
 
+## Constraints verified in the downloaded harness
+
+The signed-in data page provided `HARNESS_README.md` and the public task manifest. The harness adds stricter practical limits than the platform upload allowance:
+
+- **Less than 3 GiB unpacked**, including adapters; at most 10,000 files and 1,000 YAML files.
+- Exactly one root `agent.yaml`, `agent.yml`, `root_agent.yaml` or `root_agent.yml`.
+- Packaged extensions: `.yaml`, `.yml`, `.md`, `.txt`, `.py`, `.json`, `.safetensors`. No arbitrary Python host entrypoint: the agent is compiled from declarative YAML.
+- **32,768 tokens total** for prompt, reasoning and output. Model-family advertised context sizes do not override this.
+- Task containers have **4 GiB RAM, two vCPUs and no network**.
+- Changes to protected tests/configuration are stripped before grading. Fix source code; place temporary reproducers in `/tmp` so they do not accidentally enter the patch.
+- `submit_patch()` ends a task. `get_status()` and `submit_patch()` do not consume the tool-call budget.
+- `search_similar_code` uses symbol-name matching against supplied vectors, rather than arbitrary natural-language query embeddings.
+- The sample's one-minute/ten-tool budget is illustrative, not a recommended competitive budget.
+
+The 129 public tasks are heavily imbalanced: 67 FastAPI, 48 Rich, 13 Requests and one HTTPX. A pooled development score alone cannot establish generalization to the hidden private repositories.
+
 ## Remaining operational checks
 
-- Download and inspect the actual `HARNESS_README.md`, validator and sample archive.
+- Run the official validator and inspect the complete sample archive.
 - Verify the user's Kaggle GPU quota, L4 availability and identity-verification status.
 - Check current host announcements before expensive training or final packaging.
 - Profile model startup, generation, tool execution, adapter loading and sandbox setup.

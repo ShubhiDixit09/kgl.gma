@@ -1,0 +1,932 @@
+{
+  "as_of": "2026-10-20",
+  "scope": "Autonomous repository repair, small agents, localization, verification, test-time scaling, executable task data",
+  "method": "TinyFish search/fetch; 11 searches (including one unsuccessful off-topic search), 2 fetch batches; primary papers support substantive claims. sources_reviewed includes every distinct search-result/fetched URL, including irrelevant discovery-only hits, and is not the count of full papers read.",
+  "sources_reviewed": 107,
+  "fetch_errors": [],
+  "counts": {
+    "discovery_only": 89,
+    "full_text_relevant_sections_reviewed": 13,
+    "abstract_and_metadata_reviewed": 1,
+    "repository_readme_reviewed": 4
+  },
+  "records": [
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3715754",
+      "title": "Demystifying LLM-Based Software Engineering Agents",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.01489",
+      "title": "[2407.01489] Agentless: Demystifying LLM-based Software ...",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2407.01489",
+      "title": "Agentless: Demystifying LLM-based Software Engineering ...",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://openreview.net/revisions?id=WYK8E00dm2",
+      "title": "Revision History for Agentless: Demystifying LLM-based...",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1dvadwo/paper_agentless_demystifying_llmbased_software/",
+      "title": "Agentless: Demystifying LLM-based Software Engineering ...",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/Agentless%3A-Demystifying-LLM-based-Software-Agents-Xia-Deng/ae50c8e255ba55bdbbb05ea470aa63437534438e",
+      "title": "Demystifying LLM-based Software Engineering Agents",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://huggingface.co/papers/2407.01489",
+      "title": "Agentless: Demystifying LLM-based Software Engineering ...",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/GLEAM-Lab/ProgramRepair/blob/main/Procedural%20Approaches/RAG-in-the-Loop%20Pipelines/Agentless%20Demystifying%20llm-based%20%20software%20engineering%20agents..pdf",
+      "title": "Agentless Demystifying llm-based software engineering ...",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.01489",
+      "title": "arXiv:2407.01489v2 [cs.SE] 29 Oct 2024",
+      "discovery_queries": [
+        "Agentless Demystifying LLM-based Software Engineering Agents paper localization repair 2024"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.15793",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://neurips.cc/virtual/2024/poster/93753",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/swe-agent/swe-agent",
+      "title": "SWE-agent takes a GitHub issue and tries ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://openreview.net/forum?id=mXpq6ut8J3",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/my2cents-33-swe-agent-agent-computer-interfaces-enable-kalyvas-hxwif",
+      "title": "my2cents - 33 - SWE-agent: Agent-Computer Interfaces ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2405.15793",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://collaborate.princeton.edu/en/publications/swe-agent-agent-computer-interfaces-enable-automated-software-eng/",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.5555/3737916.3739517",
+      "title": "SWE-agent: agent-computer interfaces enable automated ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://huggingface.co/papers/2405.15793",
+      "title": "Agent-Computer Interfaces Enable Automated Software ...",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://swe-agent.com/0.7/background/",
+      "title": "Learn more about the project.",
+      "discovery_queries": [
+        "SWE-agent Agent Computer Interfaces Enable Automated Software Engineering paper arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2504.21798v2",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2504.21798v2",
+      "fetched_characters": 130073,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://openreview.net/forum?id=63iVrXc8cC&noteId=Rpf3zZjbdn",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://neurips.cc/virtual/2025/poster/121828",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/SWE-bench/SWE-smith",
+      "title": "SWE-bench/SWE-smith: [NeurIPS 2025 D&B Spotlight] ...",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "repository_readme_reviewed",
+      "final_url": "https://github.com/SWE-bench/SWE-smith",
+      "fetched_characters": 3098,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/391329161_SWE-smith_Scaling_Data_for_Software_Engineering_Agents",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2504.21798",
+      "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.emergentmind.com/topics/swe-smith",
+      "title": "SWE-smith: Automated SE Data Pipeline",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://aclanthology.org/2025.findings-acl.193.pdf",
+      "title": "SWE-Dev: Building Software Engineering Agents with ...",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.themoonlight.io/en/review/swe-smith-scaling-data-for-software-engineering-agents",
+      "title": "[Literature Review] SWE-smith: Scaling Data for Software ...",
+      "discovery_queries": [
+        "SWE-search SWE-smith software engineering agents test time compute data scaling paper"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://smallpdf.com/",
+      "title": "Smallpdf - A Free Solution to all your PDF Problems",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.merriam-webster.com/dictionary/small",
+      "title": "SMALL Definition & Meaning - Merriam-Webster",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/page/journal/16136829/homepage/2296_edbd.html",
+      "title": "Small - Wiley Online Library",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/journal/16136829",
+      "title": "Small | Nanoscience & Nanotechnology Journal | Wiley Online...",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.merriam-webster.com/thesaurus/small",
+      "title": "SMALL Synonyms: 294 Similar and Opposite Words - Merriam-Webster",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.vocabulary.com/dictionary/small",
+      "title": "Small - Definition, Meaning & Synonyms | Vocabulary.com",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://en.m.wikipedia.org/wiki/Small",
+      "title": "Small - Wikipedia",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/small",
+      "title": "SMALL | English meaning - Cambridge Dictionary",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.thesaurus.com/browse/small",
+      "title": "SMALL Synonyms & Antonyms - 175 words | Thesaurus.com",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/small",
+      "title": "SMALL | definition in the Cambridge English Dictionary",
+      "discovery_queries": [
+        "small language model software repair agents patch verification generated tests SWE-Gym SWE-rebench paper 2025 2026"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.21139",
+      "title": "Training Software Engineering Agents and Verifiers with ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.21139",
+      "title": "Training Software Engineering Agents and Verifiers with ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2412.21139v2",
+      "title": "Training Software Engineering Agents and Verifiers with ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2412.21139v2",
+      "fetched_characters": 59860,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://github.com/SWE-Gym/SWE-Gym",
+      "title": "SWE-Gym/SWE-Gym: Code for Paper: Training Software ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "repository_readme_reviewed",
+      "final_url": "https://github.com/SWE-Gym/SWE-Gym",
+      "fetched_characters": 4812,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://huggingface.co/SWE-Gym",
+      "title": "SWE-Gym",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/training-software",
+      "title": "Training Software Engineering Agents and Verifiers ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.07164",
+      "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.5555/3780338.3782245",
+      "title": "Training software engineering agents and verifiers with ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://experts.illinois.edu/en/publications/training-software-engineering-agents-and-verifiers-with-swe-gym/",
+      "title": "Training Software Engineering Agents and Verifiers with ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.chapterpal.com/s/mvmmbq0h/training-software-engineering-agents-and-verifiers-with-swe-gym",
+      "title": "Training Software Engineering Agents and Verifiers with ...",
+      "discovery_queries": [
+        "SWE-Gym Training Software Engineering Agents Verifiers arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.20285",
+      "title": "SWE-Search: Enhancing Software Agents with Monte ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2410.20285v1",
+      "title": "Enhancing Software Agents with Monte Carlo Tree Search ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2410.20285v1",
+      "fetched_characters": 68101,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2601.22129v2",
+      "title": "SWE-Replay: Efficient Test-Time Scaling for Software ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv",
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2601.22129v2",
+      "fetched_characters": 39930,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://huggingface.co/papers/2410.20285",
+      "title": "SWE-Search: Enhancing Software Agents with Monte ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/aorwall/moatless-tree-search",
+      "title": "moatless-tree-search - aorwall",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2505.13652v1",
+      "title": "Guided Search Strategies in Non-Serializable ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.02360v2",
+      "title": "Course-Correcting SWE Agents with PRMs",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.emergentmind.com/topics/swe-agent-framework",
+      "title": "SWE-Agent Framework & SWE-Search",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/gu/abs/2410.20285",
+      "title": "SWE-Search: Enhancing Software Agents with Monte ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2604.14820v1",
+      "title": "SWE-TRACE: Optimizing Long-Horizon SWE Agents ...",
+      "discovery_queries": [
+        "\"SWE-Search\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.16941v1",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon ...",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.swebench.com/multilingual.html",
+      "title": "SWE-bench Multilingual",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://openreview.net/forum?id=9R2iUHhVfr",
+      "title": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon ...",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2609.21190",
+      "title": "SWE-Proof: Can Language Models Resolve Real-World ...",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.emergentmind.com/topics/swe-bench-verified-issues",
+      "title": "SWE-bench Verified Issues Benchmark",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://medium.com/@adnanmasood/code-generation-repository-level-software-engineering-benchmarks-a-field-guide-to-llm-benchmarks-330bc3015d80",
+      "title": "Code Generation and Repository-Level Software ...",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.facebook.com/groups/cto.platform/posts/2127599771019387/",
+      "title": "Self-improving coding agent achieves 17-53% ...",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://cs.stanford.edu/people/brando9/professional_documents/papers/NeurIPS_2026_VeriBench.pdf",
+      "title": "VeriBench: End-to-End Formal Verification Benchmark for ...",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2506.17208v1",
+      "title": "Dissecting the SWE-Bench Leaderboards",
+      "discovery_queries": [
+        "\"patch\" \"verification\" \"SWE-bench\" arxiv 2025"
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2506.17208v1",
+      "fetched_characters": 156002,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.20411",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.23866",
+      "title": "Language-Agnostic SWE Task Collection at Scale",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "abstract_and_metadata_reviewed",
+      "final_url": "https://arxiv.org/abs/2602.23866",
+      "fetched_characters": 4731,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://huggingface.co/papers/2505.20411",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2602.23866",
+      "title": "SWE-rebench V2: Language-Agnostic SWE Task ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://neurips.cc/virtual/2025/poster/121472",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection and ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://nebius.com/blog/posts/swe-rebench-dataset",
+      "title": "SWE-rebench dataset: More than 21000 open tasks for ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://hub.harborframework.com/datasets/swe-rebench/swe-rebench-leaderboard/latest",
+      "title": "SWE-rebench leaderboard - Harbor Hub",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.52202/085713-0788",
+      "title": "SWE-rebench | Proceedings of the 39th International ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/SWE-rebench/SWE-rebench-V2",
+      "title": "SWE-rebench/SWE-rebench-V2: Tools and prompt ...",
+      "discovery_queries": [
+        "\"SWE-rebench\" arxiv"
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2503.15223v1",
+      "title": "Are “Solved Issues” in SWE-bench Really Solved Correctly ...",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2503.15223v1",
+      "fetched_characters": 71727,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://www.emergentmind.com/topics/swe-bench-verified-f1d87e7f-d600-4831-973d-249d445ba3d0",
+      "title": "SWE-Bench-Verified Benchmark",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2503.15223",
+      "title": "Are \"Solved Issues\" in SWE-bench Really Solved Correctly? An ...",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://openreview.net/revisions?id=iWXAj77tpK",
+      "title": "Revision History for Are \"Solved Issues\" in SWE-bench...",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.emergentmind.com/topics/swe-bench-500",
+      "title": "SWE-bench 500: Benchmark for Automated Patch Repair",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/ZJU-CTAG/PatchDiff",
+      "title": "ZJU-CTAG/PatchDiff: A technique for differential patch testing",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "repository_readme_reviewed",
+      "final_url": "https://github.com/ZJU-CTAG/PatchDiff",
+      "fetched_characters": 4944,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2506.17208v2",
+      "title": "Dissecting the SWE-Bench Leaderboards",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://huggingface.co/papers?q=SWE-bench-Verified",
+      "title": "Daily Papers",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://ui.adsabs.harvard.edu/abs/2025arXiv250315223W/abstract",
+      "title": "Are \"Solved Issues\" in SWE-bench Really Solved Correctly? An ...",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/What%E2%80%99s-in-a-Benchmark-The-Case-of-SWE-Bench-in-Mart%C3%ADnez-Franch/ae35df6bdf7fffe123a1f3f5defc785d9a64c855",
+      "title": "What's in a Benchmark? The Case of SWE-Bench in Automated ...",
+      "discovery_queries": [
+        "\"PatchDiff\" \"SWE-Bench\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.21190",
+      "title": "[2609.21190] SWE-Proof: Can Language Models Resolve ...",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://papers.cool/arxiv/2609.21190",
+      "title": "SWE-Proof: Can Language Models Resolve Real-World Issues ...",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://x.com/Memoirs/status/2102368241880285295",
+      "title": "Machine Learning (ML) Papers",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/414522631_SWE-Proof_Can_Language_Models_Resolve_Real-World_Issues_with_Machine-Checked_Proofs",
+      "title": "SWE-Proof: Can Language Models Resolve Real-World ...",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.21190v1",
+      "title": "SWE-Proof: Can Language Models Resolve Real-World Issues ...",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2609.21190v1",
+      "fetched_characters": 338820,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://www.facebook.com/100067889913156/posts/1414631587476492/",
+      "title": "Electronics Engineering",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://www.linkedin.com/in/burcsahinoglu",
+      "title": "Burc Sahinoglu - CTO & VP Engineering",
+      "discovery_queries": [
+        "\"SWE-Proof\" \"2609.21190\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.07900v2",
+      "title": "Rethinking the Value of Agent-Generated Tests for LLM ...",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2602.07900v2",
+      "fetched_characters": 63042,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2606.29957v1",
+      "title": "Evaluating Coding Agents in Interactive User Sessions",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.02361",
+      "title": "SWE-Universe: Scale Real-World Verifiable Environments ...",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2603.03823v1",
+      "title": "SWE-CI: Evaluating Agent Capabilities in Maintaining ...",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://github.com/xjywhu/Awesome-Long-Horizon-SE-Agents",
+      "title": "xjywhu/Awesome-Long-Horizon-SE-Agents: A curated ...",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://huggingface.co/papers/2608.02499",
+      "title": "SWE-Touch: Benchmarking Coding Agents When Users ...",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2512.18552v3",
+      "title": "Toward Training Superintelligent Software Agents through ...",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://x.com/nlpxuhui/status/2049934224309072143",
+      "title": "Xuhui Zhou",
+      "discovery_queries": [
+        "\"SWE\" \"small\" \"agent\" \"2026\" \"arxiv\""
+      ],
+      "review_level": "discovery_only"
+    },
+    {
+      "url": "https://arxiv.org/html/2407.01489v2",
+      "title": "Agentless : Demystifying LLM-based Software Engineering Agents",
+      "discovery_queries": [],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2407.01489v2",
+      "fetched_characters": 96214,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2405.15793",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "discovery_queries": [],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2405.15793",
+      "fetched_characters": 143934,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2504.07164",
+      "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+      "discovery_queries": [],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2504.07164",
+      "fetched_characters": 79449,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2505.20411",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+      "discovery_queries": [],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2505.20411",
+      "fetched_characters": 103987,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://arxiv.org/html/2602.23866v2",
+      "title": "SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale",
+      "discovery_queries": [],
+      "review_level": "full_text_relevant_sections_reviewed",
+      "final_url": "https://arxiv.org/html/2602.23866v2",
+      "fetched_characters": 63993,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    },
+    {
+      "url": "https://github.com/OpenAutoCoder/Agentless",
+      "title": "GitHub - OpenAutoCoder/Agentless: Agentless🐱:  an agentless approach to automatically solve software development problems",
+      "discovery_queries": [],
+      "review_level": "repository_readme_reviewed",
+      "final_url": "https://github.com/OpenAutoCoder/Agentless",
+      "fetched_characters": 3662,
+      "published_date": null,
+      "fetched_on": "2026-10-20"
+    }
+  ]
+}

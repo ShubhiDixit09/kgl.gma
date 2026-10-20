@@ -1,0 +1,630 @@
+{
+  "scope": "Gemma 4 official capabilities, adaptation constraints and direct competition prior art",
+  "as_of": "2026-10-20",
+  "tool": "TinyFish search/fetch_content",
+  "search_calls": 7,
+  "fetch_batches": 4,
+  "sources_reviewed_definition": "Unique URLs returned in search results or fetched, including failures; excludes merely present outbound links. This is not the number of papers read in full.",
+  "sources_reviewed": 52,
+  "full_text_fetched": 10,
+  "records": [
+    {
+      "url": "https://ai.google.dev/gemma/docs/core/model_card_4",
+      "title": "Gemma 4 model card  |  Google AI for Developers",
+      "status": "fetched_full_text",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "final_url": "https://ai.google.dev/gemma/docs/core/model_card_4",
+      "fetch_status": "success",
+      "chars_fetched": 21741,
+      "published_date": null,
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://deepmind.google/models/gemma/gemma-4/",
+      "title": "Gemma 4",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://arxiv.org/html/2607.02770v1",
+      "title": "Gemma 4 Technical Report",
+      "status": "fetched_full_text",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "final_url": "https://arxiv.org/html/2607.02770v1",
+      "fetch_status": "success",
+      "chars_fetched": 43260,
+      "published_date": null,
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+      "title": "Gemma 4: Byte for byte, the most capable open models",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://deepinfra.com/blog/gemma-4-model-overview",
+      "title": "Gemma 4 Model Overview: Features, Architecture & Use ...",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1salgre/gemma_4_has_been_released/",
+      "title": "Gemma 4 has been released : r/LocalLLaMA",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/blog/gemma4",
+      "title": "Welcome Gemma 4: Frontier multimodal intelligence on device",
+      "status": "fetched_full_text",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "final_url": "https://huggingface.co/blog/gemma4",
+      "fetch_status": "success",
+      "chars_fetched": 51292,
+      "published_date": "2026-04-02T00:00:00.684Z",
+      "accessed_date": "2026-10-20",
+      "authority": "integration_maintainer_primary",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://medium.com/@tentenco/i-tried-gemma-4-on-claude-code-and-found-googles-free-coding-beast-e1618fc808c3",
+      "title": "I Tried Gemma 4 on Claude Code and Found Google's ...",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://build.nvidia.com/google/gemma-4-31b-it/modelcard",
+      "title": "gemma-4-31b-it Model by Google | NVIDIA NIM",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.therundown.ai/tools/gemma-4",
+      "title": "Gemma 4: Models, Features, Requirements & Alternatives",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 official model card E2B E4B 26B A4B 31B context tool use coding"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent",
+      "title": "Google - The Gemma 4 Developer Agent Competition",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent-paper",
+      "title": "Google - The Gemma 4 Developer Agent Paper Track",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/748287",
+      "title": "Google - The Gemma 4 Developer Agent Competition",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle",
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743531",
+      "title": "Google - The Gemma 4 Developer Agent Competition",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/hhemmati_google-the-gemma-4-developer-agent-competition-activity-7508644026162630656-ZA_m",
+      "title": "Kaggle Competition Launched with $100000 Prize",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/743213",
+      "title": "Google - The Gemma 4 Developer Agent Competition",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/competitions/gemma-4-good-hackathon/writeups/new-writeup-1779017438762",
+      "title": "Offline AI Agent with LSTM + Gemma 4",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wpqyaz/gemma_4_developer_agent_competition/",
+      "title": "Gemma 4 Developer Agent Competition : r/LocalLLaMA",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://x.com/kaggle/status/2102793965854662859",
+      "title": "Kaggle on X: \"Post-train an open model into a coding agent ...",
+      "status": "discovered_only",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent",
+      "title": "Getting Started - Gemma 4 Developer Agent",
+      "status": "fetch_returned_crash",
+      "queries": [
+        "Gemma 4 developer agent competition inference hardware model constraints Kaggle",
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "final_url": "https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent",
+      "fetch_status": "success",
+      "chars_fetched": 572,
+      "published_date": "2026-10-12T21:17:01.6333333Z",
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Fetched error shell, not notebook contents."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/415824115_Budget-Disciplined_Prompting_for_Small_Local_Software_Engineering_Agents_A_Prompt-Only_Gemma_4_31B_Agent_and_the_Limits_of_What_a_Leaderboard_Score_Can_Show",
+      "title": "Budget-Disciplined Prompting for Small Local Software ...",
+      "status": "fetch_failed",
+      "queries": [
+        "\"Budget-Disciplined Prompting for Small Local Software Engineering Agents\"",
+        "\"Budget-Disciplined Prompting\" Gemma"
+      ],
+      "fetch_status": "error",
+      "error": "bot_blocked",
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "No full text reviewed; bot blocked."
+    },
+    {
+      "url": "https://www.researchgate.net/topic/Software-Engineering/publications",
+      "title": "Review articles in SOFTWARE ENGINEERING",
+      "status": "discovered_only",
+      "queries": [
+        "\"Budget-Disciplined Prompting for Small Local Software Engineering Agents\"",
+        "\"Budget-Disciplined Prompting\" Gemma"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.researchgate.net/topic/Filing/publications",
+      "title": "171462 PDFs | Review articles in FILING",
+      "status": "discovered_only",
+      "queries": [
+        "\"Budget-Disciplined Prompting for Small Local Software Engineering Agents\"",
+        "\"Budget-Disciplined Prompting\" Gemma"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.researchgate.net/topic/Consumerism/publications",
+      "title": "120657 PDFs | Review articles in CONSUMERISM",
+      "status": "discovered_only",
+      "queries": [
+        "\"Budget-Disciplined Prompting for Small Local Software Engineering Agents\"",
+        "\"Budget-Disciplined Prompting\" Gemma"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/commit/810ce6671ff740d07956dbe0a97ea5883880e17a",
+      "title": "README: findings, results, method",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma4-graph-retrieval-benchmark\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/commit/2b7060a73895d7395a8e5ff852642d565541db82",
+      "title": "results: audit_summary.json",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma4-graph-retrieval-benchmark\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/commit/4cf326761e49534d3cc3b6378c147a9852e303a4",
+      "title": "retrieval-first skill · HIMANSHUKUMARJHA/gemma4-graph ...",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma4-graph-retrieval-benchmark\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent/input",
+      "title": "Getting Started - Gemma 4 Developer Agent",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "competition_page_or_official_starter",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-friday-october-2-2026/",
+      "title": "Everything That Happened in AI Today (Friday, October 2, 2026)",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://cl.linkedin.com/in/devjaime/es",
+      "title": "Jaime Hernández | devjaime 👨‍💻 | Backend Enginner ...",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-this-weekend-september-26-27-2026/",
+      "title": "Everything That Happened in AI This Weekend (Saturday ...",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-october-1-2026/",
+      "title": "Everything That Happened in AI Today (Thurs, October 1 2026)",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-july-28-2026/",
+      "title": "Everything That Happened in AI Today (Tuesday, July 28, 2026)",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-developer-agent\" github ADK inference 31b LoRA"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.researchgate.net/topic/Quantization/publications",
+      "title": "89235 PDFs | Review articles in QUANTIZATION - ResearchGate",
+      "status": "discovered_only",
+      "queries": [
+        "\"Budget-Disciplined Prompting\" Gemma"
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct",
+      "title": "google/gemma-4-31B-it-qat-w4a16-ct · Hugging Face",
+      "status": "fetched_full_text",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "final_url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct",
+      "fetch_status": "success",
+      "chars_fetched": 31892,
+      "published_date": "2026-07-21T21:12:15",
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://forums.developer.nvidia.com/t/gemma4-official-qat-models-incl-w4a16/372444",
+      "title": "Gemma4 official QAT models (incl W4A16)",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.spheron.network/tools/gpu-recommender/google/gemma-4-31B-it-qat-w4a16-ct/",
+      "title": "gemma-4-31B-it-qat-w4a16-ct - VRAM & Cheapest GPU",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/issues/28018",
+      "title": "[Bug] Gemma-4-31B QAT W4A16 CT fails ...",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://localairun.com/models/gemma-4-31b-it-qat/",
+      "title": "Gemma 4 31B It QAT W4a16 Ct",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.kaggle.com/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct",
+      "title": "Google | Gemma 4",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct/discussions/1",
+      "title": "google/gemma-4-E4B-it-qat-w4a16-ct · vLLM optimized ...",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://llm-explorer.com/model/google%2Fgemma-4-31B-it-qat-q4_0-unquantized,1nhzb6B6iAxmOqA8ytAUNi",
+      "title": "Gemma 4 31B It Qat Q4 0 Unquantized by google",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://www.spheron.network/blog/deploy-gemma-4-qat-gpu-cloud/",
+      "title": "Deploy Gemma 4 QAT on GPU Cloud: 31B Dense at",
+      "status": "discovered_only",
+      "queries": [
+        "\"gemma-4-31b-it-qat-w4a16-ct\""
+      ],
+      "accessed_date": "2026-10-20",
+      "authority": "discovery_candidate",
+      "review_note": "Search result seen; not fetched. Do not use snippets as verified evidence."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark",
+      "queries": [],
+      "title": "HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark · Datasets at Hugging Face",
+      "final_url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark",
+      "fetch_status": "success",
+      "status": "fetched_full_text",
+      "chars_fetched": 5465,
+      "published_date": "2026-06-05T00:00:00",
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/tree/main",
+      "queries": [],
+      "title": "HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark at main",
+      "final_url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/tree/main",
+      "fetch_status": "success",
+      "status": "fetched_listing",
+      "chars_fetched": 953,
+      "published_date": "2026-10-20T15:57:08",
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Repository listing only; not a paper or experiment result."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/commit/71c8ef2882200f6d93f7e15b21823c8e69db7fb2",
+      "queries": [],
+      "title": "skill v3: verification-first · HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark at 71c8ef2",
+      "final_url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/commit/71c8ef2882200f6d93f7e15b21823c8e69db7fb2",
+      "fetch_status": "success",
+      "status": "fetched_full_text",
+      "chars_fetched": 1506,
+      "published_date": "2026-10-20T15:57:08",
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/tree/main/benchmark",
+      "queries": [],
+      "title": "HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark at main",
+      "final_url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/tree/main/benchmark",
+      "fetch_status": "success",
+      "status": "fetched_listing",
+      "chars_fetched": 783,
+      "published_date": "2026-10-17T20:52:25",
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Repository listing only; not a paper or experiment result."
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct/tree/main",
+      "queries": [],
+      "title": "google/gemma-4-31B-it-qat-w4a16-ct at main",
+      "final_url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct/tree/main",
+      "fetch_status": "success",
+      "status": "fetched_listing",
+      "chars_fetched": 4127,
+      "published_date": "2026-07-20T16:43:40",
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Repository listing only; not a paper or experiment result."
+    },
+    {
+      "url": "https://ai.google.dev/gemma/docs/core/huggingface_text_finetune_qlora",
+      "queries": [],
+      "title": "Fine-Tune Gemma using Hugging Face Transformers and QloRA  |  Google AI for Developers",
+      "final_url": "https://ai.google.dev/gemma/docs/core/huggingface_text_finetune_qlora",
+      "fetch_status": "success",
+      "status": "fetched_full_text",
+      "chars_fetched": 24512,
+      "published_date": null,
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/blob/main/benchmark/bench.py",
+      "queries": [],
+      "title": "benchmark/bench.py · HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark at main",
+      "final_url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/blob/main/benchmark/bench.py",
+      "fetch_status": "success",
+      "status": "fetched_full_text",
+      "chars_fetched": 17735,
+      "published_date": "2026-10-17T20:52:25",
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/blob/main/benchmark/audit.py",
+      "queries": [],
+      "title": "benchmark/audit.py · HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark at main",
+      "final_url": "https://huggingface.co/datasets/HIMANSHUKUMARJHA/gemma4-graph-retrieval-benchmark/blob/main/benchmark/audit.py",
+      "fetch_status": "success",
+      "status": "fetched_full_text",
+      "chars_fetched": 8105,
+      "published_date": "2026-10-17T20:52:25",
+      "accessed_date": "2026-10-20",
+      "authority": "participant_authored",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct/blob/main/config.json",
+      "queries": [],
+      "title": "config.json · google/gemma-4-31B-it-qat-w4a16-ct at main",
+      "final_url": "https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct/blob/main/config.json",
+      "fetch_status": "success",
+      "status": "fetched_full_text",
+      "chars_fetched": 23425,
+      "published_date": "2026-06-05T15:48:54",
+      "accessed_date": "2026-10-20",
+      "authority": "model_creator_primary",
+      "review_note": "Relevant sections/code reviewed; author claims not independently reproduced."
+    }
+  ]
+}
