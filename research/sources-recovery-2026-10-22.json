@@ -1,0 +1,1189 @@
+{
+  "date": "2026-10-22",
+  "scope": "parent's completed research only; interrupted delegated searches excluded because their result ledgers were unavailable",
+  "counting": "Exact unique result URL and pdf_url strings surfaced in 10 search calls plus requested fetch URLs. PDF/HTML aliases count separately as URLs, not distinct papers. Discovery-only includes irrelevant hits.",
+  "search_calls": 10,
+  "passes": 3,
+  "unique_source_urls": 144,
+  "selected_fulltext_documents": 9,
+  "errors": [
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3843282.3844438",
+      "error": "bot_blocked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3843282.3844438",
+      "error": "bot_blocked"
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://aimjournals.net/index.php/tpij/article/view/233",
+      "title": "Automated Testing Techniques for Enterprise Software Systems with GenAI Integration",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "http://tcsisr.org/index.php/ojs/article/view/98",
+      "title": "A Verification-Guided Multi-Agent Framework for Reliable RTL Generation and Optimization",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://agentpatterns.ai/context-engineering/state-conditioned-evidence-selection/",
+      "title": "State-Conditioned Evidence Selection for Mid-Task Retrieval",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://ai.engineer/topics/agent-memory",
+      "title": "Agent memory - AI Engineer",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://aimjournals.net/index.php/tpij/article/download/233/235",
+      "title": "Automated Testing Techniques for Enterprise Software Systems with GenAI Integration",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.15602",
+      "title": "[2209.15602] The state of play of reproducibility in Statistics",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.00468",
+      "title": "Cloud-OpsBench: A reproducible benchmark for agentic root cause analysis in cloud systems",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.26300",
+      "title": "The verification horizon: No silver bullet for coding agent rewards",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.10569",
+      "title": "When Does Restricting a Coding Agent to execute_code Help? A Regime  Agent-Design Ablation",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.14167",
+      "title": "Structured Feedback Improves Repair in an LLM Agent Loop",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.17641",
+      "title": "Verify, Repair, Repeat, or Stop? Robust Stopping for Noisy Verify-Repair Loops in LLM Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.25236",
+      "title": "VisualPatchWorld: Code World Models as Latent Structured Representations for Planning",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.28871",
+      "title": "Validation Evidence in LLM Repair Agents: How Much of What Passes Actually Tests the Bug?",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.02643",
+      "title": "CUADebug: Diagnosing and Repairing Computer-Use Agent Failures",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.03392",
+      "title": "Self-Evolving Coding Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.06346",
+      "title": "TRAJDEBUG: Tracing error lifecycle to identify critical failures in long-horizon agent trajectories",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.08793",
+      "title": "Evidence-Calibrated Runtime Reconstruction for Agent Skills Across Heterogeneous Coding Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.13867",
+      "title": "Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.00006",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents--A Source-Code Study of Eleven Systems",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.10123",
+      "title": "If It's Not Buggy, Don't Fix It",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" code repair (research_paper)"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.12012",
+      "title": "Test-Driven Approaches to Software Engineering with Large Language Models: A Survey of Phases, Tasks, and Agent Skills",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.13839",
+      "title": "What Output-Equivalence Oracles Miss: An Empirical Study of Equivalence-Invisible Bug Fixes in Quantum Transpilers (Qiskit, tket, Cirq)",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.17993",
+      "title": "Experimental Settings in LLM-Based Program Repair: A Study of Inputs, Tool Access, Feedback, and Validation",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.22347",
+      "title": "Verification Reward Model for Reinforcement Learning in Chip Design Verification",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.23218",
+      "title": "SoK: From Finding to Deployment: Systematizing the OS Kernel Bug Lifecycle",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.27538",
+      "title": "Backstitch: Restoring Request Causality Across a Production Microservice Fleet",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.32514",
+      "title": "From Anomalies to Failures: Constructing Causal Error Graphs for Agentic Trace Diagnosis",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.00093",
+      "title": "Safety in Self-Evolving Agents: A Survey",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.00255",
+      "title": "Testing and Verification of Quantum Compilers through Assurance Contracts and Evidence",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample",
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.06971",
+      "title": "AegisFlow: A Multi-Agent Agentic AI Framework for Autonomous Remediation and Self-Healing in Fragile Data Ecosystems",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.18760",
+      "title": "Beyond the Verdict: Agentic Code Judging with Verifiable Feedback",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.21514",
+      "title": "Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair",
+      "depth": "abstract_and_metadata",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ],
+      "final_url": "https://arxiv.org/abs/2610.21514",
+      "sections": "methods 3; results 4; discussion 5; limitations 6; abstract history"
+    },
+    {
+      "url": "https://arxiv.org/html/2011.09093v2",
+      "title": "Strong Multiplayer Parallel Repetition implies Super-Linear ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2607.10569",
+      "title": "When Does Restricting a Coding Agent to execute_code Help?A Regime × Agent-Design Ablation",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2607.10569",
+      "depth": "selected_fulltext_sections",
+      "sections": "results 5; discussion 6; limitations; numeric macros missing from extraction"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.17641",
+      "title": "Verify, Repair, Repeat, or Stop? Robust Stopping for Noisy Verify-Repair Loops in LLM Agents",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2607.17641",
+      "depth": "selected_fulltext_sections",
+      "sections": "method 4; experiments 5; extracted equations/macros incomplete"
+    },
+    {
+      "url": "https://arxiv.org/html/2607.28871v1",
+      "title": "Validation Evidence in LLM Repair Agents: How Much of What Passes Actually Tests the Bug?",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2607.28871v1",
+      "depth": "selected_fulltext_sections",
+      "sections": "methods 3; design 4; results 5; discussion 6"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.06346v1",
+      "title": "TrajDebug: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2608.06346v1",
+      "depth": "selected_fulltext_sections",
+      "sections": "methods 3; experiments 5-6; limitation inspection"
+    },
+    {
+      "url": "https://arxiv.org/html/2608.10502v1",
+      "title": "Dependency-Guided Rollback Repair for Memory ...",
+      "depth": "selected_fulltext_sections",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence",
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ],
+      "final_url": "https://arxiv.org/html/2608.10502v1",
+      "sections": "methods 3; controlled benchmark 4; results 5; adapted-subset limitation"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.10123",
+      "title": "If It’s Not Buggy, Don’t Fix It: On the Dynamics of Iterative Bug-fixing with LLMs",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2609.10123",
+      "depth": "selected_fulltext_sections",
+      "sections": "methods 3; experiments 4; discussion 6"
+    },
+    {
+      "url": "https://arxiv.org/html/2609.27538",
+      "title": "Backstitch: Restoring Request Causality Across a Production Microservice Fleet",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2609.27538",
+      "depth": "selected_fulltext_sections",
+      "sections": "design 4; implementation 5; evaluation 6; checkpoint appendix A6"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.09088v1",
+      "title": "Measuring Counterfactual Checkpoint Advantage in ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2610.21394v1",
+      "title": "Matoi: Selective Revalidation of Consequence Evidence for Agent ...",
+      "depth": "selected_fulltext_sections",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ],
+      "final_url": "https://arxiv.org/html/2610.21394v1",
+      "sections": "selective revalidation 5; counterexamples 7; limitations 22 only"
+    },
+    {
+      "url": "https://arxiv.org/html/2610.21514",
+      "title": "Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair",
+      "queries": [],
+      "final_url": "https://arxiv.org/html/2610.21514",
+      "depth": "selected_fulltext_sections",
+      "sections": "methods 3; results 4; discussion 5; limitations 6; abstract history"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2603.00468",
+      "title": "Cloud-OpsBench: A reproducible benchmark for agentic root cause analysis in cloud systems",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2606.26300",
+      "title": "The verification horizon: No silver bullet for coding agent rewards",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.10569",
+      "title": "When Does Restricting a Coding Agent to execute_code Help? A Regime  Agent-Design Ablation",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.14167",
+      "title": "Structured Feedback Improves Repair in an LLM Agent Loop",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.17641",
+      "title": "Verify, Repair, Repeat, or Stop? Robust Stopping for Noisy Verify-Repair Loops in LLM Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.25236",
+      "title": "VisualPatchWorld: Code World Models as Latent Structured Representations for Planning",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2607.28871",
+      "title": "Validation Evidence in LLM Repair Agents: How Much of What Passes Actually Tests the Bug?",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.02643",
+      "title": "CUADebug: Diagnosing and Repairing Computer-Use Agent Failures",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.03392",
+      "title": "Self-Evolving Coding Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.06346",
+      "title": "TRAJDEBUG: Tracing error lifecycle to identify critical failures in long-horizon agent trajectories",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.08793",
+      "title": "Evidence-Calibrated Runtime Reconstruction for Agent Skills Across Heterogeneous Coding Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2608.13867",
+      "title": "Engineering Reliable Coding Agents: Evaluating and Operating the System Around the Model",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.00006",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents--A Source-Code Study of Eleven Systems",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.10123",
+      "title": "If It's Not Buggy, Don't Fix It",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" code repair (research_paper)"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.12012",
+      "title": "Test-Driven Approaches to Software Engineering with Large Language Models: A Survey of Phases, Tasks, and Agent Skills",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.13839",
+      "title": "What Output-Equivalence Oracles Miss: An Empirical Study of Equivalence-Invisible Bug Fixes in Quantum Transpilers (Qiskit, tket, Cirq)",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.17993",
+      "title": "Experimental Settings in LLM-Based Program Repair: A Study of Inputs, Tool Access, Feedback, and Validation",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.22347",
+      "title": "Verification Reward Model for Reinforcement Learning in Chip Design Verification",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.23218",
+      "title": "SoK: From Finding to Deployment: Systematizing the OS Kernel Bug Lifecycle",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.27538",
+      "title": "Backstitch: Restoring Request Causality Across a Production Microservice Fleet",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2609.32514",
+      "title": "From Anomalies to Failures: Constructing Causal Error Graphs for Agentic Trace Diagnosis",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.00093",
+      "title": "Safety in Self-Evolving Agents: A Survey",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.00255",
+      "title": "Testing and Verification of Quantum Compilers through Assurance Contracts and Evidence",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample",
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.06971",
+      "title": "AegisFlow: A Multi-Agent Agentic AI Framework for Autonomous Remediation and Self-Healing in Fragile Data Ecosystems",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.18760",
+      "title": "Beyond the Verdict: Agentic Code Judging with Verifiable Feedback",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.21514",
+      "title": "Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://chierhu.medium.com/agent-effect-attribution-and-recursive-self-improvement-architecture-context-state-sharing-and-340f3efd69c0",
+      "title": "Agent Effect Attribution and Recursive Self-Improvement",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10227580/",
+      "title": "Fixing Under Fire: Practices, Perspectives, and Automation for Hot Fixing Time-Critical Software Issues",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10227580/1/Carol_Hanna_Thesis.pdf",
+      "title": "Fixing Under Fire: Practices, Perspectives, and Automation for Hot Fixing Time-Critical Software Issues",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3843282.3844438",
+      "queries": [],
+      "depth": "fetch_failed",
+      "error": "bot_blocked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3744916.3773108",
+      "title": "Evaluating and improving automated repository-level rust issue resolution with llm-based agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3770855.3817981",
+      "title": "Skilltracer: Structural failure attribution and refinement of agentic skills in long-horizon web tasks",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3806396",
+      "title": "Challenges in testing large language model-based software: A faceted taxonomy",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3832276",
+      "title": "Code-MUE: Measuring Code LLMs' Uncertainty through Execution-Based Semantic Interaction Graphs",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3832285",
+      "title": "Understanding automated program repair agents through the lens of traceability: An empirical study",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3832783.3834485",
+      "title": "Dcas: Decoupling cli agent scaffolding to internalize planning across scaffolds",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3832783.3837486",
+      "title": "ReCodeAgent: A multi-agent workflow for language-agnostic translation and validation of large-scale repositories",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3843282.3844438",
+      "title": "Looping Is Not Reliability: State-Bound Evidence and Typed Revision Contracts for Agentic Code Repair",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/abs/10.1145/3843782.3844660",
+      "title": "Metamorphic Stress Testing of Vision-Language Components for Time-Critical Autonomous Systems",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3744916.3773108",
+      "title": "Evaluating and improving automated repository-level rust issue resolution with llm-based agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3770855.3817981",
+      "title": "Skilltracer: Structural failure attribution and refinement of agentic skills in long-horizon web tasks",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3806396",
+      "title": "Challenges in testing large language model-based software: A faceted taxonomy",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3832276",
+      "title": "Code-MUE: Measuring Code LLMs' Uncertainty through Execution-Based Semantic Interaction Graphs",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3832285",
+      "title": "Understanding automated program repair agents through the lens of traceability: An empirical study",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834485",
+      "title": "Dcas: Decoupling cli agent scaffolding to internalize planning across scaffolds",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3832783.3837486",
+      "title": "ReCodeAgent: A multi-agent workflow for language-agnostic translation and validation of large-scale repositories",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3843282.3844438",
+      "title": "Looping Is Not Reliability: State-Bound Evidence and Typed Revision Contracts for Agentic Code Repair",
+      "depth": "fetch_failed",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ],
+      "error": "bot_blocked"
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3843782.3844660",
+      "title": "Metamorphic Stress Testing of Vision-Language Components for Time-Critical Autonomous Systems",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://engrxiv.org/preprint/download/7995/12969",
+      "title": "Executable but Wrong: Verifier-Grounded Contracts and Counterexamples for LLM-Generated Music Programs",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://engrxiv.org/preprint/view/7995",
+      "title": "Executable but Wrong: Verifier-Grounded Contracts and Counterexamples for LLM-Generated Music Programs",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://github.com/ruvnet/ruvector/issues/994",
+      "title": "Reproduce edit-local KV cache repair for mutable agent memory ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/papers?q=repair%20hypotheses",
+      "title": "Daily Papers",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://jandisleigenova.com/artigos/pdfs/testing-task-relative-epistemic-autonomy-perceptual-twins-v2-1-1-assinado.pdf",
+      "title": "Testing Task-Relative Epistemic Autonomy in Artificial Agents: The Perceptual Twins Benchmark",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample",
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://journal.duc.edu.iq/index.php/djst/article/download/828/620",
+      "title": "Demystifying LLM-Based Software Engineering Agents: A Review of Capabilities, Benchmarks, and Failure Modes",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://journal.duc.edu.iq/index.php/djst/article/view/828",
+      "title": "Demystifying LLM-Based Software Engineering Agents: A Review of Capabilities, Benchmarks, and Failure Modes",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/979-8-8688-3109-6_10",
+      "title": "The Agentic AI Testing Lifecycle",
+      "depth": "discovery_only",
+      "queries": [
+        "software repair agent self inflicted regressions patch rollback checkpoint evidence"
+      ]
+    },
+    {
+      "url": "https://note.com/betaitohuman/n/na28a49d6861e",
+      "title": "Why AI Agents Can Now Identify the Root Cause of Their ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://openreview.net/forum?id=aU7tabEHsu",
+      "title": "Causal Decomposition of LLM Agent Failure via Oracle-State Intervention",
+      "depth": "blocked_verification_page",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ],
+      "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DaU7tabEHsu"
+    },
+    {
+      "url": "https://openreview.net/forum?id=ReR8NeNGJr",
+      "title": "Minimal Execution Patches for Causal Debugging of Tool-Using Agents",
+      "depth": "blocked_verification_page",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ],
+      "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DReR8NeNGJr"
+    },
+    {
+      "url": "https://openreview.net/forum?id=zj6bD7KucC",
+      "title": "Proof-Carrying Neurosymbolic Supervision: State, Logic-Governed Decisions, and Test-Evidence Reuse",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://openreview.net/pdf?id=1LRXfSolbN",
+      "title": "[PDF] EVALUATING MEMORY REPAIR AND RE-READING IN ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://openreview.net/pdf?id=aU7tabEHsu",
+      "title": "Causal Decomposition of LLM Agent Failure via Oracle-State Intervention",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://openreview.net/pdf?id=nv1jzr0FaZ",
+      "title": "Verify What Matters: Budgeted Verification for Tool-Using ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://openreview.net/pdf?id=ReR8NeNGJr",
+      "title": "Minimal Execution Patches for Causal Debugging of Tool-Using Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://openreview.net/pdf?id=zj6bD7KucC",
+      "title": "Proof-Carrying Neurosymbolic Supervision: State, Logic-Governed Decisions, and Test-Evidence Reuse",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7234438",
+      "title": "When Agents Call Agents: Failure Propagation Patterns in Multi-Model Agentic Pipelines",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7592567",
+      "title": "When Does LLM Test Repair Destroy Bug-Revealing Tests? A Cost-Accounted Study on Real Repository Defects",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/7614038.pdf?abstractid=7614038&mirid=1",
+      "title": "Incremental Repair of Agent Memory and Plans after ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence",
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7234438",
+      "title": "When Agents Call Agents: Failure Propagation Patterns in Multi-Model Agentic Pipelines",
+      "depth": "discovery_only",
+      "queries": [
+        "coding agents causal failure attribution oracle interventions trajectory repair benchmark"
+      ]
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7592567",
+      "title": "When Does LLM Test Repair Destroy Bug-Revealing Tests? A Cost-Accounted Study on Real Repository Defects",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/07d6332ae36730707fddddba736d7b6c-Paper-Conference.pdf",
+      "title": "Swe-bench multimodal: Do ai systems generalize to visual software domains?",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/07d6332ae36730707fddddba736d7b6c-Abstract-Conference.html",
+      "title": "Swe-bench multimodal: Do ai systems generalize to visual software domains?",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://quizlet.com/335849169/prelude-to-programming-chapter-5-repetition-structures-looping-part-2-flash-cards/",
+      "title": "Prelude to Programming: Chapter 5 ~ Repetition Structures",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://quizlet.com/503456105/chapter-6-repeating-instructions-flash-cards/",
+      "title": "Chapter 6 - Repeating Instructions Flashcards",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://quizlet.com/555186607/looping-constructs-flash-cards/",
+      "title": "Looping Constructs Flashcards",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://repositum.tuwien.at/bitstream/20.500.12708/224666/1/Hrubec%20Nicolas%20-%202025%20-%20Reducing%20Token%20Usage%20of%20Software%20Engineering%20Agents.pdf",
+      "title": "Reducing Token Usage of Software Engineering Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://repositum.tuwien.at/handle/20.500.12708/224666",
+      "title": "Reducing Token Usage of Software Engineering Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://search.proquest.com/openview/9f07f14d73ab4e5548613fa899a2e848/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "title": "Scaling Environments and Verifiers for Software Engineering Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://search.proquest.com/openview/9f07f14d73ab4e5548613fa899a2e848/1.pdf?pq-origsite=gscholar&cbl=18750&diss=y",
+      "title": "Scaling Environments and Verifiers for Software Engineering Agents",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://steamcommunity.com/app/381210/discussions/0/5019836142093391434/?l=norwegian&ctp=4",
+      "title": "''Looping'' Doesnt Exist Anymore. :: Dead by Daylight ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://studenttheses.uu.nl/server/api/core/bitstreams/036b1a23-0023-41d6-afc4-8cb20aba1f26/content",
+      "title": "VibeOracle: Generation and Automated Repair of Formal Specifications and Assertions",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample",
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://tcsisr.org/index.php/ojs/article/view/98/97",
+      "title": "A Verification-Guided Multi-Agent Framework for Reliable RTL Generation and Optimization",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://ttu-ir.tdl.org/bitstreams/35b71f8f-1ce2-46f6-a6a9-4c423343c7b1/download",
+      "title": "Automated Educational Feedback Generation using Large Language Models",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://ttu-ir.tdl.org/items/048bf18a-a528-40f2-9ae9-72e5a424f357",
+      "title": "Automated Educational Feedback Generation using Large Language Models",
+      "depth": "discovery_only",
+      "queries": [
+        "Validation Evidence LLM Repair Agents buggy state candidate gold feedback"
+      ]
+    },
+    {
+      "url": "https://ungated.research.bowdoin.edu/article/4357",
+      "title": "Record-Keeping and Cooperation in Large Societies",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2608.28363",
+      "title": "EvoUndo: Recoverability-Constrained Self-Evolution for ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://www.chegg.com/homework-help/questions-and-answers/common-error-associated-loops-n-q-error--infinite-loop-b-syntax-c-bounds-d-one-q183489755",
+      "title": "Solved The most common error associated with loops is a(n)",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://www.getzep.com/blog/defending-agent-memory-poisoning/",
+      "title": "Defending Agent Memory Against Poisoning | Zep Blog",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/deadbydaylight/comments/w2nl8p/how_to_get_better_at_looping/",
+      "title": "How to get better at looping? : r/deadbydaylight",
+      "depth": "discovery_only",
+      "queries": [
+        "\"Looping Is Not Reliability\" \"State-Bound\""
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Emmanuel-Ajala-8/publication/415248246_Characterizing_Large_Language_Model_Failure_Modes_in_Code_Refactoring_and_Multi-Turn_Reasoning_A_Controlled_Study_Design/links/6ac3dc93b43d142169d07fc5/Characterizing-Large-Language-Model-Failure-Modes-in-Code-Refactoring-and-Multi-Turn-Reasoning-A-Controlled-Study-Design.pdf",
+      "title": "Characterizing Large Language Model Failure Modes in Code Refactoring and Multi-Turn Reasoning: A Controlled Study Design",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty",
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Jeremy-Rodgers-3/publication/415075182_Learning_Effective_Interfaces_from_Opaque_Stochastic_Systems_Capacity_Selection_and_Validation_Limits/links/6abdfffeb43d142169d0185a/Learning-Effective-Interfaces-from-Opaque-Stochastic-Systems-Capacity-Selection-and-Validation-Limits.pdf",
+      "title": "Learning Effective Interfaces from Opaque Stochastic Systems: Capacity, Selection, and Validation Limits",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample",
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/profile/Miquel-Alonso/publication/413541923_A_New_Software_Paradigm_Trained_Systems_Large_Language_Models_Agents_Verification_Harnesses_and_Proof-Carrying_Software/links/6a8ae55de020b255d9161ce3/A-New-Software-Paradigm-Trained-Systems-Large-Language-Models-Agents-Verification-Harnesses-and-Proof-Carrying-Software.pdf",
+      "title": "A New Software Paradigm: Trained Systems, Large Language Models, Agents, Verification Harnesses, and Proof-Carrying Software",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty",
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/publication/410673917_Evidence-Verified_LLM_Agents_for_Safe_Backend_Incident_Remediation",
+      "title": "Evidence-Verified LLM Agents for Safe Backend Incident Remediation",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-10610100/latest",
+      "title": "Testing JSON Schema Instruction Artifacts: Distributional Robustness under Validation-Equivalent Serialization and JSON Mode",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-10610100/latest.pdf",
+      "title": "Testing JSON Schema Instruction Artifacts: Distributional Robustness under Validation-Equivalent Serialization and JSON Mode",
+      "depth": "discovery_only",
+      "queries": [
+        "program repair sequential hypothesis testing semantic equivalence metamorphic tests oracle uncertainty"
+      ]
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-10946121/latest",
+      "title": "TOMAgent: Budget-Aware Test Opportunity Modeling for Reliability-Oriented Multi-Agent Unit Test Generation",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://www.researchsquare.com/article/rs-10946121/latest.pdf",
+      "title": "TOMAgent: Budget-Aware Test Opportunity Modeling for Reliability-Oriented Multi-Agent Unit Test Generation",
+      "depth": "discovery_only",
+      "queries": [
+        "active test generation program repair patch selection information gain uncertain oracle counterexample"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306457326005753",
+      "title": "RePAIR: Counterfactual local rollback for mixed-edit LLM ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"agent\" \"counterfactual\" \"edit\" \"rollback\" repair evidence"
+      ]
+    },
+    {
+      "url": "https://www.themoonlight.io/tw/review/authorization-closure-graph-minimal-repair-for-llm-agents-with-evolving-user-instructions",
+      "title": "[論文評述] Authorization Closure Graph: Minimal Repair for LLM ...",
+      "depth": "discovery_only",
+      "queries": [
+        "\"repair\" \"selective\" \"invalidation\" \"evidence\" agent"
+      ]
+    },
+    {
+      "url": "https://www.thesesjournal.com/index.php/1/article/download/3548/2702",
+      "title": "AUTONOMOUS SOFTWARE ENGINEERING WITH LARGE LANGUAGE MODELS SELF-HEALING CODE GENERATION, VERIFICATION, AND CONTINUOUS …",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    },
+    {
+      "url": "https://www.thesesjournal.com/index.php/1/article/view/3548",
+      "title": "AUTONOMOUS SOFTWARE ENGINEERING WITH LARGE LANGUAGE MODELS SELF-HEALING CODE GENERATION, VERIFICATION, AND CONTINUOUS …",
+      "depth": "discovery_only",
+      "queries": [
+        "software engineering agent edit tool interface small language model error recovery SWE agent ACI ablation"
+      ]
+    }
+  ]
+}

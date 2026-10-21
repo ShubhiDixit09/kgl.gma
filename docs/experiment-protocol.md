@@ -82,6 +82,17 @@ independent tasks for a robust performance estimate.
 
 ## Experiment 1: qualified evidence versus ordinary repair
 
+**Provenance correction, 22 October 2026:** the condensed COMMON instruction in
+the first builder revision was not byte-identical to the measured hygiene policy.
+Use `python -m scripts.build_pilot --measured-baseline --output <new-directory>`
+for the frozen screening suite. Its baseline config SHA256 is
+`1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91`.
+`kaggle_smoke.prepare_agent('baseline')` and
+`kaggle_smoke.prepare_agent('qualified_evidence')` use the same recovered config.
+Include the versioned experiments/measured-smoke-2026-10-21 directory when copying
+the repo into an offline notebook. Config recovery verifies against the original
+notebook result hashes. It does not recover kernel state or missing trace files.
+
 Change only the prompt intervention: an issue-grounded behavioral claim, a
 baseline-qualified frozen reproducer when cheap, and one valid neighboring case.
 Both arms get identical tool, time and token caps. Extra tests must fit within
@@ -135,3 +146,13 @@ manifest the official evaluator requires.
 ZIP checks do not validate YAML schemas, include recursion, skill constraints,
 single-model consistency or runtime behavior. Run the official validator before
 upload. No paid compute or competition submission has been initiated.
+
+## Recovery research follow-up
+
+The 22 October [research extension](../research/recovery-research-2026-10-22.md)
+reviews nine additional primary papers and documents close overlap with
+buggy-state replay, error lifecycles and dependency-guided memory rollback.
+The [factorial recovery design](../experiments/recovery-factorial-v1.json) is
+design-only. It does not replace or change the frozen six-task screening suite.
+Its checkpoint comparison requires a verified continuation interface and a
+separate end-to-end deployment evaluation before it could support a claim.

@@ -2,7 +2,7 @@
 
 Research and implementation workspace for [Google's Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
 
-**Status, 21 October 2026:** the official Python 3.12/L4 harness has been run with
+**Status, 22 October 2026:** the official Python 3.12/L4 harness has been run with
 the allowed 12B Gemma base. A fixed-budget baseline failed one training task; an
 adaptive checkpoint-and-hygiene policy then resolved it with only the intended
 source file in the patch. This is a development result on one public task, not a
@@ -16,6 +16,7 @@ has been made by this project.
 - [Verification and compute allocation review](research/verification-literature.md)
 - [Preservation conditions and causal debugging](research/causal-verification-extensions.md)
 - [Budget, failure recovery and context evidence](research/budget-and-context-extensions.md)
+- [New recovery research: workspace restoration and claim retraction](research/recovery-research-2026-10-22.md)
 - [Gemma and direct competition prior art](research/gemma-and-competition-prior-art.md)
 - [Local notes: concepts, corrections and experiments](research/local-notes-synthesis.md)
 - [Local PDF inventory](research/local-notes-manifest.json)
@@ -24,6 +25,7 @@ has been made by this project.
 - [Official-stack recovery notes](docs/runtime-recovery.md)
 - [First official-stack measurement](results/official-smoke-2026-10-21.json)
 - [Frozen six-task follow-up suite](experiments/frozen-suite-v2.json)
+- [Exact recovered smoke configurations](experiments/measured-smoke-2026-10-21/manifest.json)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

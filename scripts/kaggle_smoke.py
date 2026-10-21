@@ -60,22 +60,18 @@ def bootstrap():
     importlib.invalidate_caches()
 
 
-def prepare_agent():
+def prepare_agent(variant='baseline'):
     from adk_submission import validate_directory
     from adk_submission.discovery import discover_declared_models
-    from scripts.build_pilot import COMMON
-    agent = WORK / 'baseline'
+    from scripts.build_pilot import EVIDENCE, measured_config
+    if variant not in ('baseline', 'qualified_evidence'):
+        raise ValueError('Unknown screening variant')
+    config = measured_config(MODEL)
+    if variant == 'qualified_evidence':
+        config['instruction'] += EVIDENCE
+    agent = WORK / variant
     agent.mkdir(parents=True, exist_ok=False)
-    config = {
-        'agent_class': 'LlmAgent', 'name': 'repair', 'model': MODEL,
-        'instruction': COMMON,
-        'tools': ['run_command', 'get_status', 'submit_patch'],
-        'generate_content_config': {
-            'temperature': 0.2, 'seed': 17, 'max_output_tokens': 8192,
-            'thinking_config': {'thinking_budget': 2048, 'include_thoughts': True},
-        },
-    }
-    (agent / 'agent.yaml').write_text(json.dumps(config, indent=2), encoding='utf-8')
+    (agent / 'agent.yaml').write_bytes(json.dumps(config, indent=2).encode('utf-8'))
     (agent / 'eval_config.yaml').write_text(json.dumps({'evaluation': {
         'timeout_seconds': 90, 'max_tool_calls': 40,
         'max_time_minutes': 5, 'max_turns': 60,

@@ -1,0 +1,53 @@
+{
+  "name": "workspace-and-claim-recovery-v1",
+  "date": "2026-10-22",
+  "status": "design_only_not_executed_not_a_frozen_confirmatory_test",
+  "hypothesis": "Workspace restoration and retraction of claims supported by discarded code states have a useful interaction in Gemma repair continuation.",
+  "prerequisites": [
+    "Complete the unchanged frozen-suite-v2 screening comparison using the exact recovered baseline.",
+    "Measure natural self-induced failures with observational instrumentation before setting sample size.",
+    "Verify a permitted deployment implementation and a reproducible offline checkpoint continuation interface.",
+    "Read or explicitly disclose unavailable full text of Looping Is Not Reliability, DOI 10.1145/3843282.3844438."
+  ],
+  "arms": [
+    {"id": "neither", "restore_workspace": false, "retract_affected_claims": false},
+    {"id": "workspace_only", "restore_workspace": true, "retract_affected_claims": false},
+    {"id": "claims_only", "restore_workspace": false, "retract_affected_claims": true},
+    {"id": "both", "restore_workspace": true, "retract_affected_claims": true}
+  ],
+  "active_control": "Match observation availability, message length, directive strength and delivery timing; use a generic reminder without claim-specific retraction.",
+  "checkpoint_selection": "First eligible checkpoint per natural trajectory under an outcome-blind runtime trigger. Retain untriggered tasks in the full-trajectory denominator.",
+  "primary_outcome": "Official final task resolution on unseen task instances, evaluated separately from the actor.",
+  "secondary_outcomes": [
+    "Conditional recovery from a selected checkpoint",
+    "Natural trigger frequency and false attribution rate with unknown cases retained",
+    "Recurrence after restoration",
+    "Loss of previously supported unrelated work",
+    "Time, tool calls and generated tokens through final submission"
+  ],
+  "paired_controls": [
+    "Same actor base, task snapshot, prefix, seed schedule, probes and declared environment",
+    "Same total wall and tool caps; charge prefix, detection, snapshot, restoration and replay",
+    "Gold patches and grading labels restricted to the scorer",
+    "First checkpoint per task for primary conditional analysis; cluster repeated seeds by task",
+    "Run every specified arm and retain errors, missing continuations and timeouts"
+  ],
+  "interaction_estimand": "(both - workspace_only) - (claims_only - neither)",
+  "limits": [
+    "Checkpoint continuations are conditional mechanism evidence, not end-to-end deployment scores.",
+    "Restoring source files does not restore process state, refund runtime, or reverse external effects.",
+    "An exit-code difference does not establish oracle correctness or isolated causality.",
+    "A complete natural-language claim dependency graph is not available; missing support edges remain a measured limitation.",
+    "No novelty or performance improvement is established by this design."
+  ],
+  "reject_or_simplify_if": [
+    "A simple checkpoint/editor baseline matches the gain",
+    "Natural self-induced failures are too rare for the overhead",
+    "The trigger confuses inherited failures with edit-induced ones",
+    "Retraction discards useful evidence or repeats failed repairs",
+    "Only evidence quality improves while resolution and cost do not"
+  ],
+  "task_ids": [],
+  "sample_size": null,
+  "sample_size_note": "Set using outcome-blind incidence and paired-discordance estimates before inspecting any confirmatory outcomes."
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-22",
+  "status": "built_and_locally_checked_not_run",
+  "suite": "experiments/frozen-suite-v2.json",
+  "suite_canonical_json_sha256": "2a3a3c10abe799cb93665a0cefbdc49e248f6470706eae7ea2a1785a23115d9a",
+  "canonicalization": "UTF-8 json.dumps(parsed_json, sort_keys=True, separators=(',', ':')), without trailing newline",
+  "baseline_agent_sha256": "1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91",
+  "qualified_evidence_agent_sha256": "e6c855a874b310f16c963c6f5b2a6b9b3bc176d48fa03b7e91abe5305e75716b",
+  "command": "python -m scripts.build_pilot --measured-baseline --output <new-directory>",
+  "checks": [
+    "Baseline agent bytes match the recorded successful hygiene smoke hash",
+    "Evidence arm differs only in instruction",
+    "Both ZIP envelopes pass local preflight checks"
+  ],
+  "limits": "Local checks do not establish official ADK compilation, runtime validity, or repair performance. The six-task suite remains unchanged."
+}

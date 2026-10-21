@@ -18,6 +18,15 @@ attribution is retained in the notebook and on Kaggle.
 Run `python scripts/audit_notebook_backup.py notebooks/official-smoke-2026-10-21.ipynb`
 to check all three saved result records without executing any notebook code.
 
+The exact measured agent configs are recovered in
+`experiments/measured-smoke-2026-10-21/`. Run
+`python -m scripts.recover_smoke_configs notebooks/official-smoke-2026-10-21.ipynb`
+to verify that all three configs reproduce their recorded hashes. The parser
+reads only a restricted set of literal assignments; it never executes cells.
+The later condensed COMMON prompt is an unmeasured variant, not the successful
+smoke policy. `build_pilot --measured-baseline` and `kaggle_smoke.prepare_agent()`
+now use the recovered hygiene policy for the follow-up comparison.
+
 ## Scope and gaps
 
 The exported cell outputs contain the result summaries and rendered agent traces.

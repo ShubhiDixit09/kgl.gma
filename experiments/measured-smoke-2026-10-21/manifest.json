@@ -1,0 +1,25 @@
+{
+  "notebook_sha256": "0c448888dca30a5000d145ee4acecfa1eb09ee975f95ec1b778b166787f84980",
+  "recovery_method": "restricted_literal_AST_no_cell_execution",
+  "assignment_cells_zero_based": {
+    "MODEL_NAME": 4,
+    "instruction": 14,
+    "smoke_agent": 14,
+    "recovery_instruction": 15,
+    "hygiene_instruction": 19
+  },
+  "configs": {
+    "minimal_baseline": {
+      "file": "minimal_baseline.json",
+      "sha256": "1afa35f2aa1925f8952fc63efca782d0c85524a616632a1897239158c26c30f3"
+    },
+    "checkpoint_recovery": {
+      "file": "checkpoint_recovery.json",
+      "sha256": "c163be01784557490bec3352533235571b8835437f299b23d50d217c2d5521d4"
+    },
+    "checkpoint_recovery_with_hygiene_gate": {
+      "file": "checkpoint_recovery_with_hygiene_gate.json",
+      "sha256": "1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91"
+    }
+  }
+}
