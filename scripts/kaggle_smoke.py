@@ -130,7 +130,7 @@ async def evaluate(agent, models, adapters, task_id):
     )
     result = await Evaluator(config).evaluate_task(task=task, task_index=1, total_tasks=1)
     patch = result.agent_patch or ''
-    # Preserve the exact generated patch independently of optional harness writers.
+    # Save the patch even when the harness's optional output writers are disabled.
     patch_dir = WORK / 'results' / Path(agent).name / 'patches'
     patch_dir.mkdir(parents=True, exist_ok=True)
     if not re.fullmatch(r'[A-Za-z0-9_-]+', task_id):
@@ -148,10 +148,9 @@ async def evaluate(agent, models, adapters, task_id):
 
 
 async def evaluate_suite(agent, models, adapters, task_ids, *, on_task=None):
-    """Run a precommitted ordered task list and persist every outcome.
+    """Run the frozen task list in order, journaling successes and failures.
 
-    The caller must load task IDs from a versioned frozen-suite file. This helper
-    deliberately has no early-stop-on-failure path.
+    Load task IDs from the versioned suite. Use a new directory for each run.
     """
     task_ids = list(task_ids)
     if not task_ids or len(task_ids) != len(set(task_ids)):
@@ -163,7 +162,7 @@ async def evaluate_suite(agent, models, adapters, task_ids, *, on_task=None):
     if output.exists() or journal.exists():
         raise FileExistsError('Use a new run directory; existing results must not be overwritten')
     rows = []
-    # Exclusive creation also prevents two concurrent runs sharing this journal.
+    # A second writer must not share this run's journal.
     with journal.open('x', encoding='utf-8') as stream:
         header = {'event': 'run_started', 'task_ids': task_ids,
                   'agent_config_sha256': hashlib.sha256(agent_bytes).hexdigest()}
@@ -176,7 +175,7 @@ async def evaluate_suite(agent, models, adapters, task_ids, *, on_task=None):
                 row = await evaluate(agent, models, adapters, task_id)
                 row['execution_status'] = 'completed'
             except Exception as exc:
-                # Keep infrastructure errors distinct from scored wrong repairs.
+                # An evaluator exception is separate from a graded failed repair.
                 row = {'task_id': task_id, 'resolved': None,
                        'execution_status': 'evaluation_error',
                        'error_type': type(exc).__name__,

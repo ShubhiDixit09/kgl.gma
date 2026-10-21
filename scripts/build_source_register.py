@@ -1,7 +1,6 @@
-"""Build a reviewer index from preserved research ledgers; never fetch new sources.
+"""Index the saved research ledgers without fetching or reclassifying sources.
 
-Exact URLs are deduplicated. Reading depth remains attached to each original
-ledger record; a discovery hit cannot acquire a reviewed status through this tool.
+Deduplicate exact URLs and retain the reading scope of each original record.
 """
 import argparse
 import hashlib
@@ -64,7 +63,7 @@ def build_register(directory):
             entry['appearances'].append({
                 'ledger': filename, 'synthesis': report, 'original_status': status,
                 'display_status': DEPTHS.get(status, status or 'unspecified'),
-                # Preserve all provenance, queries, limits, final URLs and evidence notes.
+                # Keep the original record alongside the display fields.
                 'original_record': record,
             })
     narrative_occurrences = 0

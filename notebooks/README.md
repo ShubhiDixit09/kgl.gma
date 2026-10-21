@@ -1,12 +1,11 @@
-# Archived experiments
+# Notebooks and run records
 
 ## Recovery support lab, 22 October
 
-`recovery-ledger-lab-2026-10-22.ipynb` is a self-contained seven-cell CPU companion,
-built by `scripts/build_recovery_lab_notebook.py`. It embeds the research pack,
-the observation/support instruments, six focused tests and a deliberately
-constructed corruption/restoration example. Run All passed locally. It requires
-no GPU, models, attached competition inputs, internet or third-party packages.
+`recovery-ledger-lab-2026-10-22.ipynb` runs the support ledger's six checks and a
+small corruption/restoration example. Build it with
+`scripts/build_recovery_lab_notebook.py`. It carries its source and research notes,
+and needs only CPU and the Python standard library.
 
 After restoring the example's exact source bytes, the old syntax-failure claim
 and dependent next-action claim require review, while independent contract support
@@ -14,9 +13,8 @@ survives. This is bookkeeping validation with manually declared support edges.
 No model acts, no context is erased, and the four-arm recovery experiment remains
 unexecuted. See `docs/support-ledger.md` for limitations and the next measurement.
 
-The running Version 2 screening notebook remains unchanged. The CPU companion is
-a separate artifact so instrumentation development cannot alter that frozen run.
-Cloud execution status must be recorded separately from the local Run All check.
+The lab is separate from the Version 2 GPU screen, whose tasks and policies stay
+fixed. Local execution and the saved Kaggle run are recorded independently.
 
 Kaggle Version 1 of the private companion completed successfully in **28.6s on
 CPU**, run ID **360897385**. All six instrument checks passed. The executed export
@@ -33,17 +31,16 @@ https://www.kaggle.com/code/shubhidixit06/gemma-research-recovery-support-lab?sc
 
 ## Frozen screening notebook, 22 October
 
-`frozen-screening-v2-2026-10-22-r1.ipynb` is the current clean eight-cell notebook built by
-`scripts/build_screening_notebook.py`. It embeds the allowed local source files,
-exact measured policies, six-task manifest, reviewer bibliography and original
-source ledgers, so the offline Kaggle kernel needs no private GitHub credentials.
-The first cell checks the compressed source-pack digest before writing files.
+`frozen-screening-v2-2026-10-22-r1.ipynb` runs the two-policy comparison on six
+fixed tasks. `scripts/build_screening_notebook.py` bundles the exact policies,
+task manifest, source and research records into eight cells. The offline kernel
+needs no GitHub credentials. The first cell verifies the source-pack hash.
 
 The comparison is the frozen baseline versus the same policy plus qualified
 evidence; it does not implement the untested factorial recovery proposal.
 Each task flushes its journal/patch before a hashed ZIP checkpoint is refreshed.
-The ZIP is a byte-verified artifact copy, not a process-state backup or proof that
-Kaggle has retained cloud outputs before the committed run completes.
+The ZIP preserves copied files and their hashes. It cannot resume a process or
+guarantee that Kaggle has retained outputs before the committed run finishes.
 
 Use the existing compatible notebook with its three required input resources,
 original 1 July environment (Python 3.12), four L4 GPUs and internet disabled.
@@ -53,8 +50,7 @@ Keep the earlier version intact; do not Run All the old exploratory archive.
 The file without `-r1` is the first import candidate, retained for provenance.
 Revision 1 includes the prior smoke archive and remaining reviewer-guide targets
 in its offline source pack, and records interrupted/failed execution explicitly.
-Importing a notebook into the editor does not prove that a saved cloud version or
-a GPU experiment has completed; record those confirmations separately.
+An imported draft and a completed cloud run are separate records.
 
 Kaggle accepted the current revision as **Version 2**, run ID **360894035**, named
 `2026-10-22 frozen six-task comparison` using Save & Run All on four L4 GPUs.
@@ -99,14 +95,12 @@ now use the recovered hygiene policy for the follow-up comparison.
 
 ## Scope and gaps
 
-The exported cell outputs contain the result summaries and rendered agent traces.
-The stopped session's standalone `/kaggle/working` artifacts have NOT been verified
-as saved: the cloud Output tab listed no files when inspected. Do not confuse a
-Quick Save of cells with a backup of that filesystem, kernel variables, or `/tmp`.
-No training was run, so there are no trained weights to recover.
+The original export retains result summaries and rendered agent traces. Its
+standalone `/kaggle/working` files were not recovered: the Output tab listed no
+files when inspected. Quick Save preserved the cells, not the session filesystem
+or kernel state. No training was run, so there are no trained weights to recover.
 
-For subsequent runs, persist results and patches after EACH task, export the
-artifact directory while the session is still live, verify the downloaded hashes,
-and only then stop the session. Retain a private Kaggle version plus a local copy
-and a GitHub commit for each completed milestone. Keep competition input bundles,
-reference answers, credentials and weights out of Git.
+Subsequent runs save results and patches after each task. Download and verify
+artifacts before stopping a session, and keep the Kaggle version, local copy and
+Git record together. Competition inputs, reference answers, credentials and
+weights stay outside Git.

@@ -1,4 +1,4 @@
-"""Conservative ZIP envelope checks; NOT the official YAML/compiler validator."""
+"""Check ZIP paths, extensions and size before using the official validator."""
 import argparse
 from pathlib import Path, PurePosixPath
 import stat

@@ -1,36 +1,38 @@
 # Tracking what survives a discarded edit
 
-`agent_tools/support_ledger.py` is an executable instrument for the next recovery
-study. It checks whether a recorded observation still matches its declared source
-files and probe artifacts, then follows explicit support links to claims. It does
-not edit files, execute recorded commands, infer claim truth, restore a workspace,
-erase the model's context, or choose a repair.
+`agent_tools/support_ledger.py` checks recorded observations against their declared
+source files and probe artifacts, then follows support links to claims. The output
+is a list of claims that need review. Assessment is read-only: the helper does not
+rerun commands or change the agent's workspace or context.
 
-This separates three questions that a simple rollback conflates:
+The record keeps track of three things:
 
 1. Which bytes were restored?
 2. Which observations still refer to the current declared inputs?
 3. Which recorded conclusions have lost every declared support alternative?
 
-Each claim declares `support_sets`. References within one set are all required;
-separate sets are alternatives. Losing one branch must not discard a genuinely
-independent branch. Claims may reference observations or earlier claims only;
-cycles and empty support sets cannot manufacture evidence. A claim with no sets
-is explicitly unsupported. Missing or unreadable scope is unknown. One known
-stale conjunct invalidates that whole branch even if another conjunct is unknown.
+Each claim declares `support_sets`. All references in one set are required;
+separate sets are alternatives. For example, `[["a", "b"], ["c"]]` means that
+both `a` and `b`, or `c` alone, can support the claim. Losing `a` should leave the
+`c` branch intact.
 
-`matches_declared_inputs` deliberately does not mean correct. We do not verify
-that a support edge logically entails the claim, that an expected result is
-justified, or that the explicit file list covers dependencies/environment/history.
-A matching timeout remains a timeout, not a passed test. Every semantic verdict
-is `unresolved`. Explicit revocations remain effective after byte restoration;
-ordinary staleness can disappear if the declared inputs match again.
+References must name observations or earlier claims. Cycles and empty support
+sets are rejected; a claim with no sets is unsupported. Unreadable inputs produce
+an unknown status. A known stale reference breaks its branch even if another
+reference in that branch is unknown.
 
-The instrument needs recorded observations from `agent_tools.evidence.observe`
-and caller-declared claims. It cannot recover a reliable causal graph from an
-arbitrary transcript. This manual declaration cost and missing-edge rate must be
-measured before deployment. The checked-in helper has not been installed in a
-competition agent, and skill packaging/official validation remain future work.
+`matches_declared_inputs` means the recorded files still match. It says nothing
+about whether the claim follows from the observation, the test expectation is
+right, or the file list covers every dependency. A matching timeout is still a
+timeout. Every semantic verdict remains `unresolved`.
+
+Explicit revocations persist after byte restoration. Ordinary staleness can
+disappear if the declared inputs match again.
+
+Inputs come from `agent_tools.evidence.observe`, with claims and support links
+declared by the caller. Missing links and declaration cost are open problems for
+the next study. The helper has not yet been packaged or validated as a competition
+skill.
 
 ## Reproduce the constructed case
 
@@ -46,18 +48,17 @@ observation is stale and its dependent next-action claim requires review. The
 separate contract fixture survives. This checks bookkeeping on a constructed
 case; it is not a Gemma experiment, a causal effect estimate or a repair score.
 
-## Research connection and next decision
+## Next experiment
 
-The [recovery review](../research/recovery-research-2026-10-22.md) documents the
-closest prior art: state-bound validation, error lifecycles and dependency-guided
-memory rollback. No general algorithmic novelty is claimed here. Our intended
-contribution requires finding a useful, inexpensive deployment intervention in
-this competition's actual Gemma/tool interface.
+The [recovery review](../research/recovery-research-2026-10-22.md) covers the closest
+prior art: state-bound validation, error lifecycles and dependency-guided memory
+rollback. These mechanisms are established; the question here is whether a small
+support record can help Gemma recover within the competition budget.
 
 Keep the running frozen six-task comparison unchanged. Next, instrument a fresh
 training slice in shadow mode: do not deliver the assessment to the actor. Measure
 coverage, unknown dependencies, declaration cost, false blame and natural trigger
 frequency. Only then implement and compare workspace restoration and explicit
 claim retraction in the [factorial design](../experiments/recovery-factorial-v1.json).
-The instrument does not itself implement those four interventions. Independent
-end-to-end task resolution under equal budgets remains the deciding outcome.
+The ledger does not implement those four interventions. Final task resolution
+under equal budgets will decide whether the added machinery is worth keeping.

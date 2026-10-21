@@ -1,7 +1,6 @@
-"""Audit public tasks and export allowlisted observations for a local runner.
+"""Split public task snapshots and export only the fields the actor may see.
 
-Outputs remain local. The official grader still needs the original full manifest.
-This is a data boundary, not a sandbox: never mount the source manifest in an agent.
+Keep the full manifest with the scorer. Filtering fields does not sandbox a run.
 """
 import argparse
 from collections import Counter, defaultdict
@@ -39,8 +38,7 @@ def prepare(rows):
         repos[row["repo"]] += 1
     if not observations:
         raise ValueError("Empty task manifest")
-    # A deterministic pilot split; related snapshots never cross partitions.
-    # This is within-repository validation, NOT unseen-repository evaluation.
+    # Group shared snapshots before splitting. Repositories still span both sets.
     split = {"train": [], "development": []}
     for (repo, commit), ids in sorted(groups.items()):
         digest = hashlib.sha256(f"gemma-pilot-v1:{repo}:{commit}".encode()).digest()

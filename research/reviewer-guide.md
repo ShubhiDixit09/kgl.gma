@@ -1,9 +1,9 @@
-# Research evidence for reviewers
+# Research and experiment index
 
-This project studies repository repair with an allowed Gemma 4 model under the
-competition's execution constraints. Our research supports explicit experimental
-choices and limitations. Citation volume is not evidence that a method is novel
-or that our agent performs well.
+The current question comes from an editing failure: after an agent discards a bad
+change, can it identify the conclusions that depended on that change? The
+[recovery review](recovery-research-2026-10-22.md) develops the question and compares
+it with existing validation, diagnosis and memory-rollback methods.
 
 ## Suggested reading route
 
@@ -18,32 +18,31 @@ or that our agent performs well.
 | Which mechanism remains a proposal? | [Workspace/claim-recovery factorial design](../experiments/recovery-factorial-v1.json), explicitly marked unexecuted |
 | What is executable in the new recovery work? | [Support bookkeeping instrument](../docs/support-ledger.md) and [CPU notebook](../notebooks/recovery-ledger-lab-2026-10-22.ipynb); constructed checks only, no model intervention or gain |
 
-## Evidence boundaries
+## Interpreting the results
 
-**Prior work:** reported results belong to their authors and retain their original
-models, datasets and budgets. Our reviews distinguish what a paper found, what it
-assumes, what remains unresolved, and why the finding may fail to transfer to
-Gemma. Reading selected methods/results sections is not an independent reproduction.
+Published results retain their original models, datasets and budgets. Each review
+records the sections read and the limits of applying the findings to Gemma.
+Reading a paper's methods and results is not a reproduction.
 
-**Our measurements:** three adaptive development runs on the same public training
-task establish that the official 12B stack ran and produced different outcomes
-under different policies. They do not establish a held-out improvement. The saved
-notebook contains failed setup cells and is an archive, not a clean Run All workflow.
-Its missing standalone filesystem artifacts and the submission/timeout ambiguity
-are disclosed in the associated notes.
+The three initial smoke runs all used the same public training task. Later policies
+were informed by its earlier failures, so these runs do not establish a held-out
+improvement. The archived notebook includes failed setup cells and a
+submission/timeout ambiguity. Missing standalone artifacts are documented with
+the archive. The later CPU lab checks support bookkeeping with hand-declared
+links; it contains no model intervention.
 
-**Our hypotheses:** combining workspace restoration with retraction of claims
-supported by discarded states remains untested. Rollback, state-bound evidence,
-dependency-guided memory repair, incumbent retention and differential validation
-have substantial prior art. The reviews identify that overlap explicitly.
+Combining workspace restoration with retraction of affected claims remains
+untested. Rollback, state-bound evidence, dependency-guided memory repair,
+incumbent retention and differential validation already have substantial prior
+art. The proposed interaction needs an experiment; the bibliography does not
+settle novelty.
 
-**Reading depth:** the bibliography preserves recorded scopes rather than assigning
-every source a "read" label. The complete register also retains irrelevant search
-hits, abstracts, retrieval failures and browser-verification pages. A citation that
-appears in a synthesis without a structured reading record is labeled accordingly.
-PDF/HTML aliases and source versions remain separate URLs; counts are not paper counts.
+The bibliography records reading depth. The full register also includes irrelevant
+search hits, abstracts and failed retrievals. Citations without a structured
+reading record are marked as such. PDF/HTML aliases and versions remain separate
+URLs; the URL count is not a count of papers read.
 
-## Research workstreams and preserved ledgers
+## Reviews and source records
 
 | Workstream | Synthesis | Original source ledger |
 |---|---|---|
@@ -53,9 +52,9 @@ PDF/HTML aliases and source versions remain separate URLs; counts are not paper 
 | Context, memory and compute budgets | [Budget/context extensions](budget-and-context-extensions.md) | [Budget/context sources](sources-budget-context.json) |
 | Gemma, serving constraints and direct competition prior art | [Gemma review](gemma-and-competition-prior-art.md) | [Gemma sources](sources-gemma.json) |
 | Self-induced failures and recovery | [Recovery review](recovery-research-2026-10-22.md) | [Recovery sources](sources-recovery-2026-10-22.json) |
-| User-supplied ML/DL starting material | [Local note synthesis](local-notes-synthesis.md) | [Local PDF inventory](local-notes-manifest.json); original private notes are not redistributed |
+| Local ML/DL reference notes | [Local note synthesis](local-notes-synthesis.md) | [Local PDF inventory](local-notes-manifest.json); originals remain private |
 
-## Rebuilding and using this pack
+## Rebuild the index
 
 Run from the repository root:
 
@@ -64,18 +63,12 @@ python -m scripts.build_source_register
 python -m scripts.build_source_register --check
 ```
 
-The generator merges exact URLs from the five preserved ledgers and external
-Markdown citations from the listed original syntheses and competition guide.
-Each occurrence retains its ledger, status, queries and available evidence notes.
-The canonical JSON digests identify the ledger inputs without depending on Windows
-line endings. Rebuilding performs no web requests and does not upgrade reading depth.
+The script combines exact URLs from the five source ledgers and the original
+reviews. It retains queries, reading scopes and evidence notes, and records
+canonical JSON hashes for the ledger inputs. Rebuilding makes no web requests.
 
-This evidence pack is for the research writeup and reproducibility materials. It
-is separate from the runtime agent ZIP. The final writeup should cite the sources
-that support its actual claims, including relevant negative results and close prior
-art, with author/title/version metadata checked for its formal reference list.
-
-The GitHub repository is private. A link alone does not give reviewers access.
-Before delivering a paper or reviewer package, provide the cited materials through
-the competition's permitted review channel or an authorized accessible copy.
-No repository visibility change or competition submission is implied by this index.
+For the final paper, check author/title/version metadata and cite the sources
+supporting its actual claims, including close prior art and negative results.
+The research files are separate from the runtime agent ZIP. Because this GitHub
+repository is private, reviewers will need an accessible copy through the
+competition's permitted review channel.

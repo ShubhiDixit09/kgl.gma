@@ -1,8 +1,7 @@
-"""Revision-scoped execution observations for an experimental repair agent.
+"""Record probe runs and hashes of their declared inputs.
 
-Matching hashes mean only that declared files are unchanged. They do not prove
-dependency completeness, a valid test oracle, or patch correctness. Store records
-outside /workspace so scratch evidence never enters the submitted patch.
+Hashes cover explicit files only, not all dependencies or patch correctness.
+Keep records outside /workspace so they stay out of the submitted diff.
 """
 import argparse
 import hashlib
@@ -79,8 +78,7 @@ def observe(root, files, command, *, timeout=10, repeats=2, artifacts=()):
     for _ in range(repeats):
         execution_started = time.monotonic()
         try:
-            # Spool to files so a verbose probe cannot exhaust process RAM.
-            # Runtime/disk containment still belongs to the harness sandbox.
+            # Spool verbose output to disk; resource limits belong to the sandbox.
             with tempfile.TemporaryFile() as stdout, tempfile.TemporaryFile() as stderr:
                 run = subprocess.run(command, cwd=root, stdout=stdout, stderr=stderr, timeout=timeout)
                 out_size, out_digest, out_tail = read_output(stdout)

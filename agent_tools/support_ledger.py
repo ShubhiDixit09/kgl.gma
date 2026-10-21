@@ -1,8 +1,7 @@
-"""Track declared support after edits; never infer the truth of a claim.
+"""Find recorded claims whose declared support no longer matches the workspace.
 
-This is observational instrumentation, not a rollback controller. A support set is
-an AND of references; multiple sets are alternatives (OR). References must point
-to observations or earlier claims, so a cycle cannot manufacture its own support.
+References within a support set are conjunctive; separate sets are alternatives.
+Only observations and earlier claims can be referenced, keeping the graph acyclic.
 """
 import argparse
 import json
@@ -19,12 +18,10 @@ LIMITS = (
 
 
 def assess(root, ledger):
-    """Recompute support without executing commands or changing repository files.
+    """Check input identity and propagate stale support without running commands.
 
-    Observation revocations persist even if a file later returns to the same
-    bytes. Stale observations can match again after restoration, but matching
-    still means only declared-input identity. Missing inputs/errors are unknown,
-    never silently treated as passing evidence.
+    Revocation persists after restoration; ordinary staleness is reversible.
+    Unreadable inputs remain unknown. Matching inputs do not establish claim truth.
     """
     if ledger.get('schema_version') != 1:
         raise ValueError('Expected support ledger schema 1')
@@ -45,8 +42,7 @@ def assess(root, ledger):
             nodes[key] = {'kind': 'observation', 'status': 'revoked'}
             continue
         record = observation['record']
-        # The schema is from our execution-observation helper. An arbitrary JSON
-        # object is not a substitute for an actual endpoint observation.
+        # freshness() expects the endpoint record written by evidence.observe().
         if record.get('schema_version') != 2:
             raise ValueError('Expected execution observation schema 2')
         try:

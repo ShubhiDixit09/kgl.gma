@@ -1,50 +1,60 @@
-# Gemma 4 Developer Agent Research
+# Gemma 4: repair, validation and recovery
 
-Research and implementation workspace for [Google's Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
+Experiments for the [Gemma 4 Developer Agent competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
 
-**Status, 22 October 2026:** the official Python 3.12/L4 harness has been run with
-the allowed 12B Gemma base. A fixed-budget baseline failed one training task; an
-adaptive checkpoint-and-hygiene policy then resolved it with only the intended
-source file in the patch. This is a development result on one public task, not a
-held-out competition score. No model has been trained and no competition submission
-has been made by this project.
+The starting point was a failure on `rich_2725`. The agent found the relevant
+code, damaged it with a broad edit, then spent its remaining budget trying to
+repair the resulting mess. A checkpoint policy recovered the fix but left a
+helper script in the patch. Adding a final diff check removed that script and
+kept the passing source change.
 
-The committed Kaggle Version 2 is now running the frozen six-task, two-policy
-comparison with the new research-informed evidence instruction. Model startup and
-both official configuration validations passed; final outcomes are pending. A
-separate CPU recovery lab now implements observation/claim support bookkeeping,
-including stale support propagation and independent alternatives. Its constructed
-case and six focused checks passed locally and in a committed Kaggle CPU run.
-The downloaded output archive passed all 56 payload hash checks. No Gemma
-improvement is inferred from this instrumentation check.
+That case led to the current question: **when an agent undoes an edit, which of
+its conclusions should it reconsider?** Restoring a file does not necessarily
+correct a plan based on the discarded version. The next experiments separate
+workspace restoration from explicit retraction of those conclusions.
 
-## Start here
+## Experiments
 
-- [Reviewer research guide, bibliography and claim-to-evidence map](research/reviewer-guide.md)
-- [Competition rules and submission guide](docs/competition-guide.md)
-- [Software engineering agent evidence review](research/agent-literature.md)
-- [Verification and compute allocation review](research/verification-literature.md)
-- [Preservation conditions and causal debugging](research/causal-verification-extensions.md)
-- [Budget, failure recovery and context evidence](research/budget-and-context-extensions.md)
-- [New recovery research: workspace restoration and claim retraction](research/recovery-research-2026-10-22.md)
-- [Gemma and direct competition prior art](research/gemma-and-competition-prior-art.md)
-- [Local notes: concepts, corrections and experiments](research/local-notes-synthesis.md)
-- [Local PDF inventory](research/local-notes-manifest.json)
-- [Experiment protocol and local commands](docs/experiment-protocol.md)
-- [Revision-scoped execution helper](docs/evidence-helper.md)
-- [Official-stack recovery notes](docs/runtime-recovery.md)
-- [First official-stack measurement](results/official-smoke-2026-10-21.json)
-- [Frozen six-task follow-up suite](experiments/frozen-suite-v2.json)
-- [Exact recovered smoke configurations](experiments/measured-smoke-2026-10-21/manifest.json)
-- [Clean Kaggle screening notebook](notebooks/frozen-screening-v2-2026-10-22-r1.ipynb)
-- [Committed Kaggle screening run record](results/frozen-screening-v2-kaggle-run-2026-10-22.json)
-- [New recovery support instrument and experimental boundary](docs/support-ledger.md)
-- [CPU recovery research notebook](notebooks/recovery-ledger-lab-2026-10-22.ipynb)
-- [Completed Kaggle recovery lab and verified backup record](results/recovery-ledger-lab-kaggle-2026-10-22.json)
+Snapshot: 22 October 2026. No model training or competition submission yet.
 
-Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
+| Experiment | Observations | Record |
+|---|---|---|
+| Initial 12B smoke, four L4s | Three adaptive runs on `rich_2725`: baseline failed; recovery passed; recovery with a final diff check passed with only `rich/table.py` changed | [Results](results/official-smoke-2026-10-21.json) |
+| Six-task screen | Two policies, fixed tasks and equal budgets. Kaggle Version 2 is running; the first two baseline tasks were unresolved | [Run record](results/frozen-screening-v2-kaggle-run-2026-10-22.json) |
+| Recovery support ledger | Six checks and a constructed corruption/restoration case passed on Kaggle CPU in 28.6s. Downloaded archive verified against all 56 member hashes | [Lab record](results/recovery-ledger-lab-kaggle-2026-10-22.json) |
 
-## Deadlines
+The smoke runs all used one training task, with each policy informed by the
+previous failure. The CPU lab checks bookkeeping with manually declared support
+links. Neither establishes a repair improvement on unseen tasks. The six-task
+screen is the next comparison; the recovery intervention is still a proposal.
+
+## Reading the project
+
+- [Research notes and papers](research/README.md): findings, limitations and the decisions they led to.
+- [Experiment protocol](docs/experiment-protocol.md): task split, controls, budgets and commands.
+- [Notebooks and saved runs](notebooks/README.md): runnable files, executed exports and backup hashes.
+- [Recovery ledger](docs/support-ledger.md): what the instrument checks and what it cannot infer.
+- [Competition guide](docs/competition-guide.md) and [runtime notes](docs/runtime-recovery.md): submission requirements and the working Kaggle environment.
+
+The research index includes the [local ML/DL note synthesis](research/local-notes-synthesis.md)
+and [PDF inventory](research/local-notes-manifest.json). The original notes stay local.
+
+## Run locally
+
+Python 3.10+ is sufficient for the CPU checks:
+
+```text
+python -m unittest discover -s tests -v
+python -m scripts.recovery_ledger_lab
+python -m scripts.build_source_register --check
+```
+
+The official GPU runner needs the pinned Kaggle environment described in the
+runtime notes. Keep competition inputs, scorer answers, model weights and
+credentials outside Git. The repository is private; reviewer access needs to be
+arranged through a permitted competition channel.
+
+## Dates
 
 | Milestone | UTC | India (IST) |
 |---|---|---|
@@ -52,15 +62,4 @@ Our target is a reproducible improvement in repository repair under the actual r
 | Main entry and team merger | 25 Nov 2026, 23:59 | 26 Nov 2026, 05:29 |
 | Main final submission | 2 Dec 2026, 23:59 | 3 Dec 2026, 05:29 |
 
-The hosts can revise dates. The competition website is authoritative.
-
-## Repository practice
-
-- Commit and push each completed research or implementation milestone.
-- Record source versions, exact configurations, task split hashes, seeds and budgets.
-- Separate discovery-only search results from sources actually read.
-- Keep local reference PDFs, extracted text, competition data, credentials and model weights out of Git.
-- Keep gold patches and grading tests separate from all production agent observations.
-- The repository is private; code sharing outside the registered team is governed by the competition rules.
-
-The scripts require Python. PDF cataloguing additionally requires `pypdf`. Public rule recovery uses Python's standard library; its internal Kaggle read-only endpoints can change.
+Check the competition website for any changes to these dates.

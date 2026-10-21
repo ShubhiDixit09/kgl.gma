@@ -1,14 +1,29 @@
-# Research evidence pack
+# Research notes
 
-Start with the [reviewer guide](reviewer-guide.md), then inspect the
-[claim-to-evidence map](claim-evidence-map.md) and
-[bibliography with reading scopes](bibliography.md).
+The [recovery notes](recovery-research-2026-10-22.md) explain the current direction:
+an agent can restore a file and still carry forward conclusions from the discarded
+edit. They cover the closest prior work, the unresolved questions and the proposed
+controls. The [claim map](claim-evidence-map.md) links individual decisions to their
+supporting papers or experiments.
 
-The [complete source register](source-register.json) preserves the exact URLs and
-original records from all five research ledgers, plus external citations in the
-original syntheses and competition guide. Discovery hits, blocked sources and
-retrieved documents remain distinguishable from sections actually reviewed.
+| Topic | Notes |
+|---|---|
+| Repository agents, localization and training | [Agent literature](agent-literature.md) |
+| Generated tests and candidate selection | [Verification literature](verification-literature.md) |
+| Preservation conditions and causal debugging | [Causal verification](causal-verification-extensions.md) |
+| Context, memory and compute allocation | [Budget and context](budget-and-context-extensions.md) |
+| Gemma and competition-specific work | [Gemma review](gemma-and-competition-prior-art.md) |
+| Edit-induced failures and recovery | [Recovery review](recovery-research-2026-10-22.md) |
+| Starting ideas from the local ML/DL notes | [Note synthesis](local-notes-synthesis.md) |
 
-Detailed reviews record methods, author-reported results, limitations, relevance
-to Gemma, and proposed experiments. Our own measurements, exact configurations
-and unexecuted hypotheses are linked separately in the reviewer guide.
+Each review records what was read, the authors' findings, relevant limitations and
+what might be worth testing here. Author-reported results are kept separate from
+our measurements.
+
+The [bibliography](bibliography.md) lists reading scopes. The
+[source register](source-register.json) retains the five original search ledgers,
+including discovery hits, blocked pages and partial reads. Its URL count includes
+versions and HTML/PDF aliases; it is not a count of papers read.
+
+For an audit of the experiments and their connection to the literature, see the
+[reviewer guide](reviewer-guide.md).
