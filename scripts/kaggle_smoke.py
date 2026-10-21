@@ -134,6 +134,13 @@ async def evaluate(agent, models, adapters, task_id):
     )
     result = await Evaluator(config).evaluate_task(task=task, task_index=1, total_tasks=1)
     patch = result.agent_patch or ''
+    # Preserve the exact generated patch independently of optional harness writers.
+    patch_dir = WORK / 'results' / Path(agent).name / 'patches'
+    patch_dir.mkdir(parents=True, exist_ok=True)
+    if not re.fullmatch(r'[A-Za-z0-9_-]+', task_id):
+        raise ValueError('Unsafe task ID')
+    with (patch_dir / f'{task_id}.patch').open('x', encoding='utf-8', newline='') as stream:
+        stream.write(patch)
     return {
         'task_id': task_id, 'model': MODEL, 'resolved': result.resolved,
         'test_exit_code': result.test_exit_code, 'patch_chars': len(patch),
@@ -153,10 +160,35 @@ async def evaluate_suite(agent, models, adapters, task_ids):
     task_ids = list(task_ids)
     if not task_ids or len(task_ids) != len(set(task_ids)):
         raise ValueError('task_ids must be a non-empty unique ordered sequence')
-    rows = []
-    for task_id in task_ids:
-        rows.append(await evaluate(agent, models, adapters, task_id))
     agent_bytes = (Path(agent) / 'agent.yaml').read_bytes()
+    WORK.mkdir(parents=True, exist_ok=True)
+    output = WORK / f'suite-{Path(agent).name}.json'
+    journal = WORK / f'suite-{Path(agent).name}.jsonl'
+    if output.exists() or journal.exists():
+        raise FileExistsError('Use a new run directory; existing results must not be overwritten')
+    rows = []
+    # Exclusive creation also prevents two concurrent runs sharing this journal.
+    with journal.open('x', encoding='utf-8') as stream:
+        header = {'event': 'run_started', 'task_ids': task_ids,
+                  'agent_config_sha256': hashlib.sha256(agent_bytes).hexdigest()}
+        stream.write(json.dumps(header) + '\n')
+        stream.flush()
+        os.fsync(stream.fileno())
+        for task_id in task_ids:
+            started = time.monotonic()
+            try:
+                row = await evaluate(agent, models, adapters, task_id)
+                row['execution_status'] = 'completed'
+            except Exception as exc:
+                # Keep infrastructure errors distinct from scored wrong repairs.
+                row = {'task_id': task_id, 'resolved': None,
+                       'execution_status': 'evaluation_error',
+                       'error_type': type(exc).__name__,
+                       'duration_seconds': time.monotonic() - started}
+            rows.append(row)
+            stream.write(json.dumps({'event': 'task_finished', **row}) + '\n')
+            stream.flush()
+            os.fsync(stream.fileno())
     payload = {
         'model': MODEL,
         'agent_config_sha256': hashlib.sha256(agent_bytes).hexdigest(),
@@ -164,7 +196,6 @@ async def evaluate_suite(agent, models, adapters, task_ids):
         'results': rows,
         'scope': 'precommitted_public_training_screen_not_held_out_score',
     }
-    output = WORK / f'suite-{Path(agent).name}.json'
     with output.open('x', encoding='utf-8') as stream:
         json.dump(payload, stream, indent=2)
         stream.write('\n')
