@@ -1,0 +1,50 @@
+{
+  "name": "frozen-training-suite-v2",
+  "frozen_on": "2026-10-21",
+  "purpose": "unseen-task operational comparison before touching the development split",
+  "source_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "split": "train",
+  "excluded_prior_task_ids": ["rich_2725"],
+  "selection": {
+    "method": "lowest SHA256 of UTF-8 suite-v2\\0{instance_id} within each repository quota",
+    "quotas": {
+      "fastapi": 2,
+      "rich": 2,
+      "requests": 1,
+      "httpx": 1
+    },
+    "problem_statements_inspected_before_freeze": false
+  },
+  "task_ids": [
+    "fastapi_13713",
+    "fastapi_15785",
+    "rich_3894",
+    "rich_3130",
+    "requests_7433",
+    "httpx_3672"
+  ],
+  "snapshot_groups": [
+    {"id": "fastapi_13713", "repo": "fastapi/fastapi", "base_commit": "5c1f87c56387a96dbdddb2b1c4ec9ba48dcebc4e"},
+    {"id": "fastapi_15785", "repo": "fastapi/fastapi", "base_commit": "202b2d2f5f331db9102b5dbcef071a9e09bed10e"},
+    {"id": "rich_3894", "repo": "Textualize/rich", "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c"},
+    {"id": "rich_3130", "repo": "Textualize/rich", "base_commit": "720800e6930d85ad027b1e9bd0cbb96b5e994ce3"},
+    {"id": "requests_7433", "repo": "psf/requests", "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"},
+    {"id": "httpx_3672", "repo": "encode/httpx", "base_commit": "4acf5c2c37714cc63b5cf71b3e284fca83c90311"}
+  ],
+  "policies": [
+    "checkpoint_recovery_with_hygiene_gate",
+    "checkpoint_recovery_with_hygiene_gate_plus_qualified_evidence"
+  ],
+  "seeds": [17],
+  "per_task_limits": {
+    "max_time_minutes": 5,
+    "max_tool_calls": 40,
+    "max_turns": 60
+  },
+  "analysis": {
+    "primary": "paired resolved difference over six tasks",
+    "secondary": ["timeouts", "invalid_or_empty_patch", "extraneous_paths", "tool_calls", "duration_seconds"],
+    "interpretation": "screening evidence only; six tasks are too few for a robust performance claim"
+  },
+  "stop_rule": "Run every listed task in both arms and retain all failures; do not alter this file after seeing outcomes."
+}

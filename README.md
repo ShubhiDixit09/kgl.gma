@@ -23,6 +23,7 @@ has been made by this project.
 - [Revision-scoped execution helper](docs/evidence-helper.md)
 - [Official-stack recovery notes](docs/runtime-recovery.md)
 - [First official-stack measurement](results/official-smoke-2026-10-21.json)
+- [Frozen six-task follow-up suite](experiments/frozen-suite-v2.json)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

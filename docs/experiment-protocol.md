@@ -73,6 +73,13 @@ versions, and limitations are in
 the harness's Rich console, so the empty transcript hashes were rejected as trace
 evidence rather than presented as logs.
 
+Before inspecting any further task statements, a six-task repository-stratified
+training suite was frozen in `experiments/frozen-suite-v2.json`. It excludes the
+development split and `rich_2725`, uses distinct repository snapshots, and compares
+the hygiene-gated policy with and without qualified evidence under equal budgets.
+All six tasks in both arms must be retained. This is a screening suite, not enough
+independent tasks for a robust performance estimate.
+
 ## Experiment 1: qualified evidence versus ordinary repair
 
 Change only the prompt intervention: an issue-grounded behavioral claim, a

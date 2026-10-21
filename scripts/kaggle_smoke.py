@@ -6,9 +6,11 @@ in one persistent kernel. This is an operational smoke, not a held-out score.
 Reference: https://www.kaggle.com/code/ryanholbrook/getting-started-gemma-4-developer-agent
 """
 import importlib
+import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import time
@@ -119,7 +121,8 @@ async def evaluate(agent, models, adapters, task_id):
     limits, generation = build_submission_limits()
     config = EvalConfig(
         tasks_path=DATA / 'tasks.jsonl', snapshots_dir=DATA / 'snapshots',
-        results_dir=WORK / 'results', submission_dir=agent, models=models,
+        results_dir=WORK / 'results' / Path(agent).name,
+        submission_dir=agent, models=models,
         sandbox='subprocess', timeout_seconds=90, verification_timeout_seconds=300,
         max_time_minutes=5, max_tool_calls=40, max_turns=60,
         limits=limits, generation_constraints=generation, adapter_manifest=adapters,
@@ -130,9 +133,39 @@ async def evaluate(agent, models, adapters, task_id):
         wheels_dir=DATA / 'wheels', verbose=False,
     )
     result = await Evaluator(config).evaluate_task(task=task, task_index=1, total_tasks=1)
+    patch = result.agent_patch or ''
     return {
         'task_id': task_id, 'model': MODEL, 'resolved': result.resolved,
-        'test_exit_code': result.test_exit_code, 'patch_chars': len(result.agent_patch or ''),
+        'test_exit_code': result.test_exit_code, 'patch_chars': len(patch),
+        'patch_sha256': hashlib.sha256(patch.encode('utf-8')).hexdigest(),
+        'changed_paths': re.findall(r'^diff --git a/(\S+) b/', patch, re.MULTILINE),
         'tool_calls': result.tool_calls, 'duration_seconds': result.duration_seconds,
         'scope': 'operational_smoke_not_held_out_or_security_isolation_test',
     }
+
+
+async def evaluate_suite(agent, models, adapters, task_ids):
+    """Run a precommitted ordered task list and persist every outcome.
+
+    The caller must load task IDs from a versioned frozen-suite file. This helper
+    deliberately has no early-stop-on-failure path.
+    """
+    task_ids = list(task_ids)
+    if not task_ids or len(task_ids) != len(set(task_ids)):
+        raise ValueError('task_ids must be a non-empty unique ordered sequence')
+    rows = []
+    for task_id in task_ids:
+        rows.append(await evaluate(agent, models, adapters, task_id))
+    agent_bytes = (Path(agent) / 'agent.yaml').read_bytes()
+    payload = {
+        'model': MODEL,
+        'agent_config_sha256': hashlib.sha256(agent_bytes).hexdigest(),
+        'task_ids': task_ids,
+        'results': rows,
+        'scope': 'precommitted_public_training_screen_not_held_out_score',
+    }
+    output = WORK / f'suite-{Path(agent).name}.json'
+    with output.open('x', encoding='utf-8') as stream:
+        json.dump(payload, stream, indent=2)
+        stream.write('\n')
+    return payload
