@@ -1,7 +1,7 @@
 {
   "date": "2026-10-22",
-  "status": "running_partial_baseline_outcomes_observed",
-  "observed_stage": "baseline_five_of_six_tasks_reported; evidence_arm_not_started",
+  "status": "running_baseline_complete_evidence_arm_started",
+  "observed_stage": "baseline_six_of_six_unresolved; qualified_evidence_arm_started",
   "observed_vllm_startup_seconds": 231.70568982999998,
   "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke",
   "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=360894035",
@@ -109,6 +109,22 @@
       "changed_paths": [],
       "tool_calls": 29,
       "duration_seconds": 301.43261260300005,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "task_id": "httpx_3672",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 2,
+      "patch_chars": 2491,
+      "patch_sha256": "51af6d9c6f3dbf32077426848953b36df14a27f6e94071c2c419988f43df8c6f",
+      "changed_paths": [
+        "src/httpx/_parsers.py",
+        "src/httpx/_server.py"
+      ],
+      "tool_calls": 33,
+      "duration_seconds": 302.5898681479998,
       "scope": "operational_smoke_not_held_out_or_security_isolation_test",
       "execution_status": "completed"
     }
