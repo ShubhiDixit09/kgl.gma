@@ -27,6 +27,8 @@ has been made by this project.
 - [First official-stack measurement](results/official-smoke-2026-10-21.json)
 - [Frozen six-task follow-up suite](experiments/frozen-suite-v2.json)
 - [Exact recovered smoke configurations](experiments/measured-smoke-2026-10-21/manifest.json)
+- [Clean Kaggle screening notebook](notebooks/frozen-screening-v2-2026-10-22-r1.ipynb)
+- [Committed Kaggle screening run record](results/frozen-screening-v2-kaggle-run-2026-10-22.json)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

@@ -1,5 +1,44 @@
 # Archived experiments
 
+## Frozen screening notebook, 22 October
+
+`frozen-screening-v2-2026-10-22-r1.ipynb` is the current clean eight-cell notebook built by
+`scripts/build_screening_notebook.py`. It embeds the allowed local source files,
+exact measured policies, six-task manifest, reviewer bibliography and original
+source ledgers, so the offline Kaggle kernel needs no private GitHub credentials.
+The first cell checks the compressed source-pack digest before writing files.
+
+The comparison is the frozen baseline versus the same policy plus qualified
+evidence; it does not implement the untested factorial recovery proposal.
+Each task flushes its journal/patch before a hashed ZIP checkpoint is refreshed.
+The ZIP is a byte-verified artifact copy, not a process-state backup or proof that
+Kaggle has retained cloud outputs before the committed run completes.
+
+Use the existing compatible notebook with its three required input resources,
+original 1 July environment (Python 3.12), four L4 GPUs and internet disabled.
+Import the new file, save a version, and use Save & Run All for the screening run.
+Keep the earlier version intact; do not Run All the old exploratory archive.
+
+The file without `-r1` is the first import candidate, retained for provenance.
+Revision 1 includes the prior smoke archive and remaining reviewer-guide targets
+in its offline source pack, and records interrupted/failed execution explicitly.
+Importing a notebook into the editor does not prove that a saved cloud version or
+a GPU experiment has completed; record those confirmations separately.
+
+Kaggle accepted the current revision as **Version 2**, run ID **360894035**, named
+`2026-10-22 frozen six-task comparison` using Save & Run All on four L4 GPUs.
+The original smoke remains Version 1 (360802424). Current observations and artifact
+identities are in `results/frozen-screening-v2-kaggle-run-2026-10-22.json`.
+The live version is
+https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=360894035
+
+After downloading `gemma-screening-latest.zip`, run
+`python -m scripts.audit_screening_backup <archive.zip>` to verify the member
+hashes, frozen policies, task order and available patch hashes without extraction
+or execution. A valid partial archive remains an incomplete experiment.
+
+## Original smoke archive
+
 `official-smoke-2026-10-21.ipynb` is the unmodified Kaggle Download Notebook
 export: 21 cells, 11 containing outputs. It preserves the exploratory cells,
 including failed setup attempts. It is an archive, not a clean Run All workflow.

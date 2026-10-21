@@ -147,7 +147,7 @@ async def evaluate(agent, models, adapters, task_id):
     }
 
 
-async def evaluate_suite(agent, models, adapters, task_ids):
+async def evaluate_suite(agent, models, adapters, task_ids, *, on_task=None):
     """Run a precommitted ordered task list and persist every outcome.
 
     The caller must load task IDs from a versioned frozen-suite file. This helper
@@ -185,6 +185,9 @@ async def evaluate_suite(agent, models, adapters, task_ids):
             stream.write(json.dumps({'event': 'task_finished', **row}) + '\n')
             stream.flush()
             os.fsync(stream.fileno())
+            print('TASK_RESULT', json.dumps(row), flush=True)
+            if on_task is not None:
+                on_task(row)
     payload = {
         'model': MODEL,
         'agent_config_sha256': hashlib.sha256(agent_bytes).hexdigest(),

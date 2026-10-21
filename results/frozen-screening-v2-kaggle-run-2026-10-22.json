@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-22",
+  "status": "running_no_task_outcomes_observed_yet",
+  "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke",
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=360894035",
+  "script_version_id": 360894035,
+  "version": 2,
+  "version_name": "2026-10-22 frozen six-task comparison",
+  "save_mode": "Save & Run All",
+  "previous_smoke_version": {"version":1, "script_version_id":360802424, "preserved":true},
+  "local_import_candidate": "notebooks/frozen-screening-v2-2026-10-22-r1.ipynb",
+  "local_import_candidate_sha256": "814fd5aee4942233c2261b63f2b5c2f32652fbd92d21f18856a9e27c263975a4",
+  "observed_source_pack_sha256": "1f947ac4dba855b61c79a5d0bbe7cae4e82c93c00afda979afcd93c36367992d",
+  "observed_runtime": {"python":"3.12.13", "accelerator":"4x NVIDIA L4", "memory_each_mib":23034},
+  "official_agent_validation": {
+    "baseline":"1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91",
+    "qualified_evidence":"e6c855a874b310f16c963c6f5b2a6b9b3bc176d48fa03b7e91abe5305e75716b"
+  },
+  "first_pre_model_checkpoint": {
+    "sha256":"68f2503cd2146ad0eec08ad1a409137bb54cdcd9d56b7fcda231bb2b2bcc8f73",
+    "bytes":232328,
+    "files":48,
+    "cloud_output_download_verified":false
+  },
+  "scope":"Frozen public-training screening; no leaderboard or held-out performance claim",
+  "notes":[
+    "Chrome editor stalled; the previously signed-in in-app browser imported and launched the committed version.",
+    "A short idle interactive session was stopped before the committed run to avoid duplicate GPU use.",
+    "No Kaggle competition submission was made."
+  ]
+}
