@@ -18,6 +18,19 @@ The running Version 2 screening notebook remains unchanged. The CPU companion is
 a separate artifact so instrumentation development cannot alter that frozen run.
 Cloud execution status must be recorded separately from the local Run All check.
 
+Kaggle Version 1 of the private companion completed successfully in **28.6s on
+CPU**, run ID **360897385**. All six instrument checks passed. The executed export
+is `recovery-ledger-lab-2026-10-22-executed.ipynb`; its SHA256 is
+`3adf5f8c6431e7b2b85bd427e92d652bb0b2450585183e4cda84046573863dea`.
+The output archive was downloaded through Kaggle's full-output export. Its digest
+matched the kernel's printed digest and every one of its 56 payload members
+matched `SNAPSHOT.json`. The raw ZIP is retained locally under ignored
+`results/raw/`; the compact verified record is
+`results/recovery-ledger-lab-kaggle-2026-10-22.json`.
+
+Cloud copy:
+https://www.kaggle.com/code/shubhidixit06/gemma-research-recovery-support-lab?scriptVersionId=360897385
+
 ## Frozen screening notebook, 22 October
 
 `frozen-screening-v2-2026-10-22-r1.ipynb` is the current clean eight-cell notebook built by

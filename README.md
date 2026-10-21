@@ -14,7 +14,9 @@ comparison with the new research-informed evidence instruction. Model startup an
 both official configuration validations passed; final outcomes are pending. A
 separate CPU recovery lab now implements observation/claim support bookkeeping,
 including stale support propagation and independent alternatives. Its constructed
-case and six focused checks pass locally; no Gemma improvement is inferred.
+case and six focused checks passed locally and in a committed Kaggle CPU run.
+The downloaded output archive passed all 56 payload hash checks. No Gemma
+improvement is inferred from this instrumentation check.
 
 ## Start here
 
@@ -38,6 +40,7 @@ case and six focused checks pass locally; no Gemma improvement is inferred.
 - [Committed Kaggle screening run record](results/frozen-screening-v2-kaggle-run-2026-10-22.json)
 - [New recovery support instrument and experimental boundary](docs/support-ledger.md)
 - [CPU recovery research notebook](notebooks/recovery-ledger-lab-2026-10-22.ipynb)
+- [Completed Kaggle recovery lab and verified backup record](results/recovery-ledger-lab-kaggle-2026-10-22.json)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

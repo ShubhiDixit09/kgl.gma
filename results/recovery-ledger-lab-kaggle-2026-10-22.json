@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-22",
+  "status": "completed_and_download_audited",
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-recovery-support-lab?scriptVersionId=360897385",
+  "script_version_id": 360897385,
+  "version": 1,
+  "accelerator": "None (CPU)",
+  "observed_runtime_seconds": 28.6,
+  "private": true,
+  "source_pack_sha256": "90e7d56d67821c479928eda00f654e8706b579a0565bfe39b72576d0a40cae02",
+  "downloaded_archive_sha256": "a5b8d5f514bb74c60dd2b04ad5874f5923cafabaaffb4719befc9723d4e7820b",
+  "archive_bytes": 241931,
+  "verified_payload_files": 56,
+  "executed_notebook": "notebooks/recovery-ledger-lab-2026-10-22-executed.ipynb",
+  "executed_notebook_sha256": "3adf5f8c6431e7b2b85bd427e92d652bb0b2450585183e4cda84046573863dea",
+  "summary": {
+    "status": "completed",
+    "scope": "constructed_CPU_bookkeeping_example_not_Gemma_or_benchmark_evaluation",
+    "instrument_tests": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    "source_restored_byte_for_byte": true,
+    "claims_requiring_review": [
+      "syntax_problem",
+      "next_action"
+    ],
+    "independent_contract_status": "matches_declared_inputs",
+    "semantic_verdict": "unresolved",
+    "Gemma_evaluations": 0
+  },
+  "local_repository_checks": {
+    "tests": 35,
+    "failures": 0,
+    "errors": 0
+  },
+  "limitations": [
+    "Constructed bookkeeping example, manually specified claims and support links.",
+    "No Gemma evaluation or deployed recovery intervention in this notebook.",
+    "Separate frozen GPU screening remains in progress; no improvement claim."
+  ]
+}
