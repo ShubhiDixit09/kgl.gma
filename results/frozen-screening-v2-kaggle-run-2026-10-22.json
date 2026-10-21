@@ -1,6 +1,8 @@
 {
   "date": "2026-10-22",
   "status": "running_no_task_outcomes_observed_yet",
+  "observed_stage": "baseline_arm_started_after_successful_vllm_startup",
+  "observed_vllm_startup_seconds": 231.70568982999998,
   "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke",
   "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=360894035",
   "script_version_id": 360894035,
