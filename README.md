@@ -11,6 +11,7 @@ has been made by this project.
 
 ## Start here
 
+- [Reviewer research guide, bibliography and claim-to-evidence map](research/reviewer-guide.md)
 - [Competition rules and submission guide](docs/competition-guide.md)
 - [Software engineering agent evidence review](research/agent-literature.md)
 - [Verification and compute allocation review](research/verification-literature.md)

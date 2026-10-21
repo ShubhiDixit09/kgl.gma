@@ -1,0 +1,156 @@
+"""Build a reviewer index from preserved research ledgers; never fetch new sources.
+
+Exact URLs are deduplicated. Reading depth remains attached to each original
+ledger record; a discovery hit cannot acquire a reviewed status through this tool.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+
+
+REPORTS = {
+    'sources-agents.json': 'agent-literature.md',
+    'sources-budget-context.json': 'budget-and-context-extensions.md',
+    'sources-causal-verification.json': 'causal-verification-extensions.md',
+    'sources-gemma.json': 'gemma-and-competition-prior-art.md',
+    'sources-recovery-2026-10-22.json': 'recovery-research-2026-10-22.md',
+}
+NARRATIVES = (
+    *dict.fromkeys(REPORTS.values()), 'verification-literature.md',
+    'local-notes-synthesis.md', '../docs/competition-guide.md',
+)
+DEPTHS = {
+    'full_text_relevant_sections_reviewed': 'selected full-text sections reviewed',
+    'full_text_fetched_relevant_sections_read': 'selected full-text sections reviewed',
+    'selected_fulltext_sections': 'selected full-text sections reviewed',
+    'relevant_methods_results_read': 'relevant sections reviewed; see original source type',
+    'repository_readme_reviewed': 'author repository README reviewed',
+    'abstract_and_metadata_reviewed': 'abstract/metadata only',
+    'abstract_and_metadata': 'abstract/metadata only',
+    'abstract_only_read': 'abstract only',
+    'fetched_full_text': 'retrieved full text; consult ledger for reading scope',
+    'fetched_listing': 'listing retrieved',
+    'redirect_destination_read': 'redirect destination read; consult ledger',
+    'cited_in_synthesis_depth_unrecorded': 'cited in synthesis; structured reading depth unavailable',
+}
+
+
+def build_register(directory):
+    directory = Path(directory)
+    sources = {}
+    inputs = []
+    structured_records = 0
+    for filename, report in sorted(REPORTS.items()):
+        path = directory / filename
+        raw = path.read_bytes()
+        ledger = json.loads(raw)
+        records = ledger.get('records', ledger.get('sources', []))
+        structured_records += len(records)
+        inputs.append({'path': filename,
+                       'canonical_json_sha256': hashlib.sha256(json.dumps(
+                           ledger, sort_keys=True, separators=(',', ':'), ensure_ascii=False
+                       ).encode('utf-8')).hexdigest(), 'record_count': len(records)})
+        for record in records:
+            url = record['url']
+            if not isinstance(url, str) or not url.startswith(('https://', 'http://')):
+                raise ValueError(f'Invalid source URL in {filename}')
+            entry = sources.setdefault(url, {'url': url, 'titles': [], 'appearances': []})
+            title = record.get('title')
+            if title and title not in entry['titles']:
+                entry['titles'].append(title)
+            status = record.get('review_level') or record.get('depth') or record.get('status')
+            entry['appearances'].append({
+                'ledger': filename, 'synthesis': report, 'original_status': status,
+                'display_status': DEPTHS.get(status, status or 'unspecified'),
+                # Preserve all provenance, queries, limits, final URLs and evidence notes.
+                'original_record': record,
+            })
+    narrative_occurrences = 0
+    for filename in NARRATIVES:
+        text = (directory / filename).read_text(encoding='utf-8')
+        links = re.findall(r'\[([^\]\n]+)\]\((https?://[^\s)]+)\)', text)
+        narrative_occurrences += len(links)
+        for title, url in links:
+            entry = sources.setdefault(url, {'url': url, 'titles': [], 'appearances': []})
+            if title not in entry['titles']:
+                entry['titles'].append(title)
+            # A narrative citation is not a new assertion about reading depth.
+            entry['appearances'].append({
+                'ledger': None, 'synthesis': filename,
+                'original_status': 'cited_in_synthesis_depth_unrecorded',
+                'display_status': DEPTHS['cited_in_synthesis_depth_unrecorded'],
+                'original_record': {'url': url, 'title': title, 'source_type': 'markdown_citation'},
+            })
+    return {
+        'schema_version': 1,
+        'scope': 'Preserved structured ledgers plus external Markdown citations in the listed research and competition-guide narratives.',
+        'counting': 'Exact URL strings, not unique papers. Versions, PDF/HTML aliases and irrelevant discovery hits remain explicit.',
+        'unique_urls': len(sources),
+        'structured_records': structured_records,
+        'narrative_citation_occurrences': narrative_occurrences,
+        'narratives': list(NARRATIVES),
+        'inputs': inputs,
+        'sources': [sources[url] for url in sorted(sources)],
+    }
+
+
+def markdown(register):
+    lines = [
+        '# Bibliography and source-reading index', '',
+        'Generated by `python -m scripts.build_source_register` from the preserved ledgers. '
+        'Start with [the reviewer guide](reviewer-guide.md) and [the claim map](claim-evidence-map.md).', '',
+        f"The five ledgers contain {register['structured_records']} records. "
+        f"Including the original narrative citations, the register has {register['unique_urls']} "
+        'distinct URL strings after exact deduplication. '
+        'These are not counts of papers read. HTML/PDF aliases and versions remain separate URLs.', '',
+        'The table includes sources with a recorded reading/retrieval scope or a citation in a synthesis. '
+        'Discovery-only, failed and blocked records remain in [the complete register](source-register.json) '
+        'and their original ledgers; they do not support substantive claims.', '',
+        '| Source | Recorded scope | Research discussion |',
+        '|---|---|---|',
+    ]
+    for source in register['sources']:
+        evidence = [item for item in source['appearances'] if item['original_status'] in DEPTHS]
+        if not evidence:
+            continue
+        recorded = [item for item in evidence if item['ledger'] is not None]
+        if recorded:
+            evidence = recorded
+        title = source['titles'][0] if source['titles'] else source['url']
+        title = ' '.join(title.replace('|', '\\|').replace('[', '(').replace(']', ')').split())
+        scopes = '; '.join(dict.fromkeys(item['display_status'] for item in evidence))
+        reports = list(dict.fromkeys(item['synthesis'] for item in evidence))
+        links = ', '.join(f'[{report.removesuffix(".md")}]({report})' for report in reports)
+        lines.append(f"| [{title}]({source['url']}) | {scopes} | {links} |")
+    lines += ['', 'Reading a source, reproducing its results, and obtaining our own improvement '
+              'are separate claims. Published results retain their original models, data and budgets. '
+              'The source discussions document the limits of transfer to this competition.', '']
+    return '\n'.join(lines)
+
+
+def write(directory, *, check=False):
+    directory = Path(directory)
+    register = build_register(directory)
+    outputs = {
+        'source-register.json': json.dumps(register, indent=2, ensure_ascii=False) + '\n',
+        'bibliography.md': markdown(register),
+    }
+    for filename, text in outputs.items():
+        path = directory / filename
+        if check:
+            if path.read_text(encoding='utf-8') != text:
+                raise ValueError(f'Stale generated source artifact: {filename}')
+        else:
+            path.write_bytes(text.encode('utf-8'))
+    return register
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--directory', type=Path, default=Path(__file__).resolve().parents[1] / 'research')
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    register = write(args.directory, check=args.check)
+    print(json.dumps({key: register[key] for key in ('structured_records', 'narrative_citation_occurrences', 'unique_urls')}))
