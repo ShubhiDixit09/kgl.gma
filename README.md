@@ -2,7 +2,12 @@
 
 Research and implementation workspace for [Google's Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
 
-**Status, 20 October 2026:** official rules and downloaded harness reviewed; 129 public tasks downloaded; the newest four note PDFs read and connected to testable hypotheses. Primary-source reviews are linked below. No model has been trained, no competition score has been measured, and no submission has been made by this project.
+**Status, 21 October 2026:** the official Python 3.12/L4 harness has been run with
+the allowed 12B Gemma base. A fixed-budget baseline failed one training task; an
+adaptive checkpoint-and-hygiene policy then resolved it with only the intended
+source file in the patch. This is a development result on one public task, not a
+held-out competition score. No model has been trained and no competition submission
+has been made by this project.
 
 ## Start here
 
@@ -16,6 +21,8 @@ Research and implementation workspace for [Google's Gemma 4 Developer Agent Comp
 - [Local PDF inventory](research/local-notes-manifest.json)
 - [Experiment protocol and local commands](docs/experiment-protocol.md)
 - [Revision-scoped execution helper](docs/evidence-helper.md)
+- [Official-stack recovery notes](docs/runtime-recovery.md)
+- [First official-stack measurement](results/official-smoke-2026-10-21.json)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

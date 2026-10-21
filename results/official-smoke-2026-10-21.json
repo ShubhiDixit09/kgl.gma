@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-21",
+  "scope": "adaptive_single_public_training_task_operational_development",
+  "task_id": "rich_2725",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "accelerator": "4x NVIDIA L4",
+  "python": "3.12.13",
+  "cold_start_seconds": 519.655439514,
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "vllm": "0.19.1",
+    "transformers": "5.13.1"
+  },
+  "fixed_run_controls": {
+    "temperature": 0.2,
+    "seed": 17,
+    "thinking_budget": 2048,
+    "max_output_tokens": 8192,
+    "max_tool_calls": 40,
+    "max_time_minutes": 5,
+    "max_turns": 60,
+    "command_timeout_seconds": 90,
+    "verification_timeout_seconds": 300
+  },
+  "runs": [
+    {
+      "policy": "minimal_baseline",
+      "resolved": false,
+      "test_exit_code": 1,
+      "patch_chars": 2413,
+      "patch_sha256": "4a564a3659f2a1a155a2c48b39010fb8ef6d64eb3eaa4aab8733a721e74210f3",
+      "changed_paths": ["rich/table.py"],
+      "tool_calls": 40,
+      "duration_seconds": 316.4215222339999,
+      "config_sha256": "1afa35f2aa1925f8952fc63efca782d0c85524a616632a1897239158c26c30f3"
+    },
+    {
+      "policy": "checkpoint_recovery",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 3066,
+      "patch_sha256": "1736d093bf177e08a9abb7607fd668954d12b608e9de034e5340c738abb5dce3",
+      "changed_paths": ["fix_table.py", "rich/table.py"],
+      "tool_calls": 32,
+      "duration_seconds": 303.25893906099964,
+      "config_sha256": "c163be01784557490bec3352533235571b8835437f299b23d50d217c2d5521d4"
+    },
+    {
+      "policy": "checkpoint_recovery_with_hygiene_gate",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 1099,
+      "patch_sha256": "c6b3795e11bef6c69117e99995946b79f88c63c2131ad5f7aef44c474c3ea01d",
+      "changed_paths": ["rich/table.py"],
+      "tool_calls": 37,
+      "duration_seconds": 303.25665814800004,
+      "config_sha256": "1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91"
+    }
+  ],
+  "limitations": [
+    "Policies two and three were adapted after inspecting preceding failures on the same task.",
+    "This is one public training task and cannot estimate held-out or leaderboard performance.",
+    "The subprocess development backend is not proof of production Docker isolation.",
+    "Attempted stdout redirection produced empty files because the harness console bypassed it; no transcript hash is claimed.",
+    "No competition submission was made."
+  ]
+}

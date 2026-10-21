@@ -1,8 +1,9 @@
 # First falsifiable experiments
 
-These are planned experiments, not measured improvements. Local CPU checks validate
-the data preparation and ZIP envelope only. The official compiler and inference
-stack have not yet been run.
+The first operational experiment has now been measured. Later experiments remain
+plans until their frozen evaluations are run. Local CPU checks validate data
+preparation and the ZIP envelope; only the result explicitly recorded below used
+the official inference and grading stack.
 
 ## What the first audit established
 
@@ -42,6 +43,35 @@ not an empirically selected best model. Compare other allowed bases separately.
 The five-minute task cap is also a pilot setting: 120 serial tasks would consume
 ten hours of agent time, leaving only two hours for setup and other overhead.
 Neither that arithmetic nor concurrent execution guarantees the 12-hour limit.
+
+### 21 October official-stack measurement
+
+The host starter ran Python 3.12.13 on four L4 GPUs with the 12B allowed base.
+Cold vLLM startup took 519.655 seconds. Three sequential runs used the same public
+training task (`rich_2725`), seed, temperature, model, 40-tool limit, five-minute
+limit, and official evaluator. The latter two policies were designed after reading
+the preceding failure, so this is adaptive development rather than a randomized or
+unbiased comparison.
+
+| Policy | Resolved | Exit | Tools | Seconds | Changed paths |
+|---|---:|---:|---:|---:|---|
+| Minimal baseline | no | 1 | 40 | 316.422 | `rich/table.py` |
+| Checkpoint/recovery | yes | 0 | 32 | 303.259 | `fix_table.py`, `rich/table.py` |
+| Recovery + hygiene gate | yes | 0 | 37 | 303.257 | `rich/table.py` |
+
+The first agent found the relevant block early but exhausted its budget repairing
+malformed reproducers and a broad `sed` edit. The recovery policy produced the
+correct source change but leaked its editing helper into the patch. The hygiene gate
+removed that artifact and retained a passing source-only patch. This establishes a
+real failure mechanism and an operational candidate policy on one case; it does not
+estimate average resolution rate. Freeze the candidate before the next multi-task
+evaluation and count every failure, timeout, and invalid patch.
+
+The machine-readable record, exact configuration hashes, patch hashes, package
+versions, and limitations are in
+`results/official-smoke-2026-10-21.json`. Notebook stdout redirection did not capture
+the harness's Rich console, so the empty transcript hashes were rejected as trace
+evidence rather than presented as logs.
 
 ## Experiment 1: qualified evidence versus ordinary repair
 

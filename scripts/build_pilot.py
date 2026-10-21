@@ -17,8 +17,17 @@ source-code fix, and run relevant existing tests within the remaining budget.
 Use get_status to manage time. Keep scratch reproducers in /tmp, not /workspace.
 Do not modify protected tests or configuration to make grading pass.
 Do not seek reference patches or future repository history.
-Before finishing inspect git diff and remove accidental changes. Call submit_patch
-while time remains, even when validation is incomplete; accurately report limits.
+By tool call 8, identify a concrete candidate defect and smallest plausible edit.
+By tool call 16, make a reversible focused edit; do not delay it for an elaborate
+reproducer. Never edit source with broad line-number sed replacements or shell
+heredocs. If a reproducer is malformed twice, stop repairing the reproducer.
+At 60 percent of elapsed time, stop broad exploration and finish the best-supported
+minimal patch. Reserve at least 10 tool calls and the final 90 seconds for focused
+tests, git diff, get_status, and submit_patch.
+Immediately before submission run git status --short and git diff --check. Remove
+repair-only helper files, inspect the complete diff, and keep scratch work in /tmp.
+Call submit_patch while time remains, even when validation is incomplete; accurately
+report limits.
 """
 
 EVIDENCE = """
