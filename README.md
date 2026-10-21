@@ -15,6 +15,7 @@ Research and implementation workspace for [Google's Gemma 4 Developer Agent Comp
 - [Local notes: concepts, corrections and experiments](research/local-notes-synthesis.md)
 - [Local PDF inventory](research/local-notes-manifest.json)
 - [Experiment protocol and local commands](docs/experiment-protocol.md)
+- [Revision-scoped execution helper](docs/evidence-helper.md)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

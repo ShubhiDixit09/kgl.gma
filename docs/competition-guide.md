@@ -15,7 +15,7 @@ Sources: [main overview](https://www.kaggle.com/competitions/gemma-4-developer-a
 
 ## What the competition measures
 
-Build an autonomous agent that fixes real Python bugs or implements requested features. It receives an issue and repository snapshot, changes the code, and submits a unified Git diff. The grader applies the patch and runs validation tests; an issue passes or fails. The aggregate metric is the proportion of repositories successfully repaired.
+Build an autonomous agent that fixes real Python bugs or implements requested features. It receives an issue and repository snapshot, changes the code, and submits a unified Git diff. The grader applies the patch and runs validation tests; an issue passes or fails. The aggregate metric is the proportion of tasks successfully resolved.
 
 The **private leaderboard determines prizes**, not the public leaderboard. The data page says about 120 hidden tasks, split evenly between public and private portions, from private repositories. These are approximate counts, not a guarantee of exactly 120 tasks. Metadata reports a 50% public split.
 
