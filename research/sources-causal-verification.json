@@ -1,0 +1,472 @@
+{
+  "as_of": "2026-10-21",
+  "scope": "Causal verification and preservation extensions",
+  "method": "TinyFish, five queries; primary sources distinguished from discovery; same-URL deduplication",
+  "unique_sources_seen": 51,
+  "status_counts": {
+    "discovery_only": 40,
+    "full_text_fetched_relevant_sections_read": 8,
+    "fetch_failed": 1,
+    "empty_extraction": 1,
+    "abstract_only_read": 1
+  },
+  "sources": [
+    {
+      "url": "http://ieeexplore.ieee.org/iel7/6287639/9668973/09690887.pdf",
+      "title": "Identifying Incorrect Patches in Program Repair Based on ...",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "http://www.jooyongyi.com/papers/TOSEM23.pdf",
+      "title": "Poracle: Testing Patches Under Preservation Conditions to Combat the Overfitting Problem of Program Repair",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ],
+      "final_url": "http://www.jooyongyi.com/papers/TOSEM23.pdf",
+      "extracted_characters": 131049,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "Developer-supplied preservation conditions constrain differential patch checks; precision guarantee assumes exact or under-approximate preservation domain.",
+      "limitation": "Human/domain knowledge, determinism, Java dataset and offline reference confirmation; automatic Gemma conditions untested."
+    },
+    {
+      "url": "https://abhikrc.com/Students/Sergey.pdf",
+      "title": "SEMANTIC PROGRAM REPAIR SERGEY MECHTAEV ...",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.02108",
+      "title": "Metamorphic Testing of Large Language Models for ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.13898",
+      "title": "Bidirectional Empowerment of Metamorphic Testing and ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/1909.13694v3",
+      "title": "Automated Patch Assessment for Program Repair at Scale",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2102.06292v1",
+      "title": "Improving Fault Localization by Integrating Value and Predicate Based Causal Inference Techniques",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ],
+      "final_url": "https://arxiv.org/html/2102.06292v1",
+      "extracted_characters": 59718,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "UniVal adjusts for causal-parent confounding using instrumented values/predicates and outcome models.",
+      "limitation": "Needs diverse passing/failing executions, adequate causal covariates and instrumentation; intervention success is not semantic correctness."
+    },
+    {
+      "url": "https://arxiv.org/html/2308.00666v1",
+      "title": "Program Repair by Fuzzing over Patch and Input Space",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ],
+      "final_url": "https://arxiv.org/html/2308.00666v1",
+      "extracted_characters": 82139,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "Co-explores patches and inputs with crash/sanitizer and differential evidence.",
+      "limitation": "Authors explicitly retain inherent overfitting without intended-behavior specifications; C/C++ vulnerabilities."
+    },
+    {
+      "url": "https://arxiv.org/html/2511.02108v1",
+      "title": "Metamorphic Testing of Large Language Models for ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2511.16858v1",
+      "title": "Is the Cure Still Worse Than the Disease?Test Overfitting ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2511.18249v1",
+      "title": "LLM Assisted Coding with Metamorphic Specification Mutation Agent",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ],
+      "final_url": "https://arxiv.org/html/2511.18249v1",
+      "extracted_characters": 65537,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "Specification/test mutations with LLM reviewer already established as agentic pipeline.",
+      "limitation": "Inspected experimental dataset subsection versus abstract SWE-Bench coverage requires reconciliation; no verified equal-compute Gemma result."
+    },
+    {
+      "url": "https://arxiv.org/html/2603.23611v1",
+      "title": "Automated Metamorphic Testing of Large Language Models",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2605.13898v1",
+      "title": "Bidirectional Empowerment of Metamorphic Testing and ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2607.28775v1",
+      "title": "Repository-Aware Metamorphic Relation Generation for Augmented Reality Applications using Large Language Models",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ],
+      "final_url": "https://arxiv.org/html/2607.28775v1",
+      "extracted_characters": 68313,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "Separates structural metrics from manually judged relation validity/testability; hierarchical context and deliberation for AR relation discovery.",
+      "limitation": "Unity/C#, different generator/refiner bases, human oracle and preliminary five-repository execution study."
+    },
+    {
+      "url": "https://cacm.acm.org/research/automated-program-repair/",
+      "title": "Automated Program Repair",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://cs.brown.edu/people/qxin/papers/testgen_issta17.pdf",
+      "title": "Identifying Test-Suite-Overfitted Patches through ... - Brown CS",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ],
+      "final_url": "https://cs.brown.edu/people/qxin/papers/testgen_issta17.pdf",
+      "extracted_characters": 77514,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "Difference discovery is followed by explicit oracle adjudication; fixed version is experimental oracle.",
+      "limitation": "Reference oracle unavailable at runtime; reported approximately seven-minute average does not fit assumed fast pilot."
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1109/ICSE43902.2021.00066",
+      "title": "Improving Fault Localization by Integrating Value and ...",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3510418",
+      "title": "Verifix: Verified Repair of Programming Assignments",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3625293",
+      "title": "Poracle: Testing Patches under Preservation Conditions to ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Metamorphic_testing",
+      "title": "Metamorphic testing",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://gaoxiang9430.github.io/papers/Thesis.pdf",
+      "title": "OVERFITTING IN PROGRAM REPAIR AND SYNTHESIS ...",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://github.com/Yggdrasill7D6/PCA_Survey",
+      "title": "Patch Correctness Assessment: A Survey",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://homes.cs.washington.edu/~mernst/pubs/fault-localization-tr160803.pdf",
+      "title": "Evaluating & improving fault localization techniques",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://ink.library.smu.edu.sg/context/sis_research/article/4988/viewcontent/Overfitting_in_semantics_based_automated_program_repair_afv.pdf",
+      "title": "Overfitting in semantics-based automated program repair",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://jit.ndhu.edu.tw/article/download/3143/3168",
+      "title": "Learning Based Patch Overfitting Detection: A Survey",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://journals.sagepub.com/doi/10.3233/FAIA260737",
+      "title": "COVER: Counterexample-Guided Repair for Natural- ...",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://kenluck2001.github.io/blog_post/metamorphic_testing_in_a_nutshell.html",
+      "title": "Metamorphic Testing in a Nutshell",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s10664-020-09920-w",
+      "title": "Automated patch assessment for program repair at scale",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://nottingham-repository.worktribe.com/OutputFile/720893",
+      "title": "How Effectively does Metamorphic Testing Alleviate the ...",
+      "status": "fetch_failed",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ],
+      "error": "bot_blocked"
+    },
+    {
+      "url": "https://people.cs.umass.edu/~brun/pubs/pubs/Motwani22tse.pdf",
+      "title": "Quality of Automated Program Repair on Real-World Defects",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269383/",
+      "title": "Test-based patch clustering for automatically-generated patches assessment - PMC",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ],
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269383/",
+      "extracted_characters": 83278,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "Cross-executed generated tests cluster patches by failing-test sets without oracle.",
+      "limitation": "Observed behavioral equivalence is finite-test equivalence, not semantic proof; review reduction not autonomous repair."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7363178/",
+      "title": "Must Fault Localization for Program Repair - PMC - NIH",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://purls.library.ucf.edu/go/DP0026914",
+      "title": "Test Overfitting in Automated Program Repair",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://research.tudelft.nl/files/256064065/Metamorphic-Based_Many-Objective_Distillation_of_LLMs_for_Code-Related_Tasks.pdf",
+      "title": "Metamorphic-Based Many-Objective Distillation of LLMs for ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://scholar.google.com/scholar_url?url=https://dl.acm.org/doi/pdf/10.1145/3744916.3787820&hl=en&sa=X&ei=tXPYavbQJ7-I6rQPnpHdkAg&scisig=ACTRDVEWBAQTy627GDbEp_ZMe0eb&oi=scholarr",
+      "title": "Beyond correctness: exposing LLM-generated logical  …",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://scholar.google.com/scholar?q=metamorphic+relations+large+language+models+validity+unsound+relations+software+testing+2025+2026+arxiv&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+      "title": "Scholarly articles for  metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://theses.hal.science/tel-05559727/document",
+      "title": "Automatic Fault Localization in the context of ...",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://tjusail.github.io/people/chenjunjie/files/ICSE18.pdf",
+      "title": "Context-Aware Patch Generation for Better Automated ...",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://vuir.vu.edu.au/33046/1/TSEmt.pdf",
+      "title": "How effectively does metamorphic testing alleviate the ...",
+      "status": "empty_extraction",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ],
+      "final_url": null,
+      "extracted_characters": 0,
+      "coverage": "No readable text"
+    },
+    {
+      "url": "https://web.eecs.umich.edu/~weimerw/2020-481W/hw5/fault_localization_effectiveness_icse_2017.pdf",
+      "title": "Evaluating and improving fault localization",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://web.ist.utl.pt/pmorvalho/papers/aaai25-LLM-CEGIS-Repair.pdf",
+      "title": "Counterexample Guided Program Repair Using Zero-Shot ...",
+      "status": "full_text_fetched_relevant_sections_read",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ],
+      "final_url": "https://web.ist.utl.pt/pmorvalho/papers/aaai25-LLM-CEGIS-Repair.pdf",
+      "extracted_characters": 49314,
+      "coverage": "Introduction plus selected methods, evaluation and limitation passages; not a page-by-page full-paper reading",
+      "evidence": "MaxSAT-localized sketches and test-counterexample feedback improve small models on introductory C programs.",
+      "limitation": "Known test/reference semantics, 10GB repair setup and classroom programs differ from 4GiB repository task."
+    },
+    {
+      "url": "https://www.computer.org/csdl/journal/ts/2016/08/07390282/13rRUwh80Dh",
+      "title": "A Survey on Software Fault Localization",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://www.computer.org/csdl/journal/ts/2026/05/11427361/2eODdOSIwFi",
+      "title": "Iter-T: ITERative Test Suite Generation for Automated ...",
+      "status": "abstract_only_read",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ],
+      "final_url": "https://www.computer.org/csdl/journal/ts/2026/05/11427361/2eODdOSIwFi",
+      "extracted_characters": 2061,
+      "coverage": "Abstract only",
+      "evidence": "Abstract describes Java/JML bounded verification counterexamples driving iterative test generation.",
+      "limitation": "Detailed methodology and headline numbers not verified beyond abstract."
+    },
+    {
+      "url": "https://www.emergentmind.com/topics/automated-program-repair-apr",
+      "title": "Automated Program Repair",
+      "status": "discovery_only",
+      "queries": [
+        "automated program repair correct patch identification test generation ODS Opad DiffTGen"
+      ]
+    },
+    {
+      "url": "https://www.giskard.ai/knowledge/how-to-test-ml-models-4-metamorphic-testing",
+      "title": "How to test Machine Learning Models? Metamorphic testing",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://www.reddit.com/r/programming/comments/b5mqoy/metamorphic_testing/",
+      "title": "Metamorphic Testing : r/programming",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic testing automated program repair patch overfitting oracle validity primary paper"
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/publication/346548522_CounterFault_Value-Based_Fault_Localization_by_Modeling_and_Predicting_Counterfactual_Outcomes",
+      "title": "CounterFault: Value-Based Fault Localization by Modeling ...",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/publication/348899557_Exploring_True_Test_Overfitting_in_Dynamic_Automated_Program_Repair_using_Formal_Methods",
+      "title": "(PDF) Exploring True Test Overfitting in Dynamic ...",
+      "status": "discovery_only",
+      "queries": [
+        "counterexample guided program repair specification overfitting semantic equivalence test generation paper"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0957417424019493",
+      "title": "Exploring counterfactual causality-based repair",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    },
+    {
+      "url": "https://www.sciopen.com/article/10.1007/s11390-026-5705-z",
+      "title": "Safety Evaluation for Large Language Models with ...",
+      "status": "discovery_only",
+      "queries": [
+        "metamorphic relations large language models validity unsound relations software testing 2025 2026 arxiv"
+      ]
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/CausalFlow%3A-Causal-Attribution-and-Counterfactual-Bonagiri-Borkar/8b8c0269647543552dff3e95dcc9ecd8d64f09d3",
+      "title": "CausalFlow: Causal Attribution and Counterfactual Repair ...",
+      "status": "discovery_only",
+      "queries": [
+        "causal program repair fault localization interventions counterfactual paper"
+      ]
+    }
+  ]
+}

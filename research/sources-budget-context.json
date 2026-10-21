@@ -1,0 +1,532 @@
+{
+  "research_date": "2026-10-21",
+  "unique_source_urls": 52,
+  "search_calls": 5,
+  "fetch_calls": 1,
+  "scope": "budget allocation, failure recovery, small-model collaboration, context validity",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2508.21433",
+      "title": "The Complexity Trap: Simple Observation Masking Is as ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://github.com/JetBrains-Research/the-complexity-trap",
+      "title": "GitHub - JetBrains-Research/the-complexity-trap: This repo accompanies the paper \"The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management\" presented at the Fourth Deep Learning for Code (DL4Code) workshop at NeurIPS 2025 and Tobias Lindenbauer's Master's Thesis.",
+      "status": "relevant_methods_results_read",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "final_url": "https://github.com/JetBrains-Research/the-complexity-trap",
+      "text_characters": 7737,
+      "evidence": "Author fork exposes raw, masking and summary configs, released trajectories and reproduction commands.",
+      "limits": "README inspected; implementation files and benchmark results not reproduced."
+    },
+    {
+      "url": "https://medium.com/@balajibal/agent-context-management-why-simple-observation-masking-beats-llm-summarisation-4961cb67be89",
+      "title": "Why Simple Observation Masking Beats LLM Summarisation",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://blog.jetbrains.com/research/2025/12/efficient-context-management/",
+      "title": "Smarter Context Management for LLM-Powered Agents",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://smarterarticles.co.uk/when-coding-agents-forget-the-hidden-cost-of-ai-context-degradation",
+      "title": "When Coding Agents Forget: The Hidden Cost of AI Context ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.augmentcode.com/guides/context-engineering-enhancing-agentic-swarm-coding-through-intent-environment-and-system-memory",
+      "title": "Context Engineering: Enhancing Agentic Swarm Coding ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://arxiv.org/html/2508.21433v3",
+      "title": "The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management",
+      "status": "relevant_methods_results_read",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "final_url": "https://arxiv.org/html/2508.21433v3",
+      "text_characters": 79718,
+      "evidence": "Controlled SWE-agent context comparisons; masking and summary reduce cost, summary can elongate trajectories; thought-mode regressions and scaffold-sensitive windows.",
+      "limits": "No Gemma result; hardware/context/pricing differ; hybrid study 50 tasks; math missing in extraction not reconstructed."
+    },
+    {
+      "url": "https://neurips.cc/virtual/2025/workshop/109562",
+      "title": "Deep Learning for Code in the Agentic Era",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://unalarming.com/efficient-agent-context-management",
+      "title": "Efficient Agent Context Management - Unalarming",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.preprints.org/manuscript/202605.2065",
+      "title": "Context Compression for LLM Agents: A Survey of Methods ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agents observation masking context summarization The Complexity Trap 2025"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://arxiv.org/html/2604.00626v3",
+      "title": "A Survey of On-Policy Distillation for Large Language Models",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://medium.com/@adnanmasood/fit-for-purpose-the-strategic-case-for-small-language-models-in-ai-agents-da6d5532a93a",
+      "title": "The Strategic Case for Small Language Models in AI Agents",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "title": "Effective context engineering for AI agents",
+      "status": "relevant_methods_results_read",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "final_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "text_characters": 21027,
+      "evidence": "Author practice guidance on just-in-time retrieval, compaction and structured notes.",
+      "limits": "Engineering account, not controlled Gemma coding experiment."
+    },
+    {
+      "url": "https://www.facebook.com/groups/3670562573177653/posts/4449640658603170/",
+      "title": "Teaching models to teach themselves with SOAR framework",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+      "title": "China-Based Artificial Intelligence Companies Conducting ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.researchgate.net/post/Can_Small_Language_Models_SLMs_become_a_practical_alternative_to_Large_Language_Models_LLMs_for_Edge_AI_applications",
+      "title": "Can Small Language Models (SLMs) become a practical ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/shivanivirdi_if-i-could-only-give-one-piece-of-advice-activity-7376464532132724736-NyO8",
+      "title": "How Manus AI masters context engineering for reliable AI ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://forum.level1techs.com/t/stop-wasting-cloud-tokens-local-ai-ftw/253759",
+      "title": "Stop Wasting Cloud Tokens - Local AI FTW",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.newline.co/@Dipen/top-7-knowledge-distillation-techniques-for-developers--26b96a01",
+      "title": "Top 7 Knowledge Distillation Techniques for Developers",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://github.com/codefuse-ai/Awesome-Code-LLM/blob/main/README.md",
+      "title": "Awesome-Code-LLM/README.md at main",
+      "status": "discovery_only",
+      "search_queries": [
+        "small language model software engineering agent reinforcement learning tool use distillation 2026 budget"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.monperrus.net/martin/topics",
+      "title": "Open research topics - Prof. Martin Monperrus",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.facebook.com/61585209465918/posts/ai-agents-in-2026-dont-just-chat-they-click-book-and-finish-whole-tasks-on-your-/122126236077173648/",
+      "title": "AI agents in 2026 don't just chat — they click, book, and ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://serenitiesai.com/articles/1-trillion-saas-selloff-ai-replacing-software-2026",
+      "title": "$1T SaaS Selloff: Why AI Is Replacing Software (2026)",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/optimum-partners-dwc-llc_aistrategy-digitaltransformation-leadership-activity-7386751606584754178-RoOS",
+      "title": "The AI Tool Era is Over, the System Era Has Begun",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://cacm.acm.org/research/toward-real-time-performance-benchmarks-for-ada/",
+      "title": "Toward real-time performance benchmarks for Ada",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.ptechpartners.com/2026/10/08/september-2026-ai-news-roundup-agents-vs-slowdowns/",
+      "title": "September 2026 AI News Roundup: Agents vs Slowdowns",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://jeffreystop.com/news/2026-01-05-1400-ai-tech-news/",
+      "title": "AI shifts to pragmatic implementation as agents reshape work",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://natpoint.com/featured-article-ai-agents-failing-40-cancellations-predicted/",
+      "title": "AI Agents Failing (40% Cancellations Predicted)",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/september-2026-ai-news-roundup-agents-vs-2ygrf",
+      "title": "September 2026 AI News Roundup: Agents vs Slowdowns",
+      "status": "discovery_only",
+      "search_queries": [
+        "language agents optimal stopping value information compute allocation software repair 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://arxiv.org/html/2606.08151v4",
+      "title": "Decision-Aware Memory Cards: Counterfactual-Inspired Context Selection and Compression for Tool-Using LLM Agents",
+      "status": "relevant_methods_results_read",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "final_url": "https://arxiv.org/html/2606.08151v4",
+      "text_characters": 44252,
+      "evidence": "Decision utility and typed memory cards; 50-task file retrieval; heuristic below BM25; generic summary outperforms cards on RepoBench; stale-context stress diagnostics.",
+      "limits": "Counterfactual-inspired not causal identification; synthetic agreement not repair; only toy patch smoke tests."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/kisson-lin-49309516_httpslnkdingzen-6q-most-ai-agents-activity-7468300551982616576-lbNw",
+      "title": "Long Horizon AI Agents Fail Due to Lost Context",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://openreview.net/pdf?id=aU7tabEHsu",
+      "title": "Verifying your browser | OpenReview",
+      "status": "blocked_browser_verification",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "final_url": "https://openreview.net/challenge?redirect=%2Fpdf%3Fid%3DaU7tabEHsu",
+      "text_characters": 275,
+      "evidence": "Fetch returned only browser verification wall.",
+      "limits": "No substantive content read; no methods/results claim."
+    },
+    {
+      "url": "https://github.com/ai-boost/awesome-harness-engineering?utm_source=weeklyfoo&utm_medium=web&utm_campaign=weeklyfoo-135&ref=weeklyfoo",
+      "title": "ai-boost/awesome-harness-engineering at weeklyfoo",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/7276821.pdf?abstractid=7276821&mirid=1",
+      "title": "Measuring Long-Horizon Reasoning Collapse in AI Agents",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2609.11294",
+      "title": "Memory Compression for High-Fanout Agent Sandboxes",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://levelup.gitconnected.com/context-engineering-for-ai-agents-101-concepts-implementation-and-evaluation-b2738c85a7fd",
+      "title": "Context Engineering for AI Agents 101 - Level Up Coding",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://aman.ai/primers/ai/autoresearch-and-metaharness/",
+      "title": "Primers • Autoresearch and Metaharness",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://medium.com/@adnanmasood/agentic-harness-engineering-the-operating-system-for-machine-intelligence-ce4fa48e9520",
+      "title": "Agentic Harness Engineering: The Operating System for ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://jiongan.mu/notes/may-2026-ai-agent-paper-dump.html",
+      "title": "2026 May AI agent paper dump. | Jiongan Mu",
+      "status": "discovery_only",
+      "search_queries": [
+        "software engineering agent failure recovery context compression memory ablation 2026"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22124",
+      "title": "SWE-Protégé: Learning to Selectively Collaborate With ... - arXiv",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/archana-pradeep-869710138_neurips2026-machinelearning-smalllanguagemodels-activity-7508962522234806275-sgiw",
+      "title": "Archana Pradeep's Post - LinkedIn",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://blakecrosley.com/blog/protege-pattern",
+      "title": "The Protege Pattern: Small Models That Know When to Ask",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DBSzQRSl_5g",
+      "title": "SWE-Protégé: Training AI Coding Agents Like a ... - YouTube",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.cs-pk.com/preprint-swe-protege-meta.pdf",
+      "title": "[PDF] SWE-Protégé: Learning to Selectively Collaborate With an ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://john-b-yang.github.io/publications/",
+      "title": "Pubs - John Yang",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://huggingface.co/papers/2603.24477",
+      "title": "Paper page - Composer 2 Technical Report - Hugging Face",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/raphaelmansuy_swe-prot%C3%A9g%C3%A9-activity-7432707281026236416-JDNX",
+      "title": "Small Language Models Improve with Expert Guidance on ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.instagram.com/p/DVOo23uCM9h/",
+      "title": "Self-Evolving LLM Agents for Tool-Learning from Zero Data",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3843282.3844442",
+      "title": "Who Should Own the Loop? Harness Decomposition for Small ...",
+      "status": "discovery_only",
+      "search_queries": [
+        "\"SWE-Protégé\" \"small\" expert software agent"
+      ],
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://arxiv.org/html/2602.22124",
+      "title": "SWE-Protégé: Learning to Selectively Collaborate With an Expert Unlocks Small Language Models as Software Engineering Agents",
+      "status": "relevant_methods_results_read",
+      "final_url": "https://arxiv.org/html/2602.22124",
+      "text_characters": 87332,
+      "evidence": "Small-model expert collaboration; loops reduced after RL but follow-through drives gains; random/fixed expert calls poor controls; LoRA/QLoRA below fullSFT in study.",
+      "limits": "Frontier expert at inference inadmissible; eightA100/H100 hardware; gold-informed training; results cannot transfer to Gemma."
+    },
+    {
+      "url": "https://openreview.net/challenge?redirect=%2Fpdf%3Fid%3DaU7tabEHsu",
+      "title": "Verifying your browser | OpenReview",
+      "status": "redirect_destination_read",
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    },
+    {
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "title": "Effective context engineering for AI agents",
+      "status": "redirect_destination_read",
+      "evidence": "Search discovery only.",
+      "limits": "Not fetched or used for substantive claims."
+    }
+  ]
+}

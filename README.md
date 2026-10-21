@@ -9,6 +9,8 @@ Research and implementation workspace for [Google's Gemma 4 Developer Agent Comp
 - [Competition rules and submission guide](docs/competition-guide.md)
 - [Software engineering agent evidence review](research/agent-literature.md)
 - [Verification and compute allocation review](research/verification-literature.md)
+- [Preservation conditions and causal debugging](research/causal-verification-extensions.md)
+- [Budget, failure recovery and context evidence](research/budget-and-context-extensions.md)
 - [Gemma and direct competition prior art](research/gemma-and-competition-prior-art.md)
 - [Local notes: concepts, corrections and experiments](research/local-notes-synthesis.md)
 - [Local PDF inventory](research/local-notes-manifest.json)
