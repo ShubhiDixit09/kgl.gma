@@ -1,5 +1,23 @@
 # Archived experiments
 
+## Recovery support lab, 22 October
+
+`recovery-ledger-lab-2026-10-22.ipynb` is a self-contained seven-cell CPU companion,
+built by `scripts/build_recovery_lab_notebook.py`. It embeds the research pack,
+the observation/support instruments, six focused tests and a deliberately
+constructed corruption/restoration example. Run All passed locally. It requires
+no GPU, models, attached competition inputs, internet or third-party packages.
+
+After restoring the example's exact source bytes, the old syntax-failure claim
+and dependent next-action claim require review, while independent contract support
+survives. This is bookkeeping validation with manually declared support edges.
+No model acts, no context is erased, and the four-arm recovery experiment remains
+unexecuted. See `docs/support-ledger.md` for limitations and the next measurement.
+
+The running Version 2 screening notebook remains unchanged. The CPU companion is
+a separate artifact so instrumentation development cannot alter that frozen run.
+Cloud execution status must be recorded separately from the local Run All check.
+
 ## Frozen screening notebook, 22 October
 
 `frozen-screening-v2-2026-10-22-r1.ipynb` is the current clean eight-cell notebook built by

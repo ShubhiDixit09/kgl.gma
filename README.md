@@ -9,6 +9,13 @@ source file in the patch. This is a development result on one public task, not a
 held-out competition score. No model has been trained and no competition submission
 has been made by this project.
 
+The committed Kaggle Version 2 is now running the frozen six-task, two-policy
+comparison with the new research-informed evidence instruction. Model startup and
+both official configuration validations passed; final outcomes are pending. A
+separate CPU recovery lab now implements observation/claim support bookkeeping,
+including stale support propagation and independent alternatives. Its constructed
+case and six focused checks pass locally; no Gemma improvement is inferred.
+
 ## Start here
 
 - [Reviewer research guide, bibliography and claim-to-evidence map](research/reviewer-guide.md)
@@ -29,6 +36,8 @@ has been made by this project.
 - [Exact recovered smoke configurations](experiments/measured-smoke-2026-10-21/manifest.json)
 - [Clean Kaggle screening notebook](notebooks/frozen-screening-v2-2026-10-22-r1.ipynb)
 - [Committed Kaggle screening run record](results/frozen-screening-v2-kaggle-run-2026-10-22.json)
+- [New recovery support instrument and experimental boundary](docs/support-ledger.md)
+- [CPU recovery research notebook](notebooks/recovery-ledger-lab-2026-10-22.ipynb)
 
 Our target is a reproducible improvement in repository repair under the actual runtime and submission constraints. A mechanism is a hypothesis until an ablation beats credible baselines with equal compute on unseen tasks.
 

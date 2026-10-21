@@ -16,6 +16,7 @@ or that our agent performs well.
 | What did this project actually measure? | [Official smoke results](../results/official-smoke-2026-10-21.json), [notebook archive](../notebooks/README.md), and [exact configurations](../experiments/measured-smoke-2026-10-21/manifest.json) |
 | How will the next comparison avoid changing its baseline? | [Frozen six-task suite](../experiments/frozen-suite-v2.json), [configuration bindings](../experiments/frozen-suite-v2-bindings.json), and [experiment protocol](../docs/experiment-protocol.md) |
 | Which mechanism remains a proposal? | [Workspace/claim-recovery factorial design](../experiments/recovery-factorial-v1.json), explicitly marked unexecuted |
+| What is executable in the new recovery work? | [Support bookkeeping instrument](../docs/support-ledger.md) and [CPU notebook](../notebooks/recovery-ledger-lab-2026-10-22.ipynb); constructed checks only, no model intervention or gain |
 
 ## Evidence boundaries
 
