@@ -1,0 +1,27 @@
+{
+  "experiment": "tool-interface-adaptive-diagnostic-v1",
+  "date": "2026-10-22",
+  "status": "running",
+  "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot",
+  "kaggle_version": 1,
+  "kaggle_version_name": "Edit-interface public-training pilot",
+  "script_version_id": null,
+  "version_action": "Save & Run All (Commit)",
+  "observed_runtime": {
+    "accelerator": "GPU L4 x4",
+    "internet": "off",
+    "environment": "Pin to original environment",
+    "attached_inputs": [
+      "gemma-4-developer-agent competition",
+      "metric/gemma-4-developer-agent-wheelhouse",
+      "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2"
+    ]
+  },
+  "source_notebook_sha256": "9352cf771b2f4efbd6bbec7e6ea1f4c0b34f57f96f5eb922fd80ef9870c27e89",
+  "embedded_source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+  "task_ids": ["requests_7433", "rich_3894"],
+  "arm_order": ["tools_only", "guided_edits"],
+  "observed_results": null,
+  "artifact_audit": null,
+  "scope": "Adaptive public-training diagnostic on previously inspected issues; no held-out or leaderboard claim"
+}

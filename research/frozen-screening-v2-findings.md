@@ -68,6 +68,21 @@ ledger](../docs/support-ledger.md) remains a candidate for a later, narrower
 failure class; the present traces mostly fail before a correct patch exists to
 recover.
 
+There is a concrete interface asymmetry: our screened policy exposed only
+`run_command`, `get_status` and `submit_patch`. The official harness also
+supports `read_file` and a guarded `edit_file` with unique-match checking and
+immediate diff feedback ([harness reference](../data/official/HARNESS_README.md)).
+The agent instead used shell `sed` and heredocs in several failed patches.
+[SWE-agent](https://arxiv.org/html/2405.15793v3) studied a purpose-built edit
+interface with linter feedback and rejection of invalid edits. Its reported
+results were on different models and tasks, so the mechanism motivates a Gemma
+test, not a transferable score. [Agentless](https://arxiv.org/html/2407.01489v2)
+shows a staged localization/repair/validation alternative to open-ended tool
+choice. [RepairAgent](https://software-lab.org/publications/icse2025_RepairAgent.pdf)
+uses a finite-state controller around repair tools; that architecture is also
+prior art, not our invention. None proves that the competition's declarative
+agent will honor a similar phase boundary.
+
 ## Next controlled work
 
 First, improve the runner's observability without changing the policy: retain
@@ -77,13 +92,17 @@ failures. The current `test_exit_code` alone cannot do that. Keep the exact
 patch and trace as the primary evidence.
 
 Then run a **diagnostic**, explicitly adaptive pilot on already inspected
-training tasks such as `requests_7433` and `rich_3894`. Compare the existing
-12B policy with one constrained repair workflow that requires an early
-issue-grounded source edit, a syntax check and a final diff review. Test whether
-the official declarative ADK `SequentialAgent` can make these phases reliable;
-do not assume a system prompt can enforce them. Vary model size or thinking
-budget in separate arms so a throughput change is not misattributed to the
-workflow. Use the same task budget and retain empty patches and timeouts.
+training tasks such as `requests_7433` and `rich_3894`. Keep the 12B model,
+generation settings and five-minute/40-call budget fixed. In one arm expose
+`read_file` and `edit_file` without changing the measured instruction; in the
+second, keep those tools but direct source edits through `edit_file` and require
+an immediate syntax/diff check. This separates tool availability from the
+instruction that uses it. The historical three-tool run is context, not a
+randomized concurrent control. `requests_7433` includes a near-literal fix in
+its issue, a benchmark-description weakness that Agentless also warns about;
+success there would test action-taking, not deep diagnosis. Retain empty
+patches, timeouts and invalid edits. Vary model size or thinking budget only in
+later, separate arms.
 
 If that pilot makes valid edits, freeze a **new** public-training task set before
 reading its statements and compare policies on complete pairs. Do not retune on

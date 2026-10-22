@@ -1,0 +1,40 @@
+{
+  "name": "tool-interface-adaptive-diagnostic-v1",
+  "date": "2026-10-22",
+  "status": "built_not_run",
+  "purpose": "Check whether the official guarded file tools change Gemma 12B's observed failures to edit and validate source code",
+  "scope": "Adaptive diagnostic on already-inspected public training tasks; never describe it as held out",
+  "task_ids": ["requests_7433", "rich_3894"],
+  "selection_reason": "requests_7433 gives a near-literal proposed edit and tests action-taking; rich_3894 requires handling an unusual value and tests a less explicit bug. Both were seen in the prior screen.",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "arm_order": ["tools_only", "guided_edits"],
+  "arms": {
+    "tools_only": {
+      "agent_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+      "delta_from_measured_hygiene_policy": "Expose read_file and edit_file; instruction and generation settings unchanged"
+    },
+    "guided_edits": {
+      "agent_sha256": "c4e10d1b381d55956e5ea0ef44579eeb0e5ff0706ee34bde7265bebb798083b0",
+      "delta_from_tools_only": "Replace only the source-edit and post-edit-check rules to direct use of read_file/edit_file and py_compile"
+    }
+  },
+  "per_task_limits": {
+    "max_time_minutes": 5,
+    "max_tool_calls": 40,
+    "max_turns": 60,
+    "command_timeout_seconds": 90
+  },
+  "measurements": [
+    "Official resolved result, including test exit code and evaluation errors",
+    "Whether a nonempty product-source patch was emitted, independent of resolution",
+    "Whether read_file, edit_file, get_status, submit_patch and existing tests were actually called",
+    "Syntactic validity of edited Python files where observable",
+    "Scratch or protected paths in the final patch, tool budget and wall time"
+  ],
+  "interpretation_limits": [
+    "These two tasks are already inspected and the arm order is fixed; results only guide the next freeze.",
+    "The historical three-tool screen is contextual, not a concurrent randomized control.",
+    "The requests issue contains a near-literal desired condition, so success there does not show general diagnostic ability.",
+    "The subprocess sandbox and two-task pilot do not establish leaderboard performance."
+  ]
+}

@@ -21,14 +21,15 @@ Snapshot: 22 October 2026. No model training or competition submission yet.
 |---|---|---|
 | Initial 12B smoke, four L4s | Three adaptive runs on `rich_2725`: baseline failed; recovery passed; recovery with a final diff check passed with only `rich/table.py` changed | [Results](results/official-smoke-2026-10-21.json) |
 | Six-task screen | Complete paired comparison: 0/6 resolved in each arm. The downloaded archive and all 89 payload hashes were verified. Trace review points to missed edits, malformed patches and absent test runs | [Findings](research/frozen-screening-v2-findings.md), [verified rows](results/frozen-screening-v2-verified-2026-10-22.json) |
+| Edit-interface pilot | Version 1 is running on Kaggle: two already-inspected training tasks, two arms, fixed 12B model and limits. No result is claimed yet | [Frozen protocol](experiments/tool-interface-pilot-v1.json), [run record](results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json) |
 | Recovery support ledger | Six checks and a constructed corruption/restoration case passed on Kaggle CPU in 28.6s. Downloaded archive verified against all 56 member hashes | [Lab record](results/recovery-ledger-lab-kaggle-2026-10-22.json) |
 
 The smoke runs all used one training task, with each policy informed by the
 previous failure. The CPU lab checks bookkeeping with manually declared support
 links. Neither establishes a repair improvement on unseen tasks. The six-task
 screen did not improve resolution. The recovery intervention is still a proposal;
-the next diagnostic will test whether a bounded editing and validation workflow
-can reliably reach a valid patch.
+the running diagnostic tests whether guarded edit tools change that earlier
+failure to reach a valid patch.
 
 ## Reading the project
 

@@ -2,3 +2,4 @@
 /notebooks/*.ipynb -text
 /experiments/measured-smoke-2026-10-21/*.json -text
 /experiments/measured-smoke-2026-10-21/manifest.json text eol=lf
+/data/pilots/tool-interface-v1/*/*.yaml -text

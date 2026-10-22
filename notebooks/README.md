@@ -1,5 +1,28 @@
 # Notebooks and run records
 
+## Edit-interface pilot, 22 October
+
+`tool-interface-pilot-v1-2026-10-22.ipynb` is a self-contained offline
+diagnostic built by `scripts/build_tool_interface_notebook.py`. It carries the
+exact two agent configs, protocol, source code and the traced reason for this
+test. The first arm adds the official guarded `read_file` and `edit_file`
+tools to the measured hygiene policy. The second keeps those tools and changes
+only the edit/check instructions. Both revisit `requests_7433` and `rich_3894`,
+which were already inspected in the six-task screen. Arm order is fixed; this
+is an adaptive public-training pilot, not independent validation.
+
+Kaggle accepted Version 1, named `Edit-interface public-training pilot`, through
+Save & Run All on 22 October. The editor showed it running on four L4 GPUs,
+with internet off and the competition, wheelhouse and quantized 12B Gemma V2
+inputs attached. The notebook is at
+https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot
+and the [run record](../results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json)
+tracks completion and artifact verification. The source file SHA256 at import
+was `9352cf771b2f4efbd6bbec7e6ea1f4c0b34f57f96f5eb922fd80ef9870c27e89`;
+the embedded source-pack SHA256 was
+`74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3`.
+The version is running; no resolution or patch-quality outcome is recorded yet.
+
 ## Recovery support lab, 22 October
 
 `recovery-ledger-lab-2026-10-22.ipynb` runs the support ledger's six checks and a
