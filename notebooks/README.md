@@ -2,7 +2,7 @@
 
 ## Edit-interface pilot, 22 October
 
-`tool-interface-pilot-v1-2026-10-22.ipynb` is a self-contained offline
+`tool-interface-pilot-v1-2026-10-22-r1.ipynb` is a self-contained offline
 diagnostic built by `scripts/build_tool_interface_notebook.py`. It carries the
 exact two agent configs, protocol, source code and the traced reason for this
 test. The first arm adds the official guarded `read_file` and `edit_file`
@@ -11,17 +11,34 @@ only the edit/check instructions. Both revisit `requests_7433` and `rich_3894`,
 which were already inspected in the six-task screen. Arm order is fixed; this
 is an adaptive public-training pilot, not independent validation.
 
-Kaggle accepted Version 1, named `Edit-interface public-training pilot`, through
-Save & Run All on 22 October. The editor showed it running on four L4 GPUs,
-with internet off and the competition, wheelhouse and quantized 12B Gemma V2
-inputs attached. The notebook is at
-https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot
+Two versions of a newly created Kaggle notebook failed before the bootstrap:
+[Version 1](https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot?scriptVersionId=361024579)
+and [Version 2](https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot?scriptVersionId=361025502)
+both stopped at the first cell's Python 3.12 assertion. The first traceback
+included a long encoded line after the failing assertion, which initially
+obscured the cause. The revision splits that line into 4,096-character chunks
+and logs the digest before checking it, but the new notebook's original
+environment used Python 3.13.15 according to the exported notebook metadata.
+Neither run evaluated a
+model or task.
+
+The failed executed exports are saved as
+`tool-interface-v1-failed-kaggle-361024579.ipynb` (SHA256
+`3095e789f33d28b31627a23627ddd8433a3e8eb188eb312d9e1fb69ee4e8de58`)
+and `tool-interface-v2-failed-kaggle-361025502.ipynb` (SHA256
+`aca3e007ddf93eddc2293a11333cf590ced6ec3fd9cb031cb0457061ffa66da2`).
+
+The same revision was imported into the already proven notebook with the
+explicit 1 July 2026 Python 3.12 pin. Kaggle accepted it as that notebook's
+Version 3, named `Pinned 3.12 edit-interface pilot`, on four L4 GPUs, with
+internet off and the competition, wheelhouse and quantized 12B Gemma V2 inputs
+attached. The [current Version 3](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361025846)
 and the [run record](../results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json)
-tracks completion and artifact verification. The source file SHA256 at import
-was `9352cf771b2f4efbd6bbec7e6ea1f4c0b34f57f96f5eb922fd80ef9870c27e89`;
+tracks completion and artifact verification. The revision's SHA256 at import
+was `34192173b1dd126027208642d0a25fac38bbf667f3830792983d6e1194b123e5`;
 the embedded source-pack SHA256 was
 `74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3`.
-The version is running; no resolution or patch-quality outcome is recorded yet.
+Version 2 is running; no resolution or patch-quality outcome is recorded yet.
 
 ## Recovery support lab, 22 October
 

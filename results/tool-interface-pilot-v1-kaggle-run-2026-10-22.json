@@ -2,23 +2,51 @@
   "experiment": "tool-interface-adaptive-diagnostic-v1",
   "date": "2026-10-22",
   "status": "running",
-  "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot",
-  "kaggle_version": 1,
-  "kaggle_version_name": "Edit-interface public-training pilot",
-  "script_version_id": null,
+  "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke",
+  "kaggle_version": 3,
+  "kaggle_version_name": "Pinned 3.12 edit-interface pilot",
+  "script_version_id": 361025846,
   "version_action": "Save & Run All (Commit)",
   "observed_runtime": {
     "accelerator": "GPU L4 x4",
     "internet": "off",
-    "environment": "Pin to original environment",
+    "environment": "Pin to original environment (2026-07-01; Python 3.12)",
     "attached_inputs": [
       "gemma-4-developer-agent competition",
       "metric/gemma-4-developer-agent-wheelhouse",
       "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2"
     ]
   },
-  "source_notebook_sha256": "9352cf771b2f4efbd6bbec7e6ea1f4c0b34f57f96f5eb922fd80ef9870c27e89",
+  "source_notebook_sha256": "34192173b1dd126027208642d0a25fac38bbf667f3830792983d6e1194b123e5",
   "embedded_source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+  "startup_observations": {
+    "source_pack_observed_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+    "source_pack_ready_files": 15,
+    "python": "3.12.13",
+    "gpu": "4 x NVIDIA L4, 23034 MiB each",
+    "wheelhouse_install_started": true
+  },
+  "previous_attempts": [
+    {
+      "notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot",
+      "kaggle_version": 1,
+      "script_version_id": 361024579,
+      "source_notebook_sha256": "9352cf771b2f4efbd6bbec7e6ea1f4c0b34f57f96f5eb922fd80ef9870c27e89",
+      "status": "failed_before_bootstrap",
+      "failure": "The first cell stopped at the Python 3.12 assertion. Its traceback included the following long base64 line, initially obscuring the actual failure point. The executed export metadata records Python 3.13.15. No model or task ran.",
+      "executed_export_sha256": "3095e789f33d28b31627a23627ddd8433a3e8eb188eb312d9e1fb69ee4e8de58"
+    },
+    {
+      "notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-4-edit-interface-pilot",
+      "kaggle_version": 2,
+      "script_version_id": 361025502,
+      "source_notebook_sha256": "34192173b1dd126027208642d0a25fac38bbf667f3830792983d6e1194b123e5",
+      "status": "failed_before_bootstrap",
+      "failure": "The first cell again stopped at the Python 3.12 assertion. Its new source-pack diagnostic was never reached. The executed export metadata records Python 3.13.15; the newly created notebook's original environment was not the older 1 July pinned environment.",
+      "executed_export_sha256": "aca3e007ddf93eddc2293a11333cf590ced6ec3fd9cb031cb0457061ffa66da2"
+    }
+  ],
+  "revision_reason": "Reuse the already proven notebook with the explicit 2026-07-01 Python 3.12 pin; retain the chunked source-pack diagnostic for observability.",
   "task_ids": ["requests_7433", "rich_3894"],
   "arm_order": ["tools_only", "guided_edits"],
   "observed_results": null,

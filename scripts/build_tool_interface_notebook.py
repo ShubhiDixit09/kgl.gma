@@ -33,6 +33,8 @@ def build(output):
     payload['scripts/__init__.py'] = ''
     packed = gzip.compress(json.dumps(payload, sort_keys=True).encode(), mtime=0)
     encoded = base64.b64encode(packed).decode()
+    chunks = tuple(encoded[i:i + 4096] for i in range(0, len(encoded), 4096))
+    chunk_literals = '\n'.join('    ' + repr(chunk) + ',' for chunk in chunks)
     pack_hash = hashlib.sha256(packed).hexdigest()
     parent = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
     old = json.loads((ROOT / 'notebooks/official-smoke-2026-10-21.ipynb').read_bytes())
@@ -67,8 +69,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 assert sys.version_info[:2] == (3, 12)
-packed = base64.b64decode({encoded!r})
-assert hashlib.sha256(packed).hexdigest() == {pack_hash!r}
+packed = base64.b64decode(''.join((
+{chunk_literals}
+)))
+observed_pack_hash = hashlib.sha256(packed).hexdigest()
+print('SOURCE_PACK_OBSERVED', len(packed), observed_pack_hash, flush=True)
+assert observed_pack_hash == {pack_hash!r}, (observed_pack_hash, {pack_hash!r})
 RUN_ROOT = Path('/kaggle/working') / ('gemma-tool-interface-v1-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '-' + uuid.uuid4().hex[:8])
 PROJECT = RUN_ROOT / 'project'
 PROJECT.mkdir(parents=True, exist_ok=False)
