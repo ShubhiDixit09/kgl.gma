@@ -38,7 +38,11 @@ tracks completion and artifact verification. The revision's SHA256 at import
 was `34192173b1dd126027208642d0a25fac38bbf667f3830792983d6e1194b123e5`;
 the embedded source-pack SHA256 was
 `74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3`.
-Version 2 is running; no resolution or patch-quality outcome is recorded yet.
+Version 3 is running; no resolution or patch-quality outcome is recorded yet.
+After the pinned run finishes, download its full Output ZIP and run
+`python -m scripts.audit_tool_interface_backup <gemma-tool-interface-latest.zip>`.
+That checks the member hashes, agent identities, task order, patch digests and
+trace counts before results are interpreted.
 
 ## Recovery support lab, 22 October
 
