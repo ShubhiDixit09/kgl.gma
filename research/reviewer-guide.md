@@ -13,8 +13,8 @@ it with existing validation, diagnosis and memory-rollback methods.
 | What supports each design choice? | [Claim-to-evidence map](claim-evidence-map.md) |
 | Which papers and official resources were consulted? | [Bibliography and reading-depth index](bibliography.md) |
 | What was discovered, blocked, or only partially read? | [Complete URL register](source-register.json) and its preserved original records |
-| What did this project actually measure? | [Official smoke results](../results/official-smoke-2026-10-21.json), [notebook archive](../notebooks/README.md), and [exact configurations](../experiments/measured-smoke-2026-10-21/manifest.json) |
-| How will the next comparison avoid changing its baseline? | [Frozen six-task suite](../experiments/frozen-suite-v2.json), [configuration bindings](../experiments/frozen-suite-v2-bindings.json), and [experiment protocol](../docs/experiment-protocol.md) |
+| What did this project actually measure? | [Official smoke results](../results/official-smoke-2026-10-21.json), [completed six-task screen and trace review](frozen-screening-v2-findings.md), [verified rows](../results/frozen-screening-v2-verified-2026-10-22.json), and [notebook archive](../notebooks/README.md) |
+| How was the completed comparison held fixed? | [Frozen six-task suite](../experiments/frozen-suite-v2.json), [configuration bindings](../experiments/frozen-suite-v2-bindings.json), and [experiment protocol](../docs/experiment-protocol.md) |
 | Which mechanism remains a proposal? | [Workspace/claim-recovery factorial design](../experiments/recovery-factorial-v1.json), explicitly marked unexecuted |
 | What is executable in the new recovery work? | [Support bookkeeping instrument](../docs/support-ledger.md) and [CPU notebook](../notebooks/recovery-ledger-lab-2026-10-22.ipynb); constructed checks only, no model intervention or gain |
 
@@ -30,6 +30,12 @@ improvement. The archived notebook includes failed setup cells and a
 submission/timeout ambiguity. Missing standalone artifacts are documented with
 the archive. The later CPU lab checks support bookkeeping with hand-declared
 links; it contains no model intervention.
+
+The six-task screen finished with 0/6 resolved in both arms. The checkpoint ZIP
+and the executed notebook were downloaded; the ZIP's 89 payload hashes, task
+order, policy identities and patch hashes were verified. Its trace review shows
+missed edits and malformed or extraneous patches, so the proposed recovery
+mechanism has not yet been tested against a reliable repair workflow.
 
 Combining workspace restoration with retraction of affected claims remains
 untested. Rollback, state-bound evidence, dependency-guided memory repair,

@@ -1,0 +1,561 @@
+{
+  "screening": {
+    "scope": "Six frozen public-training tasks; shape labels do not diagnose causes",
+    "archive_sha256": "223fd24b0f9827ab0350f0b2ffd82eec1d3cd01403640ad189df0c1925b9f75a",
+    "source_pack_sha256": "1f947ac4dba855b61c79a5d0bbe7cae4e82c93c00afda979afcd93c36367992d",
+    "run_status": "completed",
+    "complete_task_accounting": true,
+    "arms": {
+      "baseline": {
+        "patch_unresolved": 3,
+        "no_patch": 2,
+        "scratch_named_paths_only": 1
+      },
+      "qualified_evidence": {
+        "patch_unresolved": 2,
+        "no_patch": 4
+      }
+    },
+    "paired": {
+      "comparable": 6,
+      "evidence_only_wins": 0,
+      "baseline_only_wins": 0
+    },
+    "tasks": [
+      {
+        "task_id": "fastapi_13713",
+        "arms": {
+          "baseline": {
+            "status": "patch_unresolved",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 307.24210942,
+            "test_exit_code": 2,
+            "changed_paths": [
+              "fastapi/applications.py",
+              "fastapi/openapi/utils.py"
+            ]
+          },
+          "qualified_evidence": {
+            "status": "patch_unresolved",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 138.43014901700008,
+            "test_exit_code": 2,
+            "changed_paths": [
+              "fastapi/applications.py",
+              "fastapi/openapi/utils.py"
+            ]
+          }
+        }
+      },
+      {
+        "task_id": "fastapi_15785",
+        "arms": {
+          "baseline": {
+            "status": "no_patch",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 305.40565872800016,
+            "test_exit_code": -1,
+            "changed_paths": []
+          },
+          "qualified_evidence": {
+            "status": "no_patch",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 111.04665905599995,
+            "test_exit_code": -1,
+            "changed_paths": []
+          }
+        }
+      },
+      {
+        "task_id": "rich_3894",
+        "arms": {
+          "baseline": {
+            "status": "patch_unresolved",
+            "resolved": false,
+            "tool_calls": 12,
+            "duration_seconds": 304.7567975879999,
+            "test_exit_code": 1,
+            "changed_paths": [
+              "rich/_inspect.py"
+            ]
+          },
+          "qualified_evidence": {
+            "status": "no_patch",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 300.9499504139999,
+            "test_exit_code": -1,
+            "changed_paths": []
+          }
+        }
+      },
+      {
+        "task_id": "rich_3130",
+        "arms": {
+          "baseline": {
+            "status": "scratch_named_paths_only",
+            "resolved": false,
+            "tool_calls": 16,
+            "duration_seconds": 305.78555709400007,
+            "test_exit_code": 1,
+            "changed_paths": [
+              "repro.md",
+              "repro.py"
+            ]
+          },
+          "qualified_evidence": {
+            "status": "no_patch",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 300.9600904690001,
+            "test_exit_code": -1,
+            "changed_paths": []
+          }
+        }
+      },
+      {
+        "task_id": "requests_7433",
+        "arms": {
+          "baseline": {
+            "status": "no_patch",
+            "resolved": false,
+            "tool_calls": 29,
+            "duration_seconds": 301.43261260300005,
+            "test_exit_code": -1,
+            "changed_paths": []
+          },
+          "qualified_evidence": {
+            "status": "no_patch",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 300.69344711600024,
+            "test_exit_code": -1,
+            "changed_paths": []
+          }
+        }
+      },
+      {
+        "task_id": "httpx_3672",
+        "arms": {
+          "baseline": {
+            "status": "patch_unresolved",
+            "resolved": false,
+            "tool_calls": 33,
+            "duration_seconds": 302.5898681479998,
+            "test_exit_code": 2,
+            "changed_paths": [
+              "src/httpx/_parsers.py",
+              "src/httpx/_server.py"
+            ]
+          },
+          "qualified_evidence": {
+            "status": "patch_unresolved",
+            "resolved": false,
+            "tool_calls": 40,
+            "duration_seconds": 302.53544626400026,
+            "test_exit_code": 2,
+            "changed_paths": [
+              "src/httpx/_parsers.py",
+              "src/httpx/_server.py"
+            ]
+          }
+        }
+      }
+    ],
+    "interpretation_limits": [
+      "A name such as repro.py suggests scratch work but is not proof of intent.",
+      "No patch can reflect timing, diagnosis, or tool errors; inspect the trace.",
+      "Elapsed evaluator time is not a direct measure of model generation time.",
+      "Incomplete or errored pairs are excluded from paired wins and losses."
+    ]
+  },
+  "trace_diagnostics": {
+    "archive_sha256": "223fd24b0f9827ab0350f0b2ffd82eec1d3cd01403640ad189df0c1925b9f75a",
+    "scope": "Trace observations; command regexes are lower bounds, not diagnoses",
+    "tasks": [
+      {
+        "arm": "baseline",
+        "task_id": "fastapi_13713",
+        "resolved": false,
+        "patch_chars": 2118,
+        "changed_paths": [
+          "fastapi/applications.py",
+          "fastapi/openapi/utils.py"
+        ],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 41,
+        "tool_functions": {
+          "run_command": 41
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 8,
+        "test_command_count_lower_bound": 1,
+        "last_commands": [
+          "grep -nE \"external_docs\" fastapi/applications.py",
+          "grep -n \"external_docs\" fastapi/openapi/utils.py",
+          "cat <<EOF > /tmp/test_external_docs.py\nimport pytest\nfrom fastapi import FastAPI\nfrom typing import Optional, Dict, Any, Union\nfrom fastapi.openapi.utils import get_openapi\n\napp = FastAPI(\n    title=\"Test App\",\n    version=\"1.0.0\",\n    external_docs=\"https://example.com/docs\"\n)\n\ndef test_external_docs():\n    openapi_schema = app.openapi()\n    assert \"externalDocs\" in openapi_schema[\"info\"]\n    assert openapi_schema[\"info\"][\"externalDocs\"] == \"https://example.com/docs\"\n\nif __name__ == \"__main__\":\n    test_external_docs()\nEOF\npython3 /tmp/test_external_docs.py",
+          "sed -n '580,620p' fastapi/applications.py",
+          "git status --short && git diff --check"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 324366,
+          "total_completion_tokens": 9286,
+          "total_cached_tokens": 0,
+          "total_tokens": 333652,
+          "total_steps": 43
+        }
+      },
+      {
+        "arm": "baseline",
+        "task_id": "fastapi_15785",
+        "resolved": false,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 42,
+        "tool_functions": {
+          "run_command": 42
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 0,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "sed -n '1633,1650p' fastapi/routing.py",
+          "grep -n \"class Route\" fastapi/routing.py",
+          "grep -r \"class Route\" .",
+          "grep -r \"def effective_route_contexts\" .",
+          "grep -n \"class FastAPI\" fastapi/applications.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 358467,
+          "total_completion_tokens": 14900,
+          "total_cached_tokens": 0,
+          "total_tokens": 373367,
+          "total_steps": 44
+        }
+      },
+      {
+        "arm": "baseline",
+        "task_id": "rich_3894",
+        "resolved": false,
+        "patch_chars": 719,
+        "changed_paths": [
+          "rich/_inspect.py"
+        ],
+        "reported_tool_calls": 12,
+        "trace_tool_calls": 12,
+        "tool_functions": {
+          "run_command": 12
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 3,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "cat rich/_inspect.py | tail -n 40",
+          "cat <<_EOF > /tmp/repro.py\nfrom functools import lru_cache\nfrom rich import inspect\nimport inspect\n\n@lru_cache\nclass Klaas:\n    __slots__ = (\"__qualname__\",)\n\nif __name__ == \"__main__\":\n    # This should not raise any exception\n    inspect(Klaas.__qualname__)\n    inspect(Klaas, all=True)\n_EOF\npython3 /tmp/repro.py",
+          "cat <<_EOF > /tmp/repro.py\nfrom functools import lru_cache\nfrom rich import inspect\n\n@lru_cache\nclass Klaas:\n    __slots__ = (\"__qualname__\",)\n\nprint(f\"type of Klaas.__qualname__: {type(Klaas.__qualname__)}\")\ninspect(Klaas.__qualname__)\ninspect(Klaas, all=True)\n_EOF\npython3 /tmp/repro.py",
+          "sed -i 's/qualname = name or getattr(obj, \"__qualname__\", name)/qualname = getattr(obj, \"__qualname__\", name)\\n        if not isinstance(qualname, str):\\n            qualname = getattr(obj, \"__name__\", name)\\n            if not isinstance(qualname, str):\\n                qualname = name/g' rich/_inspect.py",
+          "grep -n \"qualname = name or getattr(obj, \\\"__qualname__\\\", name)\" rich/_inspect.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 100954,
+          "total_completion_tokens": 6006,
+          "total_cached_tokens": 0,
+          "total_tokens": 106960,
+          "total_steps": 16
+        }
+      },
+      {
+        "arm": "baseline",
+        "task_id": "rich_3130",
+        "resolved": false,
+        "patch_chars": 587,
+        "changed_paths": [
+          "repro.md",
+          "repro.py"
+        ],
+        "reported_tool_calls": 16,
+        "trace_tool_calls": 16,
+        "tool_functions": {
+          "run_command": 16
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 2,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "grep -n \"def on_text\" rich/markdown.py",
+          "sed -n '330,350p' rich/markdown.py",
+          "sed -n '311,350p' rich/markdown.py",
+          "cat <<EOF > repro.md\n| Header | Header |\n| --- | --- |\n| Cell 1 | Cell 2 |\n| Cell 3 | Cell 4 |\nEOF\n",
+          "cat <<EOF > repro.py\nfrom rich.markdown import Markdown\nfrom rich.console import Console\n\nmarkdown_text = \"\"\"\n| Header | Header |\n| --- | --- |\n| Cell 1 | Cell 2 |\n| Cell 3 | Cell 4 |\n\"\"\"\n\nconsole = Console()\nmarkdown = Markdown(markdown_text)\nconsole.print(markdown)\nEOF\npython3 repro.py\n"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 94269,
+          "total_completion_tokens": 11964,
+          "total_cached_tokens": 0,
+          "total_tokens": 106233,
+          "total_steps": 23
+        }
+      },
+      {
+        "arm": "baseline",
+        "task_id": "requests_7433",
+        "resolved": false,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "reported_tool_calls": 29,
+        "trace_tool_calls": 29,
+        "tool_functions": {
+          "run_command": 29
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 8,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "grep -n \"def to_key_val_list\" src/requests/models.py",
+          "grep -r \"def to_key_val_list\" .",
+          "sed -n '100,150p' src/requests/utils.py",
+          "grep -n \"def to_key_val_list\" src/requests/utils.py",
+          "sed -n '373,400p' src/requests/utils.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 227958,
+          "total_completion_tokens": 16516,
+          "total_cached_tokens": 0,
+          "total_tokens": 244474,
+          "total_steps": 33
+        }
+      },
+      {
+        "arm": "baseline",
+        "task_id": "httpx_3672",
+        "resolved": false,
+        "patch_chars": 2491,
+        "changed_paths": [
+          "src/httpx/_parsers.py",
+          "src/httpx/_server.py"
+        ],
+        "reported_tool_calls": 33,
+        "trace_tool_calls": 33,
+        "tool_functions": {
+          "run_command": 33
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 4,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "sed -i '403i\\n    def reset(self):\\n        if self.mode == Mode.CLIENT:\\n            self.send_state = State.SEND_METHOD_LINE\\n            self.recv_state = State.WAIT\\n        else:\\n            self.recv_state = State.RECV_METHOD_LINE\\n            self.send_state = State.WAIT\\n\\n        self.send_content_length = 0\\n        self.recv_content_length = 0\\n        self.send_seen_length = 0\\n        self.recv_seen_length = 0\\n        self.send_keep_alive = True\\n        self.recv_keep_alive = True\\n        self.processing_1xx = False\\n' src/httpx/_parsers.py",
+          "sed -n '380,420p' src/httpx/_parsers.py",
+          "sed -n '380,420p' src/httpx/_parsers.py",
+          "sed -i 's/self._parser.complete/self._parser.complete()/g' src/httpx/_server.py",
+          "sed -n '380,420p' src/httpx/_parsers.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 268758,
+          "total_completion_tokens": 14130,
+          "total_cached_tokens": 0,
+          "total_tokens": 282888,
+          "total_steps": 37
+        }
+      },
+      {
+        "arm": "qualified_evidence",
+        "task_id": "fastapi_13713",
+        "resolved": false,
+        "patch_chars": 2324,
+        "changed_paths": [
+          "fastapi/applications.py",
+          "fastapi/openapi/utils.py"
+        ],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 43,
+        "tool_functions": {
+          "run_command": 41,
+          "submit_patch": 2
+        },
+        "submit_calls": 2,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 2,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "sed -n '485,510p' fastapi/openapi/utils.py",
+          "sed -n '470,500p' fastapi/openapi/utils.py",
+          "sed -n '470,510p' fastapi/openapi/utils.py",
+          "grep -nE \"ExternalDocumentation|external_docs\" fastapi/applications.py",
+          "git diff"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 394104,
+          "total_completion_tokens": 7542,
+          "total_cached_tokens": 0,
+          "total_tokens": 401646,
+          "total_steps": 51
+        }
+      },
+      {
+        "arm": "qualified_evidence",
+        "task_id": "fastapi_15785",
+        "resolved": false,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 40,
+        "tool_functions": {
+          "run_command": 40
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 0,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "sed -n '4801,4900p' fastapi/routing.py",
+          "sed -n '4901,5000p' fastapi/routing.py",
+          "sed -n '5001,5100p' fastapi/routing.py",
+          "sed -n '5101,5200p' fastapi/routing.py",
+          "sed -n '5201,5300p' fastapi/routing.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 356694,
+          "total_completion_tokens": 3539,
+          "total_cached_tokens": 0,
+          "total_tokens": 360233,
+          "total_steps": 44
+        }
+      },
+      {
+        "arm": "qualified_evidence",
+        "task_id": "rich_3894",
+        "resolved": false,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 42,
+        "tool_functions": {
+          "run_command": 42
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 7,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "grep -n \"_get_signature\" rich/_inspect.py",
+          "sed -n '82,110p' rich/_inspect.py",
+          "sed -n '110,150p' rich/_inspect.py",
+          "cat << 'EOF' > /tmp/repro.py\nimport sys\nimport os\nimport functools\nsys.path.append(os.path.abspath(\".\"))\nfrom rich import inspect\n\n@functools.lru_cache()\ndef some_func():\n    pass\n\nclass Klaas:\n    __slots__ = ()\n    # some_func is a descriptor because of lru_cache\n    # But we want to access it in a way that it returns the descriptor.\n    # Actually, the issue is that getattr(obj, \"__qualname__\", name)\n    # might return the descriptor if it's not a string.\n    pass\n\n# Let's try to find a way to make getattr(obj, \"__qualname__\", name) return a descriptor.\n# This happens if __qualname__ is defined as a descriptor.\n\nclass Descriptor:\n    def __get__(self, instance, owner):\n        return 123\n\nclass Klaas:\n    __slots__ = ()\n    # If we define __qualname__ as a descriptor, then getattr(Klaas, \"__qualname__\")\n    # will return the descriptor.\n    __qualname__ = Descriptor()\n\nif __name__ == \"__main__\":\n    try:\n        # We want to call inspect(Klaas.method) where Klaas.method is a descriptor.\n        # But in my example, Klaas.__qualname__ is the descriptor.\n        # The issue is with getattr(obj, \"__qualname__\", name).\n        # If obj is Klaas, then getattr(Klaas, \"__qualname__\", \"method\")\n        # will return the Descriptor instance.\n        inspect(Klaas)\n    except TypeError as e:\n        print(f\"Caught expected TypeError: {e}\")\n    except Exception as e:\n        print(f\"Caught unexpected exception: {type(e).__name__}: {e}\")\n    else:\n        print(\"No exception raised.\")\nEOF\npython3 /tmp/repro.py",
+          "grep -n \"qualname\" rich/_inspect.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 329598,
+          "total_completion_tokens": 13836,
+          "total_cached_tokens": 0,
+          "total_tokens": 343434,
+          "total_steps": 46
+        }
+      },
+      {
+        "arm": "qualified_evidence",
+        "task_id": "rich_3130",
+        "resolved": false,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 42,
+        "tool_functions": {
+          "run_command": 42
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 7,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "sed -n '100,150p' rich/text.py",
+          "sed -n '200,250p' rich/text.py",
+          "sed -n '250,300p' rich/text.py",
+          "grep -n \"def append\" rich/text.py",
+          "grep -r \"TableDataElement\" ."
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 327303,
+          "total_completion_tokens": 15528,
+          "total_cached_tokens": 0,
+          "total_tokens": 342831,
+          "total_steps": 46
+        }
+      },
+      {
+        "arm": "qualified_evidence",
+        "task_id": "requests_7433",
+        "resolved": false,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 41,
+        "tool_functions": {
+          "run_command": 41
+        },
+        "submit_calls": 0,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 10,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "cat <<EOF > /tmp/test_iterable_check.py\nfrom collections.abc import Iterable\nclass ProxyStream:\n    def __getattr__(self, name):\n        if name == \"__iter__\":\n            return lambda: iter([1, 2, 3])\n        raise AttributeError(name)\nprint(isinstance(ProxyStream(), Iterable))\nEOF\npython3 /tmp/test_iterable_check.py",
+          "sed -n '300,400p' src/requests/models.py",
+          "sed -n '400,450p' src/requests/models.py",
+          "grep -n \"def prepare_body\" src/requests/models.py",
+          "cat <<EOF > /tmp/test_repro_catch.py\nfrom collections.abc import Iterable\nimport requests\nfrom requests.models import Request\nimport sys\n\nclass ProxyStream:\n    def __getattr__(self, name):\n        if name == \"__iter__\":\n            return lambda: iter([1, 2, 3])\n        raise AttributeError(name)\n\ntry:\n    data = ProxyStream()\n    print(f\"Is Iterable: {isinstance(data, Iterable)}\")\n    print(f\"Has __iter__: {hasattr(data, '__iter__')}\")\n    req = Request(\"GET\", \"http://example.com\")\n    req.data = data\n    prepared = req.prepare()\n    print(f\"Headers: {prepared.headers}\")\nexcept Exception as e:\n    print(f\"Caught exception: {type(e).__name__}: {e}\")\n    import traceback\n    traceback.print_exc()\nEOF\npython3 /tmp/test_repro_catch.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 333656,
+          "total_completion_tokens": 13581,
+          "total_cached_tokens": 0,
+          "total_tokens": 347237,
+          "total_steps": 45
+        }
+      },
+      {
+        "arm": "qualified_evidence",
+        "task_id": "httpx_3672",
+        "resolved": false,
+        "patch_chars": 883,
+        "changed_paths": [
+          "src/httpx/_parsers.py",
+          "src/httpx/_server.py"
+        ],
+        "reported_tool_calls": 40,
+        "trace_tool_calls": 41,
+        "tool_functions": {
+          "run_command": 40,
+          "submit_patch": 1
+        },
+        "submit_calls": 1,
+        "status_calls": 0,
+        "edit_command_count_lower_bound": 3,
+        "test_command_count_lower_bound": 0,
+        "last_commands": [
+          "grep -n \"def complete\" src/httpx/_parsers.py",
+          "sed -n '370,400p' src/httpx/_parsers.py",
+          "sed -n '100,150p' src/httpx/_parsers.py",
+          "grep -n \"keep_alive\" src/httpx/_parsers.py",
+          "sed -i '132i\\    @property\\n    def keep_alive(self) -> bool:\\n        return self.send_keep_alive and self.recv_keep_alive' src/httpx/_parsers.py"
+        ],
+        "final_metrics": {
+          "total_prompt_tokens": 318960,
+          "total_completion_tokens": 16841,
+          "total_cached_tokens": 0,
+          "total_tokens": 335801,
+          "total_steps": 47
+        }
+      }
+    ]
+  }
+}

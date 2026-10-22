@@ -6,6 +6,10 @@ edit. They cover the closest prior work, the unresolved questions and the propos
 controls. The [claim map](claim-evidence-map.md) links individual decisions to their
 supporting papers or experiments.
 
+The completed [six-task screening audit](frozen-screening-v2-findings.md) is the
+latest measurement. Neither 12B policy resolved a task. Its traces make reaching
+a valid source edit and checking it the immediate experimental priority.
+
 | Topic | Notes |
 |---|---|
 | Repository agents, localization and training | [Agent literature](agent-literature.md) |

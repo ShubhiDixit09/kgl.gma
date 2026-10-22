@@ -54,15 +54,24 @@ An imported draft and a completed cloud run are separate records.
 
 Kaggle accepted the current revision as **Version 2**, run ID **360894035**, named
 `2026-10-22 frozen six-task comparison` using Save & Run All on four L4 GPUs.
-The original smoke remains Version 1 (360802424). Current observations and artifact
-identities are in `results/frozen-screening-v2-kaggle-run-2026-10-22.json`.
+The run completed successfully after 3,670.8 seconds. Both arms resolved 0/6
+tasks. The original smoke remains Version 1 (360802424). Final observations and
+artifact identities are in `results/frozen-screening-v2-kaggle-run-2026-10-22.json`;
+the full audited rows and trace diagnostics are in
+`results/frozen-screening-v2-verified-2026-10-22.json`.
 The live version is
 https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=360894035
 
-After downloading `gemma-screening-latest.zip`, run
+The completed notebook export is
+`frozen-screening-v2-2026-10-22-executed.ipynb`, SHA256
+`7a03403904a062e586a2109ac5c375cfa337a54bcb7c80bf2937355f209759f8`.
+Kaggle's full-output ZIP was downloaded. Its nested `gemma-screening-latest.zip`
+has SHA256 `223fd24b0f9827ab0350f0b2ffd82eec1d3cd01403640ad189df0c1925b9f75a`,
+matching the final kernel checkpoint. It is retained locally under ignored
+`results/raw/`. Run
 `python -m scripts.audit_screening_backup <archive.zip>` to verify the member
-hashes, frozen policies, task order and available patch hashes without extraction
-or execution. A valid partial archive remains an incomplete experiment.
+hashes, frozen policies, task order and patch hashes without extraction or
+execution. The audit verified all 89 payloads and complete task accounting.
 
 ## Original smoke archive
 
