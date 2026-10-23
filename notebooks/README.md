@@ -75,9 +75,14 @@ The pinned notebook's [Version 5](https://www.kaggle.com/code/shubhidixit06/gemm
 `Frozen guarded-tools suite V3`, was launched with Save & Run All on four L4
 GPUs, original Python 3.12 environment and internet disabled. It runs all six
 tasks per arm in fixed order with the same model, seed and task limits.
-The run is in progress; preserve every failure and checkpoint. Its result is
-not a hidden or leaderboard estimate. A version-specific
-`gemma-guarded-suite-v3-latest.zip` prevents overwriting the pilot archive.
+Version 5 failed during setup after 97.0 seconds with
+`ModuleNotFoundError: scripts.preflight_archive`: the bundled
+`build_pilot.py` imports a helper that was not in the embedded source pack.
+**Zero tasks ran** and there is no policy result. The [attempt record](../results/frozen-guarded-tools-v3-kaggle-attempt-2026-10-23.json)
+includes the error and exact correction. Keep the task set and agent hashes
+frozen for a corrected run; do not count Version 5 as a failed repair.
+The version-specific `gemma-guarded-suite-v3-latest.zip` name protects the
+earlier pilot archive.
 
 ## Recovery support lab, 22 October
 
