@@ -49,13 +49,35 @@ contains all four rendered rows and patch hashes.
 The Output tab exposes `gemma-tool-interface-latest.zip` (174,505 bytes), and
 the final notebook output prints SHA256
 `bfff1e0e83a943f1862d6cd164116866566f452757340e5bd012600de2023042`.
-The archive bytes have not been transferred into the execution workspace, so
-its contents are **not yet independently verified**. Download the full Output ZIP
-and run `python -m scripts.audit_tool_interface_backup <gemma-tool-interface-latest.zip>`.
-Only then mark the member hashes, agent identities, task order, patch digests
-and trace counts as audited. Preserve Version 3 unchanged.
+The original archive bytes were not transferred. Kaggle copied its expanded
+output into a [private dataset](https://www.kaggle.com/datasets/shubhidixit06/gemma-edit-interface-v3-audit-source).
+A separate [CPU audit Version 1](https://www.kaggle.com/code/shubhidixit06/gemma-edit-interface-version-3-archive-audit?scriptVersionId=361506073)
+completed successfully: 38 transferred payloads passed size/SHA-256 checks,
+both agent identities and all four task journals, patches and traces were
+checked. The dataset omitted three Python bytecode files and the raw ZIP.
+The [partial audit record](../results/tool-interface-pilot-v1-partial-audit-2026-10-23.json)
+gives exact tool counts and test invocations. The original 41-member archive
+and ZIP digest remain unaudited; `python -m scripts.audit_tool_interface_backup
+<gemma-tool-interface-latest.zip>` needs the raw archive. Preserve Version 3.
 
 On 23 October, [Version 4](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361498758) was Quick Saved as `Pilot results and audit checkpoint`. It adds a Markdown result and audit checkpoint to the Kaggle notebook without rerunning the GPU experiment. Version 3 remains the executed evidence; Version 4's quick save is not a new model evaluation.
+
+## Frozen guarded-tools screen, 23 October
+
+A [CPU selector notebook Version 1](https://www.kaggle.com/code/shubhidixit06/gemma-fresh-task-freeze?scriptVersionId=361508322)
+froze [six fresh public-training tasks](../experiments/frozen-guarded-tools-suite-v3.json)
+from distinct repository snapshots, two each from FastAPI, Rich and Requests.
+It excluded all seven previously inspected task IDs before their new issue
+statements were read. The paired agents are the exact measured three-tool
+hygiene policy and the unchanged five-tool guarded policy from the pilot.
+
+The pinned notebook's [Version 5](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361511102),
+`Frozen guarded-tools suite V3`, was launched with Save & Run All on four L4
+GPUs, original Python 3.12 environment and internet disabled. It runs all six
+tasks per arm in fixed order with the same model, seed and task limits.
+The run is in progress; preserve every failure and checkpoint. Its result is
+not a hidden or leaderboard estimate. A version-specific
+`gemma-guarded-suite-v3-latest.zip` prevents overwriting the pilot archive.
 
 ## Recovery support lab, 22 October
 
