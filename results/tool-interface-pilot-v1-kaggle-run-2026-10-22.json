@@ -1,7 +1,7 @@
 {
   "experiment": "tool-interface-adaptive-diagnostic-v1",
   "date": "2026-10-22",
-  "status": "running",
+  "status": "completed_cloud_output_observed_archive_audit_pending",
   "kaggle_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke",
   "kaggle_version": 3,
   "kaggle_version_name": "Pinned 3.12 edit-interface pilot",
@@ -15,7 +15,8 @@
       "gemma-4-developer-agent competition",
       "metric/gemma-4-developer-agent-wheelhouse",
       "google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2"
-    ]
+    ],
+    "duration_seconds": 1599.7
   },
   "source_notebook_sha256": "34192173b1dd126027208642d0a25fac38bbf667f3830792983d6e1194b123e5",
   "embedded_source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
@@ -24,7 +25,9 @@
     "source_pack_ready_files": 15,
     "python": "3.12.13",
     "gpu": "4 x NVIDIA L4, 23034 MiB each",
-    "wheelhouse_install_started": true
+    "wheelhouse_install_started": true,
+    "wheelhouse_install_completed": true,
+    "vllm_ready_seconds": 253.31293204300005
   },
   "previous_attempts": [
     {
@@ -47,9 +50,87 @@
     }
   ],
   "revision_reason": "Reuse the already proven notebook with the explicit 2026-07-01 Python 3.12 pin; retain the chunked source-pack diagnostic for observability.",
-  "task_ids": ["requests_7433", "rich_3894"],
-  "arm_order": ["tools_only", "guided_edits"],
-  "observed_results": null,
-  "artifact_audit": null,
-  "scope": "Adaptive public-training diagnostic on previously inspected issues; no held-out or leaderboard claim"
+  "task_ids": [
+    "requests_7433",
+    "rich_3894"
+  ],
+  "arm_order": [
+    "tools_only",
+    "guided_edits"
+  ],
+  "observed_results": {
+    "source": "Rendered Kaggle Version 3 notebook outputs and Output tab, inspected 2026-10-23; full ZIP member audit remains pending",
+    "comparison": {
+      "tools_only": {
+        "resolved": 1,
+        "total": 2,
+        "evaluation_errors": 0
+      },
+      "guided_edits": {
+        "resolved": 0,
+        "total": 2,
+        "evaluation_errors": 0
+      }
+    },
+    "rows": [
+      {
+        "arm": "tools_only",
+        "task_id": "requests_7433",
+        "resolved": false,
+        "test_exit_code": 1,
+        "patch_chars": 584,
+        "changed_paths": [
+          "src/requests/models.py"
+        ],
+        "tool_calls": 27,
+        "duration_seconds": 333.653117718,
+        "patch_sha256": "4ca9795049fc679c1b60c4f32e561b8018529633e79d2dd7b2a3fca87b1ff31e"
+      },
+      {
+        "arm": "tools_only",
+        "task_id": "rich_3894",
+        "resolved": true,
+        "test_exit_code": 0,
+        "patch_chars": 782,
+        "changed_paths": [
+          "rich/_inspect.py"
+        ],
+        "tool_calls": 23,
+        "duration_seconds": 294.96000163200006,
+        "patch_sha256": "3138807bd520997a573feb613d7a924fbaacf80c7ff5b844be7dc23debc64685"
+      },
+      {
+        "arm": "guided_edits",
+        "task_id": "requests_7433",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "tool_calls": 40,
+        "duration_seconds": 300.68100605300015,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "arm": "guided_edits",
+        "task_id": "rich_3894",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "changed_paths": [],
+        "tool_calls": 40,
+        "duration_seconds": 300.9315521919998,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "artifact_audit": {
+    "status": "pending",
+    "output_file": "gemma-tool-interface-latest.zip",
+    "rendered_final_sha256": "bfff1e0e83a943f1862d6cd164116866566f452757340e5bd012600de2023042",
+    "rendered_bytes": 174505,
+    "rendered_files": 41,
+    "reason": "The browser Output tab exposed the ZIP and the notebook rendered its digest, but the downloaded archive bytes were not available in the execution workspace for scripts/audit_tool_interface_backup.py."
+  },
+  "scope": "Adaptive public-training diagnostic on previously inspected issues; no held-out or leaderboard claim",
+  "interpretation": "Guarded tools-only yielded one resolution on two already-inspected training tasks; the extra instruction arm timed out twice with empty patches. Fixed arm order and tiny adaptive sample preclude causal or leaderboard claims."
 }
