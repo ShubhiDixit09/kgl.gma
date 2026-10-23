@@ -124,7 +124,7 @@
     ]
   },
   "artifact_audit": {
-    "status": "pending_full_zip_audit",
+    "status": "partial_transfer_audited",
     "output_file": "gemma-tool-interface-latest.zip",
     "rendered_final_sha256": "bfff1e0e83a943f1862d6cd164116866566f452757340e5bd012600de2023042",
     "rendered_bytes": 174505,
@@ -138,7 +138,13 @@
       "project/scripts/__pycache__/kaggle_smoke.cpython-312.pyc",
       "project/scripts/__pycache__/experiment_backup.cpython-312.pyc"
     ],
-    "note": "A CPU audit notebook draft was prepared, but its validation did not complete before browser access dropped. Do not mark the 38 transferred members or trace counts as independently verified yet."
+    "note": "Kaggle CPU audit Version 1 succeeded on all 38 transferred payloads and the four task journals/traces. The dataset omitted three .pyc files and the original ZIP, so its SHA256 and all 41 members are still pending independent verification.",
+    "partial_audit_record": "results/tool-interface-pilot-v1-partial-audit-2026-10-23.json",
+    "audit_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-edit-interface-version-3-archive-audit?scriptVersionId=361506073",
+    "verified_transferred_payloads": 38,
+    "inventory_payloads": 41,
+    "protocol_and_task_journals_verified": true,
+    "agent_and_patch_hashes_verified": true
   },
   "scope": "Adaptive public-training diagnostic on previously inspected issues; no held-out or leaderboard claim",
   "interpretation": "Guarded tools-only yielded one resolution on two already-inspected training tasks; the extra instruction arm timed out twice with empty patches. Fixed arm order and tiny adaptive sample preclude causal or leaderboard claims.",
