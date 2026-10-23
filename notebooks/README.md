@@ -38,11 +38,22 @@ tracks completion and artifact verification. The revision's SHA256 at import
 was `34192173b1dd126027208642d0a25fac38bbf667f3830792983d6e1194b123e5`;
 the embedded source-pack SHA256 was
 `74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3`.
-Version 3 is running; no resolution or patch-quality outcome is recorded yet.
-After the pinned run finishes, download its full Output ZIP and run
-`python -m scripts.audit_tool_interface_backup <gemma-tool-interface-latest.zip>`.
-That checks the member hashes, agent identities, task order, patch digests and
-trace counts before results are interpreted.
+Version 3 completed successfully on Kaggle in 1,599.7 seconds. The rendered
+notebook reports 1/2 resolved for `tools_only` and 0/2 for `guided_edits`.
+`tools_only` made nonempty source patches on both tasks; `rich_3894` resolved.
+`guided_edits` used all 40 calls and the five-minute limit on both tasks,
+leaving empty patches. These are already-inspected public training tasks in a
+fixed arm order; no held-out improvement is implied. The [run record](../results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json)
+contains all four rendered rows and patch hashes.
+
+The Output tab exposes `gemma-tool-interface-latest.zip` (174,505 bytes), and
+the final notebook output prints SHA256
+`bfff1e0e83a943f1862d6cd164116866566f452757340e5bd012600de2023042`.
+The archive bytes have not been transferred into the execution workspace, so
+its contents are **not yet independently verified**. Download the full Output ZIP
+and run `python -m scripts.audit_tool_interface_backup <gemma-tool-interface-latest.zip>`.
+Only then mark the member hashes, agent identities, task order, patch digests
+and trace counts as audited. Preserve Version 3 unchanged.
 
 ## Recovery support lab, 22 October
 
