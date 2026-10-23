@@ -115,5 +115,6 @@
     "interpretation": "Training-only operational screen; within repositories, small sample, fixed seed. It does not estimate hidden private repository performance."
   },
   "stop_rule": "Run all six tasks in both arms and retain failures, empty patches, and timeouts. Do not change tasks or agent configs after observing outcomes.",
-  "selector_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-fresh-task-freeze"
+  "selector_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-fresh-task-freeze?scriptVersionId=361508322",
+  "selector_run_status": "successful CPU Save & Run All, 25.1 seconds"
 }
