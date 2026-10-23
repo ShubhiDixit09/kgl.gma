@@ -1,0 +1,119 @@
+{
+  "name": "frozen-guarded-tools-suite-v3",
+  "frozen_on": "2026-10-23",
+  "purpose": "Fresh public-training paired screen after adaptive edit-interface pilot",
+  "source_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "split": "train",
+  "split_recipe": "Group by (repo, base_commit). SHA256 UTF-8 gemma-pilot-v1:{repo}:{base_commit}; development if first 8 digest bytes interpreted big-endian modulo 5 equals 0; otherwise train.",
+  "selection": {
+    "method": "For each repository quota, choose snapshot groups with lowest SHA256 of UTF-8 gemma-guarded-suite-v3:{repo}:{base_commit}; one lexicographically smallest task ID per group; exclude any group containing a previously inspected task.",
+    "quotas": {
+      "fastapi/fastapi": 2,
+      "Textualize/rich": 2,
+      "psf/requests": 2
+    },
+    "problem_statements_inspected_before_freeze": false
+  },
+  "excluded_prior_task_ids": [
+    "rich_2725",
+    "fastapi_13713",
+    "fastapi_15785",
+    "rich_3894",
+    "rich_3130",
+    "requests_7433",
+    "httpx_3672"
+  ],
+  "tasks": [
+    {
+      "task_id": "fastapi_14266",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211",
+      "selection_sha256": "028d4b8fef63aa73c932b0552f54018ab90f71c84ab2b38be885cd4cc656cd31"
+    },
+    {
+      "task_id": "fastapi_11194",
+      "repo": "fastapi/fastapi",
+      "base_commit": "a7f2dbe976bf72703376f0cd04487bfc4a849f83",
+      "selection_sha256": "0471f652f825212759c6d9cb8bd34808cb6dac217e7bd72f4fb32540125e3c6c"
+    },
+    {
+      "task_id": "rich_3063",
+      "repo": "Textualize/rich",
+      "base_commit": "368e8ad77c95a6bef8f9d332039091d1417296bc",
+      "selection_sha256": "03331d0c58f737e840ec80b0f85903e54afa2ac017f06bbbc52de2d104b7c893"
+    },
+    {
+      "task_id": "rich_3905",
+      "repo": "Textualize/rich",
+      "base_commit": "96dd4b60e3a7c647c43a85ad375afa690b3bb85b",
+      "selection_sha256": "03cb1237c581df6786778f9c272bc3603aeb0b71b0700e2914983f3404af6f73"
+    },
+    {
+      "task_id": "requests_7205",
+      "repo": "psf/requests",
+      "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877",
+      "selection_sha256": "0daaceec83c5d4aa2bdcb9da2dc6759219c4e128aa14e21c60b4df0e398103b5"
+    },
+    {
+      "task_id": "requests_6757",
+      "repo": "psf/requests",
+      "base_commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+      "selection_sha256": "1bdb6429d4e45a9e4511bab93458966c0e13732e2604921f59aba40fca95b53d"
+    }
+  ],
+  "task_ids": [
+    "fastapi_14266",
+    "fastapi_11194",
+    "rich_3063",
+    "rich_3905",
+    "requests_7205",
+    "requests_6757"
+  ],
+  "candidate_arms": {
+    "measured_hygiene_three_tools": {
+      "agent_sha256": "1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91",
+      "tools": [
+        "run_command",
+        "get_status",
+        "submit_patch"
+      ]
+    },
+    "tools_only_guarded_five_tools": {
+      "agent_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+      "tools": [
+        "run_command",
+        "read_file",
+        "edit_file",
+        "get_status",
+        "submit_patch"
+      ]
+    }
+  },
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "generation": {
+    "temperature": 0.2,
+    "seed": 17,
+    "max_output_tokens": 8192,
+    "thinking_budget": 2048
+  },
+  "per_task_limits": {
+    "max_time_minutes": 5,
+    "max_tool_calls": 40,
+    "max_turns": 60,
+    "command_timeout_seconds": 90
+  },
+  "analysis": {
+    "primary": "Paired resolved difference over all six tasks",
+    "secondary": [
+      "nonempty product-source patch",
+      "evaluation errors",
+      "timeouts",
+      "tool usage",
+      "test invocations",
+      "patch paths"
+    ],
+    "interpretation": "Training-only operational screen; within repositories, small sample, fixed seed. It does not estimate hidden private repository performance."
+  },
+  "stop_rule": "Run all six tasks in both arms and retain failures, empty patches, and timeouts. Do not change tasks or agent configs after observing outcomes.",
+  "selector_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-fresh-task-freeze"
+}
