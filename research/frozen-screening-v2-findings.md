@@ -127,14 +127,29 @@ result was resolved; this is evidence that the guarded interface permits a
 working path on at least one familiar issue. The guided arm's two empty patches
 are a stronger reason to avoid adding more prescriptive prompt text without
 trace-level evidence. The arms ran in fixed order with only two tasks, so do
-not attribute the difference solely to the instruction. The archive exists in
-Kaggle Output but its payload hashes and exact tool-call counts remain pending
-independent audit. Preserve the unsuccessful runs.
+not attribute the difference solely to the instruction. A [CPU audit of Kaggle's private dataset copy](../results/tool-interface-pilot-v1-partial-audit-2026-10-23.json)
+verified the SHA-256 and length of all 38 transferred payloads, both agent
+configs, the four task journals and patch hashes. The original ZIP has 41
+payloads; Kaggle omitted three Python bytecode cache files while expanding it.
+The raw ZIP SHA-256 remains unverified. The [saved audit notebook](https://www.kaggle.com/code/shubhidixit06/gemma-edit-interface-version-3-archive-audit?scriptVersionId=361506073)
+ran successfully. Preserve the unsuccessful runs and this transfer limit.
 
-Next, audit the ZIP with `scripts/audit_tool_interface_backup.py`, inspect the
-exact edit calls and patches, and classify why `requests_7433` failed despite
-its nonempty edit. Then freeze new public training tasks before reading their
-statements for a complete paired comparison of the measured hygiene policy
-and guarded-tool policy. Keep the model, limits, setup and task order recorded;
-report timeouts and empty patches. The recovery factorial remains design-only
-until a reliable edit-and-validation path is demonstrated beyond this pilot.
+The tools-only Requests trace called `edit_file` once and then tried
+`pytest tests/`, which timed out. It also ran `pytest tests/test_requests.py`,
+which reported numerous fixture setup errors. The official evaluator still
+returned exit code 1; its complete verifier stderr was not retained, so those
+local test errors do not prove the exact grading failure. The successful Rich
+trace called `edit_file` once and invoked a temporary ad hoc pytest file,
+then removed it from the submitted patch. Neither guided run called
+`edit_file`, `submit_patch`, or pytest. Trace tool-call totals
+(28, 25, 42, 41) exceed the evaluator's reported counts
+(27, 23, 40, 40); report them separately.
+
+Next, freeze new public training tasks before reading their statements for a
+complete paired comparison of the measured hygiene policy and guarded-tool
+policy. Keep model, generation settings, limits, setup and task order recorded;
+report timeouts and empty patches. Avoid the longer guided instruction on this
+screen: its two runs failed to reach any edit. After a working patch path is
+demonstrated on a fresh set, revisit the restoration/retraction factorial.
+The full original ZIP can be audited later with
+`scripts/audit_tool_interface_backup.py` if its raw bytes become available.
