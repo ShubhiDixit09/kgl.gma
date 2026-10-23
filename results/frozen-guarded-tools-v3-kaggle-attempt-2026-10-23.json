@@ -1,0 +1,18 @@
+{
+  "experiment": "frozen-guarded-tools-suite-v3",
+  "date": "2026-10-23",
+  "status": "failed_before_model_or_task_evaluation",
+  "frozen_protocol": "experiments/frozen-guarded-tools-suite-v3.json",
+  "selector_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-fresh-task-freeze?scriptVersionId=361508322",
+  "attempted_notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361511102",
+  "attempted_version": 5,
+  "version_name": "Frozen guarded-tools suite V3",
+  "version_action": "Save & Run All",
+  "elapsed_seconds": 97,
+  "observed_environment": "Pinned Python 3.12.13, 4 x L4, internet off; source pack verified and wheelhouse installation reached",
+  "failure": "ModuleNotFoundError: No module named 'scripts.preflight_archive' while importing scripts.build_pilot.measured_config in the setup cell. The embedded source pack contains build_pilot.py but omitted its dependency.",
+  "tasks_evaluated": 0,
+  "results_available": false,
+  "corrective_action": "Build the baseline config by loading bundled data/pilots/tool-interface-v1/tools_only/agent.yaml, replacing its tools list with ['run_command','get_status','submit_patch'], writing JSON with indent=2 and asserting the frozen baseline SHA256 1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91. Preserve the unchanged five-tool config and task set. Alternatively include scripts/preflight_archive.py in a rebuilt source pack.",
+  "note": "Version 5 is an operational failure, not evidence about either policy. No competition submission was made."
+}
