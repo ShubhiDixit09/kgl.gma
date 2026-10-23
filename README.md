@@ -21,7 +21,7 @@ Snapshot: 23 October 2026. No model training or competition submission yet.
 |---|---|---|
 | Initial 12B smoke, four L4s | Three adaptive runs on `rich_2725`: baseline failed; recovery passed; recovery with a final diff check passed with only `rich/table.py` changed | [Results](results/official-smoke-2026-10-21.json) |
 | Six-task screen | Complete paired comparison: 0/6 resolved in each arm. The downloaded archive and all 89 payload hashes were verified. Trace review points to missed edits, malformed patches and absent test runs | [Findings](research/frozen-screening-v2-findings.md), [verified rows](results/frozen-screening-v2-verified-2026-10-22.json) |
-| Edit-interface pilot | Pinned Python 3.12 Version 3 completed: guarded tools alone resolved 1/2 previously inspected training tasks; adding edit/check instructions resolved 0/2, with two empty patches after timeouts. The full archive remains to be independently audited | [Frozen protocol](experiments/tool-interface-pilot-v1.json), [run record](results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json) |
+| Edit-interface pilot | Pinned Python 3.12 Version 3 completed: guarded tools alone resolved 1/2 previously inspected training tasks; adding edit/check instructions resolved 0/2, with two empty patches after timeouts. A Kaggle CPU audit verified 38 transferred payloads and four task traces; the raw ZIP and three omitted bytecode files remain unaudited | [Frozen protocol](experiments/tool-interface-pilot-v1.json), [run record](results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json) |
 | Recovery support ledger | Six checks and a constructed corruption/restoration case passed on Kaggle CPU in 28.6s. Downloaded archive verified against all 56 member hashes | [Lab record](results/recovery-ledger-lab-kaggle-2026-10-22.json) |
 
 The smoke runs all used one training task, with each policy informed by the
@@ -31,8 +31,10 @@ screen did not improve resolution. The recovery intervention is still a proposal
 that exposing guarded tools can produce a valid repair on one familiar task,
 while the additional instruction did not help on these two runs. This is an
 adaptive diagnostic with fixed arm order, not an estimate of general performance.
-The Kaggle output ZIP is present; its member hashes and full traces still need
-the local archive audit before a new task set is frozen.
+Kaggle's dataset copy passed checks for its 38 transferred payloads and all four
+journals/traces. It omitted three bytecode files and the original ZIP, so the
+41-member archive digest remains unverified. This transfer limit need not block
+freezing a fresh task set; preserve it in any claim about archive integrity.
 
 ## Reading the project
 
