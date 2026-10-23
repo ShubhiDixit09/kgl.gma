@@ -110,3 +110,31 @@ this six-task screen and then call it unseen. Only after a working patch path is
 demonstrated should the workspace-restoration versus belief-retraction factorial
 be run. That [factorial protocol](../experiments/recovery-factorial-v1.json) is
 still design-only; its novelty and performance are unproven.
+
+## Adaptive edit-interface pilot observed on 23 October
+
+The planned two-task Kaggle Version 3 completed. With `read_file` and `edit_file`
+exposed but the measured hygiene instruction unchanged, `tools_only` made source
+patches on both `requests_7433` and `rich_3894`; the latter resolved. The
+additional edit/check instruction arm (`guided_edits`) exhausted 40 calls and
+five minutes on both tasks, leaving no patch. The rendered summary is 1/2
+versus 0/2 on previously inspected public training issues. See the [run
+record](../results/tool-interface-pilot-v1-kaggle-run-2026-10-22.json).
+
+The rendered traces show repeated reads and shell commands. In the successful
+`rich_3894` run, the agent reached a product-source patch and the official
+result was resolved; this is evidence that the guarded interface permits a
+working path on at least one familiar issue. The guided arm's two empty patches
+are a stronger reason to avoid adding more prescriptive prompt text without
+trace-level evidence. The arms ran in fixed order with only two tasks, so do
+not attribute the difference solely to the instruction. The archive exists in
+Kaggle Output but its payload hashes and exact tool-call counts remain pending
+independent audit. Preserve the unsuccessful runs.
+
+Next, audit the ZIP with `scripts/audit_tool_interface_backup.py`, inspect the
+exact edit calls and patches, and classify why `requests_7433` failed despite
+its nonempty edit. Then freeze new public training tasks before reading their
+statements for a complete paired comparison of the measured hygiene policy
+and guarded-tool policy. Keep the model, limits, setup and task order recorded;
+report timeouts and empty patches. The recovery factorial remains design-only
+until a reliable edit-and-validation path is demonstrated beyond this pilot.
