@@ -1,0 +1,36 @@
+{
+  "date_ist": "2026-10-24",
+  "status": "running_after_official_agent_validation",
+  "kaggle_version": 6,
+  "kaggle_version_id": 361572156,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361572156",
+  "protocol": "experiments/frozen-guarded-tools-suite-v3.json",
+  "notebook": "notebooks/frozen-guarded-tools-v3-2026-10-24.ipynb",
+  "change": "Replace build_pilot import with direct baseline manifest loader. No task, policy, seed or budget changes.",
+  "observed_environment": {
+    "python": "3.12.13",
+    "accelerator": "4 x NVIDIA L4, each 23034 MiB",
+    "internet": "off",
+    "editor_environment": "Pin to original environment (2026-07-01)",
+    "viewer_environment_label": "Latest Container Image; actual Python and successful wheel installation are recorded in logs"
+  },
+  "validation": {
+    "source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+    "source_files": 15,
+    "official_agents_validated_at_seconds": 106.6,
+    "agent_sha256": {
+      "measured_hygiene_three_tools": "1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91",
+      "tools_only_guarded_five_tools": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a"
+    },
+    "cpu_tests_passed": 44,
+    "isolated_embedded_imports_passed": true
+  },
+  "prepared_checkpoint": {
+    "sha256": "c095bf836022c9017115c0c612eae9091d5a36c9b9b18dccde415df9c04919d4",
+    "bytes": 68641,
+    "files": 24,
+    "scope": "Prepared checkpoint only; will be replaced during execution. Raw ZIP not downloaded or independently audited."
+  },
+  "evaluated_task_count_at_this_checkpoint": 0,
+  "results_claim": "No fresh task outcome observed yet."
+}
