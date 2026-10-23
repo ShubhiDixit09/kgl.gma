@@ -55,6 +55,8 @@ and run `python -m scripts.audit_tool_interface_backup <gemma-tool-interface-lat
 Only then mark the member hashes, agent identities, task order, patch digests
 and trace counts as audited. Preserve Version 3 unchanged.
 
+On 23 October, [Version 4](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361498758) was Quick Saved as `Pilot results and audit checkpoint`. It adds a Markdown result and audit checkpoint to the Kaggle notebook without rerunning the GPU experiment. Version 3 remains the executed evidence; Version 4's quick save is not a new model evaluation.
+
 ## Recovery support lab, 22 October
 
 `recovery-ledger-lab-2026-10-22.ipynb` runs the support ledger's six checks and a
