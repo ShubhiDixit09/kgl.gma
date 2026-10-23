@@ -13,7 +13,8 @@ from scripts.build_screening_notebook import cell
 ROOT = Path(__file__).resolve().parents[1]
 FILES = (
     'scripts/kaggle_smoke.py', 'scripts/experiment_backup.py',
-    'scripts/build_pilot.py', 'scripts/build_tool_interface_pilot.py',
+    'scripts/build_pilot.py', 'scripts/preflight_archive.py',
+    'scripts/build_tool_interface_pilot.py',
     'experiments/measured-smoke-2026-10-21/manifest.json',
     'experiments/measured-smoke-2026-10-21/checkpoint_recovery_with_hygiene_gate.json',
     'experiments/tool-interface-pilot-v1.json',
