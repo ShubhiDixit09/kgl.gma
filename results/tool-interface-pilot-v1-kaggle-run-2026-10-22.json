@@ -124,13 +124,29 @@
     ]
   },
   "artifact_audit": {
-    "status": "pending",
+    "status": "pending_full_zip_audit",
     "output_file": "gemma-tool-interface-latest.zip",
     "rendered_final_sha256": "bfff1e0e83a943f1862d6cd164116866566f452757340e5bd012600de2023042",
     "rendered_bytes": 174505,
     "rendered_files": 41,
-    "reason": "The browser Output tab exposed the ZIP and the notebook rendered its digest, but the downloaded archive bytes were not available in the execution workspace for scripts/audit_tool_interface_backup.py."
+    "reason": "The browser Output tab exposed the ZIP and the notebook rendered its digest, but the downloaded archive bytes were not available in the execution workspace for scripts/audit_tool_interface_backup.py.",
+    "dataset": "https://www.kaggle.com/datasets/shubhidixit06/gemma-edit-interface-v3-audit-source",
+    "dataset_visibility": "private",
+    "dataset_transfer_observation": "Kaggle expanded the original Version 3 output ZIP into files when creating a private dataset. The dataset contains 38 of the 41 SNAPSHOT.json payloads plus the inventory; it omitted three Python bytecode cache files. The raw ZIP bytes were not mounted in the CPU audit notebook.",
+    "missing_payload_paths": [
+      "project/scripts/__pycache__/__init__.cpython-312.pyc",
+      "project/scripts/__pycache__/kaggle_smoke.cpython-312.pyc",
+      "project/scripts/__pycache__/experiment_backup.cpython-312.pyc"
+    ],
+    "note": "A CPU audit notebook draft was prepared, but its validation did not complete before browser access dropped. Do not mark the 38 transferred members or trace counts as independently verified yet."
   },
   "scope": "Adaptive public-training diagnostic on previously inspected issues; no held-out or leaderboard claim",
-  "interpretation": "Guarded tools-only yielded one resolution on two already-inspected training tasks; the extra instruction arm timed out twice with empty patches. Fixed arm order and tiny adaptive sample preclude causal or leaderboard claims."
+  "interpretation": "Guarded tools-only yielded one resolution on two already-inspected training tasks; the extra instruction arm timed out twice with empty patches. Fixed arm order and tiny adaptive sample preclude causal or leaderboard claims.",
+  "kaggle_analysis_version": {
+    "version": 4,
+    "script_version_id": 361498758,
+    "version_name": "Pilot results and audit checkpoint",
+    "save_type": "Quick Save",
+    "note": "Markdown findings only; Version 3 remains the executed run"
+  }
 }
