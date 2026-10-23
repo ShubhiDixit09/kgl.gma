@@ -1,0 +1,96 @@
+{
+  "source": "Kaggle Version 3 output copied to private dataset; CPU audit notebook Version 1",
+  "dataset": "https://www.kaggle.com/datasets/shubhidixit06/gemma-edit-interface-v3-audit-source",
+  "notebook": "https://www.kaggle.com/code/shubhidixit06/gemma-edit-interface-version-3-archive-audit",
+  "status": "partial_transfer_audited",
+  "inventory_payloads": 41,
+  "verified_transferred_payloads": 38,
+  "omitted_payloads": [
+    "project/scripts/__pycache__/__init__.cpython-312.pyc",
+    "project/scripts/__pycache__/experiment_backup.cpython-312.pyc",
+    "project/scripts/__pycache__/kaggle_smoke.cpython-312.pyc"
+  ],
+  "raw_zip_sha256_verified": false,
+  "printed_zip_sha256": "bfff1e0e83a943f1862d6cd164116866566f452757340e5bd012600de2023042",
+  "embedded_source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+  "manifest_status": "completed",
+  "protocol_task_order": [
+    "requests_7433",
+    "rich_3894"
+  ],
+  "protocol_arm_order": [
+    "tools_only",
+    "guided_edits"
+  ],
+  "agent_hashes_verified": true,
+  "journal_and_patch_hashes_verified": true,
+  "rows": [
+    {
+      "arm": "tools_only",
+      "task_id": "requests_7433",
+      "resolved": false,
+      "test_exit_code": 1,
+      "patch_chars": 584,
+      "reported_tool_calls": 27,
+      "trace_tool_calls": 28,
+      "tool_functions": {
+        "run_command": 17,
+        "read_file": 9,
+        "edit_file": 1,
+        "submit_patch": 1
+      },
+      "test_commands": [
+        "pytest tests/",
+        "pytest tests/test_requests.py"
+      ],
+      "notes": "The broad suite timed out; the focused test module had many fixture setup errors. Official evaluation remained unresolved; full verifier stderr is unavailable."
+    },
+    {
+      "arm": "tools_only",
+      "task_id": "rich_3894",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 782,
+      "reported_tool_calls": 23,
+      "trace_tool_calls": 25,
+      "tool_functions": {
+        "run_command": 18,
+        "read_file": 4,
+        "edit_file": 1,
+        "submit_patch": 2
+      },
+      "test_commands": [
+        "pytest tests/test_inspect_qualname.py (temporary ad hoc test, three invocations)"
+      ]
+    },
+    {
+      "arm": "guided_edits",
+      "task_id": "requests_7433",
+      "resolved": false,
+      "test_exit_code": -1,
+      "patch_chars": 0,
+      "reported_tool_calls": 40,
+      "trace_tool_calls": 42,
+      "tool_functions": {
+        "run_command": 25,
+        "read_file": 17
+      },
+      "test_commands": []
+    },
+    {
+      "arm": "guided_edits",
+      "task_id": "rich_3894",
+      "resolved": false,
+      "test_exit_code": -1,
+      "patch_chars": 0,
+      "reported_tool_calls": 40,
+      "trace_tool_calls": 41,
+      "tool_functions": {
+        "run_command": 29,
+        "read_file": 12
+      },
+      "test_commands": []
+    }
+  ],
+  "limits": "The dataset copy omits three .pyc files and the raw ZIP. Its 38 hashes match SNAPSHOT.json, but the 41-file ZIP digest is not independently verified. Fixed arm order and previously inspected public training tasks do not support causal or held-out claims."
+}
