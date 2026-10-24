@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-24",
+  "status": "starting_12b",
+  "kaggle_version": 14,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
+  "notebook": "notebooks/model-comparison-v2-environment-v3-2026-10-24.ipynb",
+  "calibration": "results/environment-v3-controls-2026-10-24.json",
+  "environment": {
+    "environment": "subprocess_source_layout_v3_actor_and_scorer",
+    "backend": "SubprocessManager",
+    "exec_signature": "(self, sandbox_id: 'str', command: 'str', *, timeout: 'int | None' = None) -> 'ExecutionResult'",
+    "prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c",
+    "scope": "local actor and scorer subprocess calls only; no hidden Docker equivalence"
+  },
+  "hardware": {
+    "count": 4,
+    "gpu": "NVIDIA L4",
+    "memory_mib_each": 23034,
+    "python": "3.12.13"
+  },
+  "source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+  "arms": {
+    "12b": {
+      "agent_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+      "official_agent_validated": true,
+      "model_startup_verified": false,
+      "results": []
+    },
+    "31b": {
+      "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+      "official_agent_validated": true,
+      "model_startup_verified": false,
+      "results": []
+    }
+  },
+  "task_order": [
+    "fastapi_14266",
+    "fastapi_11194",
+    "rich_3063",
+    "rich_3905",
+    "requests_7205",
+    "requests_6757"
+  ],
+  "arm_order": [
+    "12b",
+    "31b"
+  ],
+  "limits": {
+    "minutes_per_task": 5,
+    "tool_calls": 40,
+    "turns": 60,
+    "command_seconds": 90,
+    "verification_seconds": 300,
+    "seed": 17,
+    "temperature": 0.2
+  },
+  "initial_checkpoint": {
+    "kaggle_path": "/kaggle/working/gemma-model-comparison-v1-latest.zip",
+    "sha256": "456f2c0dc250c98e99bcacd2164d70e9c2f5a4a1dac6da314d409e23918cffc1",
+    "bytes": 70189,
+    "files": 25,
+    "raw_archive_independently_audited": false
+  },
+  "scope": "Fixed-order model-only comparison on inspected development tasks. All six remain in denominator; two reference-failing tasks explicitly uncalibrated. No leaderboard score, hidden generalization, or performance gain established."
+}
