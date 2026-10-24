@@ -89,5 +89,23 @@
     "calibrated_tasks": 14,
     "reference_failed_tasks": 10,
     "all_24_retained": true
+  },
+  "continuation_2026_10_25": {
+    "status": "confirmation_running_38_of_48_scalar_results",
+    "run_version": 23,
+    "verbose_resolved": 6,
+    "verbose_observed": 24,
+    "concise_resolved": 4,
+    "concise_observed": 14,
+    "planned_per_arm": 24,
+    "promotion_established": false,
+    "leaderboard_score": null,
+    "tests_this_checkpoint": "18 unittest checks passed; full repository historical suite not present in partial workspace",
+    "next_actions": [
+      "Finish frozen 48-run comparison and authenticate raw archive",
+      "Inspect timeout/empty-patch mechanism before new policy edits",
+      "Resolve local reference-environment failures without test weakening",
+      "Recheck submission rules and existing sharing/license decision before official submit"
+    ]
   }
 }
