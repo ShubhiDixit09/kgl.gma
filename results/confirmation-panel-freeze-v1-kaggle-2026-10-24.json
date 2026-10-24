@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-24",
+  "kaggle_version": 20,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361868310",
+  "status": "completed",
+  "runtime_seconds": 24.6,
+  "hardware": "CPU",
+  "all_four_code_cells_exactly_verified": true,
+  "notebook": "notebooks/confirmation-panel-freeze-v1-2026-10-24.ipynb",
+  "panel": "experiments/confirmation-panel-v1/manifest.json",
+  "planned": 24,
+  "per_repo": {
+    "Textualize/rich": 8,
+    "fastapi/fastapi": 8,
+    "psf/requests": 8
+  },
+  "known_exposed_ids": 13,
+  "repository_transfer_eligible_tasks": 0,
+  "scope": "Metadata-only public-training panel freeze before calibration and model evaluation. No reference/test/issue text printed; no model inference. Familiar repositories only; historical exposure registry completeness not certified."
+}
