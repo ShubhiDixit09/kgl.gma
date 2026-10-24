@@ -116,8 +116,288 @@
       "test_exit_code": 1,
       "execution_status": "completed",
       "duration_seconds": 7.874516216000075
+    },
+    {
+      "task_id": "requests_7505",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 76.19276271600006
+    },
+    {
+      "task_id": "rich_4070",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 7.707231820999823
+    },
+    {
+      "task_id": "fastapi_14246",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 7.015811840999959
+    },
+    {
+      "task_id": "requests_6644",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 3.0989187669999865
+    },
+    {
+      "task_id": "rich_4006",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 124,
+      "execution_status": "completed",
+      "duration_seconds": 302.5790396599998
+    },
+    {
+      "task_id": "fastapi_14361",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 7.269755337999868
+    },
+    {
+      "task_id": "requests_7309",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 3.716774876000045
+    },
+    {
+      "task_id": "rich_3052",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 4.186055773999897
+    },
+    {
+      "task_id": "fastapi_9753",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 8.115858415000048
+    },
+    {
+      "task_id": "requests_6592",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 68.78303619500002
+    },
+    {
+      "task_id": "rich_3938",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 5.576828984000031
+    },
+    {
+      "task_id": "fastapi_14356",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 5.248321484000144
+    },
+    {
+      "task_id": "requests_7427",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.1300741649999964
+    },
+    {
+      "task_id": "rich_4076",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.3466139899999234
+    },
+    {
+      "task_id": "fastapi_14372",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 4.496020434999991
+    },
+    {
+      "task_id": "requests_7328",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 75.84071412000003
+    },
+    {
+      "task_id": "rich_4077",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.1546698680001555
+    },
+    {
+      "task_id": "fastapi_15588",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 5.986134386000003
+    },
+    {
+      "task_id": "requests_7502",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 75.82548420400008
+    },
+    {
+      "task_id": "rich_3675",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 4.347329580000178
+    },
+    {
+      "task_id": "fastapi_15745",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 4.913936910000075
+    },
+    {
+      "task_id": "requests_6589",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 67.9040313370001
+    },
+    {
+      "task_id": "rich_3067",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.3727586180000344
+    },
+    {
+      "task_id": "fastapi_14794",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 4.347391593999873
+    },
+    {
+      "task_id": "requests_7505",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 75.76974655499998
+    },
+    {
+      "task_id": "rich_4070",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 5.8406330590000834
+    },
+    {
+      "task_id": "fastapi_14246",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 4.5574908800001594
+    },
+    {
+      "task_id": "requests_6644",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 2.7405514459999267
+    },
+    {
+      "task_id": "rich_4006",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.3036724379999214
+    },
+    {
+      "task_id": "fastapi_14361",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 4.424524808000115
+    },
+    {
+      "task_id": "requests_7309",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.181114073000117
+    },
+    {
+      "task_id": "rich_3052",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.2245453479999924
+    },
+    {
+      "task_id": "fastapi_9753",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 4.723990237999942
+    },
+    {
+      "task_id": "requests_6592",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 68.27707540699998
+    },
+    {
+      "task_id": "rich_3938",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 3.9136287779999748
     }
   ],
   "scope": "Reference and empty-patch calibration only. No model inference. Outcomes pending; do not substitute easier tasks or drop failures from model denominator. Private diagnostic text excluded from published records.",
-  "recorded_control_rows": 13
+  "recorded_control_rows": 48
 }
