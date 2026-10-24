@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "running_31b",
+  "status": "completed",
   "kaggle_version": 14,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
   "notebook": "notebooks/model-comparison-v2-environment-v3-2026-10-24.ipynb",
@@ -114,14 +114,103 @@
       ],
       "startup_seconds": 231.28336139799998,
       "completed": true,
-      "resolved": 1
+      "resolved": 1,
+      "total": 6
     },
     "31b": {
       "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
       "official_agent_validated": true,
       "model_startup_verified": true,
-      "results": [],
-      "startup_seconds": 313.38931964899984
+      "results": [
+        {
+          "task_id": "fastapi_14266",
+          "model": "gemma-4-31b-it-qat-w4a16-ct",
+          "resolved": false,
+          "test_exit_code": 2,
+          "patch_chars": 828,
+          "patch_sha256": "6eba814034c13e71f1a982cda85e6c89bb763b114d3ebe96e74fdc6137544916",
+          "changed_paths": [
+            "fastapi/openapi/utils.py"
+          ],
+          "tool_calls": 29,
+          "duration_seconds": 304.53718605899985,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        },
+        {
+          "task_id": "fastapi_11194",
+          "model": "gemma-4-31b-it-qat-w4a16-ct",
+          "resolved": false,
+          "test_exit_code": -1,
+          "patch_chars": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changed_paths": [],
+          "tool_calls": 31,
+          "duration_seconds": 301.3869691240002,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        },
+        {
+          "task_id": "rich_3063",
+          "model": "gemma-4-31b-it-qat-w4a16-ct",
+          "resolved": false,
+          "test_exit_code": -1,
+          "patch_chars": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changed_paths": [],
+          "tool_calls": 16,
+          "duration_seconds": 300.89940890299977,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        },
+        {
+          "task_id": "rich_3905",
+          "model": "gemma-4-31b-it-qat-w4a16-ct",
+          "resolved": true,
+          "test_exit_code": 0,
+          "patch_chars": 627,
+          "patch_sha256": "9b11a937517697599818f32064a546477f97add4e06b1599405f99209503064f",
+          "changed_paths": [
+            "rich/progress.py"
+          ],
+          "tool_calls": 13,
+          "duration_seconds": 79.19280508500015,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        },
+        {
+          "task_id": "requests_7205",
+          "model": "gemma-4-31b-it-qat-w4a16-ct",
+          "resolved": true,
+          "test_exit_code": 0,
+          "patch_chars": 503,
+          "patch_sha256": "f4b89587585b3006e785098a52572c3e122714517345c33c587af4160d33b58e",
+          "changed_paths": [
+            "src/requests/utils.py"
+          ],
+          "tool_calls": 26,
+          "duration_seconds": 302.8589914930003,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        },
+        {
+          "task_id": "requests_6757",
+          "model": "gemma-4-31b-it-qat-w4a16-ct",
+          "resolved": false,
+          "test_exit_code": -1,
+          "patch_chars": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changed_paths": [],
+          "tool_calls": 12,
+          "duration_seconds": 300.6969691879999,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        }
+      ],
+      "startup_seconds": 313.38931964899984,
+      "completed": true,
+      "resolved": 2,
+      "total": 6
     }
   },
   "task_order": [
@@ -160,11 +249,26 @@
     "files": 25,
     "raw_archive_independently_audited": false
   },
-  "partial_observations": {
-    "completed_12b_tasks": 6,
-    "resolved_12b": 1,
-    "empty_patches_12b": 3,
-    "scope": "Completed 12B development arm, not leaderboard score. 31B outcomes pending; no paired model winner established.",
-    "patch_hygiene": "One passing patch also includes output artifacts; two failed patches change only scratch files."
+  "runtime_seconds": 3842.9,
+  "final_checkpoint": {
+    "path": "/kaggle/working/gemma-model-comparison-v1-latest.zip",
+    "sha256": "fb0f5f4cb524f3243c0dd26e17a37adc260300c8580b69946996410cc002816e",
+    "bytes": 333480,
+    "files": 78,
+    "raw_archive_independently_audited": false
+  },
+  "observations": {
+    "comparison": "12B 1/6 versus 31B 2/6 on six inspected development tasks, fixed order/seed/budgets.",
+    "paired": "31B adds requests_7205; both solve rich_3905. One discordant pair is insufficient to establish a reliable general advantage.",
+    "empty_patches": {
+      "12b": 3,
+      "31b": 3
+    },
+    "uncalibrated_tasks": [
+      "fastapi_14266",
+      "requests_6757"
+    ],
+    "patch_hygiene": "Both passing 31B patches change product source only; passing 12B patch includes output.txt and test_print.txt.",
+    "limitations": "Two references fail locally, no repeats or repository transfer, raw ZIP not independently audited, no leaderboard submission or score."
   }
 }
