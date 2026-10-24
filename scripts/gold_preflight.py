@@ -16,6 +16,45 @@ TASK_IDS = ('fastapi_14266', 'fastapi_11194', 'rich_3063', 'rich_3905',
             'requests_7205', 'requests_6757')
 
 
+def capture_diagnostics(result, destination, max_bytes=65536):
+    """Save only named verification text, never serialize the whole result.
+
+    Private scorer output may contain protected test text; do not commit these
+    files or include them in an actor archive. Missing fields remain explicit:
+    this adapter cannot recover logs the installed evaluator does not expose.
+    """
+    if max_bytes <= 0:
+        raise ValueError('max_bytes must be positive')
+    fields = ('test_output', 'test_stdout', 'test_stderr',
+              'verification_output', 'verification_stdout', 'verification_stderr')
+    try:
+        available = sorted(vars(result))
+    except TypeError:
+        available = []
+    content, identities = {}, {}
+    for field in fields:
+        value = getattr(result, field, None)
+        if not isinstance(value, str) or not value:
+            continue
+        raw = value.encode('utf-8')
+        # Keep both ends: setup failures often appear first, test summaries last.
+        if len(raw) > max_bytes:
+            left = max_bytes // 2
+            value = (raw[:left].decode('utf-8', errors='replace') +
+                     '\n[DIAGNOSTIC TRUNCATED]\n' +
+                     raw[-(max_bytes-left):].decode('utf-8', errors='replace'))
+        content[field] = value
+        identities[field] = {'original_bytes': len(raw),
+                             'original_sha256': hashlib.sha256(raw).hexdigest(),
+                             'truncated': len(raw) > max_bytes}
+    if content:
+        destination = Path(destination)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(json.dumps(content, indent=2))
+    return {'result_fields': available, 'captured': identities,
+            'status': 'captured_private_text' if content else 'no_supported_text_exposed'}
+
+
 async def run(data, output, task_ids=TASK_IDS):
     from adk_eval_core.tracing import SessionTrace
     from swegemma.config import EvalConfig
@@ -67,6 +106,14 @@ async def run(data, output, task_ids=TASK_IDS):
                            'test_exit_code': result.test_exit_code,
                            'error': (getattr(result, 'error', None) or '')[:400],
                            'execution_status': 'completed'}
+                    # Diagnostics must not convert a valid scorer outcome into
+                    # an evaluation exception if optional logging fails.
+                    try:
+                        row['diagnostics'] = capture_diagnostics(
+                            result, output / 'private_diagnostics' / f'{mode}_{index:03d}.json')
+                    except Exception as diagnostic_error:
+                        row['diagnostics'] = {'status': 'capture_error',
+                                              'error_type': type(diagnostic_error).__name__}
                 except Exception as exc:
                     row = {'task_id': task_id, 'control': mode, 'resolved': None,
                            'execution_status': 'evaluation_error', 'error_type': type(exc).__name__,
