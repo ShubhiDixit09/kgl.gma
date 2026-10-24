@@ -15,7 +15,7 @@ workspace restoration from explicit retraction of those conclusions.
 
 ## Latest checkpoint — 24 October 2026
 
-The fresh six-task comparison completed in Kaggle Version 6: **1/6 resolved in both arms**, on the same Rich task, with **9/12 empty patches**. Guarded edit tools showed no resolution gain. All twelve rendered rows and the remaining archive-audit limit are in the [run record](results/frozen-guarded-tools-v3-kaggle-run-2026-10-24.json). The [competitive review](research/competitive-review-2026-10-24.md) compares public entries, model evidence, training methods and evaluator-calibration risks. Next gates are CPU reference-patch controls, a measured 31B baseline, and evaluation on different repositories.
+The fresh six-task comparison completed in Kaggle Version 6: **1/6 resolved in both arms**, on the same Rich task, with **9/12 empty patches**. Guarded edit tools showed no resolution gain. All twelve rendered rows and the remaining archive-audit limit are in the [run record](results/frozen-guarded-tools-v3-kaggle-run-2026-10-24.json). The [competitive review](research/competitive-review-2026-10-24.md) compares public entries, model evidence, training methods and evaluator-calibration risks. The completed [CPU reference controls](results/gold-preflight-2026-10-24.json) passed only **3/6 reference patches**; all six empty patches failed. Diagnose these failures before further policy tuning. CPU/GPU image equivalence is not established, and the frozen actor denominator stays unchanged. A [31B prompt-only pair](experiments/concise-policy-pair-v1/manifest.json) is prepared but not validated or run.
 
 ## Experiments
 
