@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-24",
+  "kaggle_version": 22,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361875669",
+  "status": "completed_source_inspection",
+  "notebook": "notebooks/official-subprocess-setup-review-2026-10-24.ipynb",
+  "hardware": "CPU",
+  "all_four_code_cells_exactly_verified": true,
+  "official_wheel": "swegemma-0.2.11-py3-none-any.whl",
+  "members": [
+    {
+      "path": "swegemma/harness/container_setup.py",
+      "sha256": "3192acdce35f2d0bd0b191186851b46c251390af16b7f139a1640e16fb1d862c"
+    },
+    {
+      "path": "swegemma/sandbox/subprocess.py",
+      "sha256": "a26e9265d93f0387dd0a820ea451d1c530884bebca41583738f3ab2cc31df1f2"
+    }
+  ],
+  "observations": [
+    "install_test_dependencies returns immediately for SubprocessManager or SubprocessSandbox.",
+    "SubprocessManager defaults system_site_packages=True and appends existing host site-packages through a .pth file.",
+    "Backend falls back to a venv without pip when ensurepip fails; it probes inherited pip but may skip task package installation.",
+    "exec supplies a workspace PYTHONPATH; V3 adds src-layout source precedence without reproducing Docker dependency installation."
+  ],
+  "environment_change_applied": false,
+  "scope": "Direct official source inspection, no task labels or model loaded. Confirms a structural local/hidden setup difference; does not attribute each failed reference to a specific dependency or establish a faithful fix."
+}
