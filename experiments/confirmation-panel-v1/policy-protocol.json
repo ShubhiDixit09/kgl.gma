@@ -1,0 +1,69 @@
+{
+  "status": "prepared_not_runtime_tested",
+  "arms": {
+    "verbose": {
+      "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+      "eval_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "instruction_characters": 2143
+    },
+    "concise": {
+      "agent_sha256": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8",
+      "eval_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "instruction_characters": 1083
+    }
+  },
+  "arm_order": [
+    "verbose",
+    "concise"
+  ],
+  "task_ids": [
+    "fastapi_14356",
+    "requests_7427",
+    "rich_4076",
+    "fastapi_14372",
+    "requests_7328",
+    "rich_4077",
+    "fastapi_15588",
+    "requests_7502",
+    "rich_3675",
+    "fastapi_15745",
+    "requests_6589",
+    "rich_3067",
+    "fastapi_14794",
+    "requests_7505",
+    "rich_4070",
+    "fastapi_14246",
+    "requests_6644",
+    "rich_4006",
+    "fastapi_14361",
+    "requests_7309",
+    "rich_3052",
+    "fastapi_9753",
+    "requests_6592",
+    "rich_3938"
+  ],
+  "changed_factor": "Existing verbose versus existing concise instructions only; no new prompt tuning",
+  "panel_file_sha256": "a8fa38e03a7243080507e5bfb5b2f54548f97621abcda6527f2f116ab8327e0b",
+  "panel_metadata_sha256": "a48ea5160052282bbb3286a3e5c2b55d7db3ec7cee1a0ccfe11289b7ea3b79e9",
+  "environment": "subprocess_source_layout_v3_actor_and_scorer",
+  "fixed": [
+    "31B base",
+    "five tools",
+    "seed 17",
+    "temperature 0.2",
+    "8192 output tokens",
+    "2048 thinking tokens",
+    "thought summaries enabled",
+    "5 minutes",
+    "40 tool calls",
+    "60 turns",
+    "90-second actor commands",
+    "300-second local verification"
+  ],
+  "calibration": "Run controls separately; keep all 24 tasks in the primary denominator. Report failed controls and missing outcomes explicitly.",
+  "acceptance": "Compare paired resolution, empty patches and recorded costs. No tuning on this panel. Any follow-up training/evaluation must use a separate panel.",
+  "limitations": "Fixed verbose-first arm order, public training tasks, only three eligible familiar repositories, incomplete historical exposure registry, one seed; no repository-transfer or hidden-score claim.",
+  "parent_notebook_sha256": "5b4850e4093fd80f9d8483ecaa9909bcc5e047574f707b5d6241a423a73160cb"
+}
