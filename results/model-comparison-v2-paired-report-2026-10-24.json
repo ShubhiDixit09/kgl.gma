@@ -1,0 +1,95 @@
+{
+  "all_planned_tasks": {
+    "arms": {
+      "control": {
+        "planned": 6,
+        "resolved": 1,
+        "graded_failures": 5,
+        "unknown_or_missing": 0,
+        "resolution_lower_bound": 0.16666666666666666,
+        "resolution_upper_bound": 0.16666666666666666
+      },
+      "candidate": {
+        "planned": 6,
+        "resolved": 2,
+        "graded_failures": 4,
+        "unknown_or_missing": 0,
+        "resolution_lower_bound": 0.3333333333333333,
+        "resolution_upper_bound": 0.3333333333333333
+      }
+    },
+    "known_pairs": 6,
+    "unknown_pairs": [],
+    "candidate_only_repairs": [
+      "requests_7205"
+    ],
+    "control_only_repairs": [],
+    "both_resolved": [
+      "rich_3905"
+    ],
+    "both_failed": [
+      "fastapi_14266",
+      "fastapi_11194",
+      "rich_3063",
+      "requests_6757"
+    ],
+    "net_resolved_known_pairs": 1,
+    "net_resolved_bounds": [
+      1,
+      1
+    ],
+    "exact_paired_sign_test_two_sided_p": 1.0,
+    "sign_test_discordant_pairs": 1,
+    "sign_test_scope": "Descriptive only: assumes independent exchangeable task pairs under the null; inspected tasks, shared repositories, fixed arm order and adaptive selection limit inference."
+  },
+  "calibration_passing_subset": {
+    "arms": {
+      "control": {
+        "planned": 4,
+        "resolved": 1,
+        "graded_failures": 3,
+        "unknown_or_missing": 0,
+        "resolution_lower_bound": 0.25,
+        "resolution_upper_bound": 0.25
+      },
+      "candidate": {
+        "planned": 4,
+        "resolved": 2,
+        "graded_failures": 2,
+        "unknown_or_missing": 0,
+        "resolution_lower_bound": 0.5,
+        "resolution_upper_bound": 0.5
+      }
+    },
+    "known_pairs": 4,
+    "unknown_pairs": [],
+    "candidate_only_repairs": [
+      "requests_7205"
+    ],
+    "control_only_repairs": [],
+    "both_resolved": [
+      "rich_3905"
+    ],
+    "both_failed": [
+      "fastapi_11194",
+      "rich_3063"
+    ],
+    "net_resolved_known_pairs": 1,
+    "net_resolved_bounds": [
+      1,
+      1
+    ],
+    "exact_paired_sign_test_two_sided_p": 1.0,
+    "sign_test_discordant_pairs": 1,
+    "sign_test_scope": "Descriptive only: assumes independent exchangeable task pairs under the null; inspected tasks, shared repositories, fixed arm order and adaptive selection limit inference."
+  },
+  "uncalibrated_task_ids": [
+    "fastapi_14266",
+    "requests_6757"
+  ],
+  "calibration_scope": "Caller-supplied reference-control exclusions, never silently removed from the primary denominator.",
+  "raw_archive_authenticated": false,
+  "promotion_established": false,
+  "scope": "Paired development accounting only. A positive delta is not proof of generalization or an official leaderboard score. Repeat frozen policies on untouched tasks before promotion.",
+  "scalar_input_sha256": "b9346c355e283cc10e8f80e9e9a0b2b251265a512db470b924eee4c22592bd90"
+}
