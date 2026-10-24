@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "checkpoint_before_session_limit",
+  "status": "active_cpu_import_provenance_diagnosis",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -8,21 +8,24 @@
     "31B model-only baseline pair and prompt-only concise pair generated with hashes; not executed",
     "49 CPU tests passed",
     "Both 31B prompt arms packaged reproducibly as submission.zip; ZIP integrity and exact config roundtrip passed. Official/runtime validation still pending.",
-    "Prepared bounded private verification diagnostic capture and notebook; 53 CPU tests pass. New diagnostic adapter has not run against official Kaggle results."
+    "Prepared bounded private verification diagnostic capture and notebook; 53 CPU tests pass. New diagnostic adapter has not run against official Kaggle results.",
+    "Chrome restored; V9 source inspection completed in 22.8s, confirms separate 300s verification timeout.",
+    "V10 completed: same 3/6 positive and 0/6 negative controls, private output captured; both 31B declarations officially validated without weight loading.",
+    "Diagnosed missing inline_snapshot, netrc assertion failure, recursive httpbin fixtures and expired mTLS certificate.",
+    "Prepared matched 12B/31B GPU notebook with correct per-model serving and hashed journals. Not launched pending source import diagnosis.",
+    "55 CPU tests pass."
   ],
-  "current": "CPU V9 official harness source inspection launched; no packages installed, no tasks or model loaded. Check its saved output before modifying verification instrumentation.",
+  "current": "V11 CPU scorer import provenance is running: scriptVersionId=361769669. Read SCORER_IMPORT_PROBE and OFFICIAL_SETUP_SOURCE logs.",
   "next": [
-    "Use V9 source inspection to confirm exposed result fields; the prepared diagnostics adapter reports missing fields explicitly and cannot reconstruct omitted logs.",
-    "Read V9 evaluator result fields and verification timeout wiring",
-    "Preserve detailed failing reference verification output; diagnose fastapi_14266, requests_7205, requests_6757",
-    "Do not change frozen V6 results or denominator",
-    "Verify actual 31B architecture, official validation and GPU availability before running comparisons",
-    "Use untouched repositories for transfer; inspected six tasks are development data"
+    "Finish V11 source/import provenance diagnosis before actor tuning",
+    "If imports resolve outside workspace, version a generic local evaluation environment correction and rerun all positive/negative controls; do not retrofit prior scores",
+    "Only then run matched 12B/31B comparison and evaluate untouched repositories"
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
   "repository": "https://github.com/ShubhiDixit09/kgl.gma",
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
-  "blocker": "Chrome Go to Viewer action was rejected because automatic approval review hit the usage limit. V9 output not read; do not bypass the browser approval gate.",
-  "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion."
+  "blocker": null,
+  "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
+  "gpu_quota": "Kaggle modal reported 30 hours remaining. Selection label separately showed Quota 00:00/30hrs. No GPU run was started."
 }
