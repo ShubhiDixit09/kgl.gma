@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "active_cpu_import_provenance_diagnosis",
+  "status": "source_layout_defect_confirmed_focused_correction_verified",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -13,19 +13,23 @@
     "V10 completed: same 3/6 positive and 0/6 negative controls, private output captured; both 31B declarations officially validated without weight loading.",
     "Diagnosed missing inline_snapshot, netrc assertion failure, recursive httpbin fixtures and expired mTLS certificate.",
     "Prepared matched 12B/31B GPU notebook with correct per-model serving and hashed journals. Not launched pending source import diagnosis.",
-    "55 CPU tests pass."
+    "55 CPU tests pass.",
+    "V11 source probes confirmed global Requests imports and official setup functions skipping editable/dependency installation in subprocess mode.",
+    "V12 explicit source-layout environment correction passed focused positive/negative controls; original scores remain unchanged.",
+    "56 CPU tests pass."
   ],
-  "current": "V11 CPU scorer import provenance is running: scriptVersionId=361769669. Read SCORER_IMPORT_PROBE and OFFICIAL_SETUP_SOURCE logs.",
+  "current": "V12 CPU source-layout correction completed in 159.2s: requests_7205 reference passes, empty patch fails, both import Requests from workspace/src. No actor run or official submission.",
   "next": [
-    "Finish V11 source/import provenance diagnosis before actor tuning",
-    "If imports resolve outside workspace, version a generic local evaluation environment correction and rerun all positive/negative controls; do not retrofit prior scores",
-    "Only then run matched 12B/31B comparison and evaluate untouched repositories"
+    "Apply a generic source-layout correction consistently to actor and scorer local sandboxes as a new environment version; verify import provenance",
+    "Calibrate all six references/empty controls under that new environment; resolve or explicitly account for missing inline_snapshot/httpbin and expired fixture certificates without bypasses",
+    "Then execute the saved matched 12B/31B comparison; do not interpret the uncorrected Requests scores as repair quality",
+    "Prepare a clean submission-only notebook and obtain an official baseline score after runtime checks; no official submission yet"
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
   "repository": "https://github.com/ShubhiDixit09/kgl.gma",
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
-  "blocker": null,
+  "blocker": "Remaining work is evaluation environment alignment, not browser access. GPU comparison is prepared but not launched.",
   "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
   "gpu_quota": "Kaggle modal reported 30 hours remaining. Selection label separately showed Quota 00:00/30hrs. No GPU run was started."
 }
