@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "running_12b",
+  "status": "running_31b",
   "kaggle_version": 14,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
   "notebook": "notebooks/model-comparison-v2-environment-v3-2026-10-24.ipynb",
@@ -82,15 +82,46 @@
           "duration_seconds": 304.707423738,
           "scope": "operational_smoke_not_held_out_or_security_isolation_test",
           "execution_status": "completed"
+        },
+        {
+          "task_id": "requests_7205",
+          "model": "gemma-4-12b-it-qat-w4a16-ct",
+          "resolved": false,
+          "test_exit_code": 1,
+          "patch_chars": 139,
+          "patch_sha256": "24d04252686720a46f598241584ca7808382aac47f4f17376864df7deb67707e",
+          "changed_paths": [
+            ".netrc"
+          ],
+          "tool_calls": 10,
+          "duration_seconds": 303.38745514699986,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
+        },
+        {
+          "task_id": "requests_6757",
+          "model": "gemma-4-12b-it-qat-w4a16-ct",
+          "resolved": false,
+          "test_exit_code": -1,
+          "patch_chars": 0,
+          "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "changed_paths": [],
+          "tool_calls": 32,
+          "duration_seconds": 301.2654464999998,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
         }
       ],
-      "startup_seconds": 231.28336139799998
+      "startup_seconds": 231.28336139799998,
+      "completed": true,
+      "resolved": 1
     },
     "31b": {
       "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
       "official_agent_validated": true,
-      "model_startup_verified": false,
-      "results": []
+      "model_startup_verified": true,
+      "results": [],
+      "startup_seconds": 313.38931964899984
     }
   },
   "task_order": [
@@ -130,9 +161,10 @@
     "raw_archive_independently_audited": false
   },
   "partial_observations": {
-    "completed_12b_tasks": 4,
-    "resolved_12b_so_far": 1,
-    "empty_patches_12b_so_far": 2,
-    "note": "rich_3905 passes but changed paths also include output.txt and test_print.txt. fastapi_11194 changes only reproduce_issue.py. Patch hygiene remains weak. Incomplete development results; all six per arm remain denominator."
+    "completed_12b_tasks": 6,
+    "resolved_12b": 1,
+    "empty_patches_12b": 3,
+    "scope": "Completed 12B development arm, not leaderboard score. 31B outcomes pending; no paired model winner established.",
+    "patch_hygiene": "One passing patch also includes output artifacts; two failed patches change only scratch files."
   }
 }
