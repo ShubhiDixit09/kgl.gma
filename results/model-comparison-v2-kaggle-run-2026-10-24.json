@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "starting_12b",
+  "status": "running_12b",
   "kaggle_version": 14,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
   "notebook": "notebooks/model-comparison-v2-environment-v3-2026-10-24.ipynb",
@@ -23,8 +23,9 @@
     "12b": {
       "agent_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
       "official_agent_validated": true,
-      "model_startup_verified": false,
-      "results": []
+      "model_startup_verified": true,
+      "results": [],
+      "startup_seconds": 231.28336139799998
     },
     "31b": {
       "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
@@ -61,5 +62,12 @@
     "files": 25,
     "raw_archive_independently_audited": false
   },
-  "scope": "Fixed-order model-only comparison on inspected development tasks. All six remain in denominator; two reference-failing tasks explicitly uncalibrated. No leaderboard score, hidden generalization, or performance gain established."
+  "scope": "Fixed-order model-only comparison on inspected development tasks. All six remain in denominator; two reference-failing tasks explicitly uncalibrated. No leaderboard score, hidden generalization, or performance gain established.",
+  "latest_checkpoint": {
+    "kaggle_path": "/kaggle/working/gemma-model-comparison-v1-latest.zip",
+    "sha256": "3b6e2c3c83d1c061cf229fc9a71d52e628f1c8a14484ee6838778f7b9ae63533",
+    "bytes": 70209,
+    "files": 25,
+    "raw_archive_independently_audited": false
+  }
 }
