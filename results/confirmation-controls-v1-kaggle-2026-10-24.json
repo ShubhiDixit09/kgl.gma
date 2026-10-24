@@ -12,6 +12,72 @@
   "environment": "subprocess_source_layout_v3_actor_and_scorer",
   "environment_prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c",
   "environment_identity_observed": true,
-  "results": [],
-  "scope": "Reference and empty-patch calibration only. No model inference. Outcomes pending; do not substitute easier tasks or drop failures from model denominator. Private diagnostic text excluded from published records."
+  "results": [
+    {
+      "task_id": "fastapi_14356",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 8.370562559000064
+    },
+    {
+      "task_id": "requests_7427",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 4.077723850999973
+    },
+    {
+      "task_id": "rich_4076",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 4.291898290999939
+    },
+    {
+      "task_id": "fastapi_14372",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 6.654723507999961
+    },
+    {
+      "task_id": "requests_7328",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 76.99311118399999
+    },
+    {
+      "task_id": "rich_4077",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 5.641253964000043
+    },
+    {
+      "task_id": "fastapi_15588",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 11.193819383000005
+    },
+    {
+      "task_id": "requests_7502",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 76.41559564499994
+    }
+  ],
+  "scope": "Reference and empty-patch calibration only. No model inference. Outcomes pending; do not substitute easier tasks or drop failures from model denominator. Private diagnostic text excluded from published records.",
+  "recorded_control_rows": 8
 }
