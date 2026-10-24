@@ -16,3 +16,7 @@ The tests include self-consistent snapshots whose policy, environment or patch w
 These tests use synthetic archive fixtures. They do not audit the actual V14 raw ZIP. No actual model-comparison or recovery archive has been independently transferred and checked by this auditor yet. Exact bytes alone also do not prove the semantic correctness of a repair, grader parity, isolation, or a hidden leaderboard score.
 
 Preserve the raw ZIP privately, compare its digest with Kaggle's final checkpoint, run the auditor against the launch notebook, then publish only the scalar audit report. A later notebook revision must not silently replace the notebook identity that generated an earlier run.
+
+## Notebook-output pinning check (24 October 2026)
+
+The UI Add Notebook Output workflow was tested with the V14 notebook URL including scriptVersionId. It attached V20's latest completed output instead. A separate CPU check verified the transferred confirmation-panel JSON identity, but neither requested experiment ZIP was present. See results/notebook-input-pinning-audit-2026-10-24.json. Do not assume a version in the search URL pins the attached notebook output; verify the actual files and digest before claiming an archive audit. The browser's file-link download helper also could not resolve a URL from Kaggle's selected ZIP download control. Raw V14/V18 audit status remains pending.
