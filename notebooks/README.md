@@ -1,5 +1,11 @@
 # Notebooks and run records
 
+## Evaluation provenance diagnosis — 24 October 2026
+
+Versions 9–12 inspected the actual official wheel, captured private verification output, and tested an explicit local environment correction. [V10](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361765827) reproduced 3/6 reference passes and officially validated both 31B declarations without loading weights. [V11](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361769669) confirmed Requests resolves to global dist-packages and that the official editable/dependency installers return immediately in subprocess mode. [V12](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361771307) adds a repository's src directory to scoring PYTHONPATH: the requests_7205 reference passes, while its empty control still fails. [Full focused record](../results/source-layout-control-v2-2026-10-24.json).
+
+This is a scorer-only local environment correction, not an agent gain or hidden-Docker parity claim. Revalidate the full task suite and align actor imports before running the [prepared matched model comparison](model-comparison-v1-2026-10-24.ipynb). Missing inline_snapshot/httpbin and an expired certificate remain diagnosed limitations. Private test logs and reference patches stay out of GitHub. All 56 CPU tests pass.
+
 ## Fresh guarded-tools screen — completed 24 October 2026
 
 [Version 6](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361572156) completed in 3,839.5 seconds. Both frozen agents resolved 1/6, on `rich_3905`; nine of twelve patches were empty. The guarded arm also included an unsuccessful scratch-only patch on `fastapi_11194`. No resolution improvement was measured. [Full rendered rows and archive audit status](../results/frozen-guarded-tools-v3-kaggle-run-2026-10-24.json).
