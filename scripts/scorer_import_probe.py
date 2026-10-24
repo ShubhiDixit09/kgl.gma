@@ -20,12 +20,17 @@ print(json.dumps({'executable':sys.executable,'cwd':os.getcwd(),'path':sys.path,
 '''
 
 
-def install_probe(output):
+def install_probe(output, *, source_layout=False):
     from swegemma.harness import verification
     original = verification.sandbox_exec
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
     count = 0
+    # Explicit local environment variant. Never enable this silently in a
+    # frozen comparison or export it as an agent/submission intervention.
+    prefix = ('cd /workspace && if [ -d src ]; then '
+              'export PYTHONPATH="$PWD/src:$PWD${PYTHONPATH:+:$PYTHONPATH}"; '
+              'fi; ') if source_layout else ''
 
     async def observed_exec(docker, container_id, command, *args, **kwargs):
         nonlocal count
@@ -33,15 +38,18 @@ def install_probe(output):
             count += 1
             try:
                 observed = await original(docker, container_id,
-                    'cd /workspace && PYTHONSAFEPATH=1 PYTHONNOUSERSITE=1 python3 -s -c ' + shlex.quote(PROBE),
+                    prefix + 'cd /workspace && PYTHONSAFEPATH=1 PYTHONNOUSERSITE=1 python3 -s -c ' + shlex.quote(PROBE),
                     timeout=30)
-                record = {'index':count,'exit_code':observed.exit_code,
+                record = {'index':count,'source_layout_variant':source_layout,'exit_code':observed.exit_code,
                           'stdout':observed.stdout,'stderr':observed.stderr}
                 (output / f'probe_{count:03d}.json').write_text(json.dumps(record,indent=2))
                 print('SCORER_IMPORT_PROBE',json.dumps(record),flush=True)
             except Exception as exc:
                 print('SCORER_IMPORT_PROBE_ERROR',type(exc).__name__,flush=True)
-        return await original(docker, container_id, command, *args, **kwargs)
+        # This wrapper is scorer-only. Limit the explicit variant to scoring
+        # pytest; other sandbox operations retain their original command.
+        effective = prefix + command if 'python3 -s -m pytest' in command else command
+        return await original(docker, container_id, effective, *args, **kwargs)
 
     verification.sandbox_exec = observed_exec
     return original
