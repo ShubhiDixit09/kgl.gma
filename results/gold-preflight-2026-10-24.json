@@ -1,0 +1,14 @@
+{
+  "date_ist": "2026-10-24",
+  "status": "version_7_setup_failure_before_controls_corrected_source_prepared",
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361690822",
+  "kaggle_version": 7,
+  "runtime_seconds": 16.4,
+  "accelerator": "None (CPU)",
+  "environment": "Pin to original environment (2026-07-01), internet off",
+  "control_results": [],
+  "error": "FileNotFoundError: nvidia-smi absent in CPU image",
+  "correction": "GPU diagnostic is now guarded with shutil.which; corrected prefix executed successfully without NVIDIA tooling.",
+  "notebook": "notebooks/gold-preflight-2026-10-24.ipynb",
+  "scope": "No reference patch has yet been evaluated in this attempt. Not a calibration result."
+}
