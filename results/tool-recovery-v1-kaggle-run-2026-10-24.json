@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "comparison_completed_final_checkpoint_pending",
+  "status": "completed",
   "kaggle_version": 18,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
   "notebook": "notebooks/tool-recovery-pair-v1-2026-10-24.ipynb",
@@ -249,7 +249,7 @@
       "execution_status": "completed"
     }
   ],
-  "scope": "Completed 6-task paired development comparison: concise 3/6 and concise_recovery 3/6, identical resolved task IDs. No measured recovery repair gain. Recovery used more calls/time and included scratch files in two passing patches. Two reference-failing tasks retained. Final checkpoint verification and raw archive audit pending; no leaderboard score.",
+  "scope": "Completed 6-task paired development comparison: concise 3/6 and concise_recovery 3/6, identical resolved task IDs. No measured recovery repair gain. Recovery used more calls/time and included scratch files in two passing patches. Two reference-failing tasks retained. Final checkpoint identity observed in completed notebook; raw archive audit pending; no leaderboard score.",
   "observed_runtime": {
     "python": "3.12.13",
     "gpus": "4 x NVIDIA L4, 23034 MiB",
@@ -279,5 +279,13 @@
       "recorded_task_duration_seconds": 1677.5649233289996
     }
   },
-  "decision": "Keep plain concise as the current development candidate; do not promote recovery instructions from this screen."
+  "decision": "Keep plain concise as the current development candidate; do not promote recovery instructions from this screen.",
+  "runtime_seconds": 3576.5,
+  "final_checkpoint": {
+    "path": "/kaggle/working/gemma-tool-recovery-v1-latest.zip",
+    "sha256": "57334a488092143d885e35fc15bebc6f377cdb9f52a1e851ce232615ca713254",
+    "bytes": 312519,
+    "files": 78,
+    "raw_archive_independently_audited": false
+  }
 }
