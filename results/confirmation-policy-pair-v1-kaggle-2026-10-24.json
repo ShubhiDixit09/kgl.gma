@@ -92,7 +92,7 @@
     "all_24_retained": true
   },
   "scope": "Partial running frozen comparison; verbose complete, concise incomplete. No promotion, completed comparison or leaderboard-score claim. Arm assignment from frozen sequential loop and ordered scalar stream; raw archive audit pending.",
-  "observed_model_runs": 41,
+  "observed_model_runs": 47,
   "results_by_arm": {
     "verbose": [
       {
@@ -698,14 +698,102 @@
         "duration_seconds": 119.63323534399933,
         "scope": "operational_smoke_not_held_out_or_security_isolation_test",
         "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_4006",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 6,
+        "duration_seconds": 300.9144175169986,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "fastapi_14361",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 2,
+        "patch_chars": 563,
+        "patch_sha256": "f8d91c7bc7d5e2871959c51d5ff93b2968c3360b446f635603dd2b72fdcda921",
+        "changed_paths": [
+          "fastapi/_compat/v2.py"
+        ],
+        "tool_calls": 28,
+        "duration_seconds": 304.5399793980014,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_7309",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": true,
+        "test_exit_code": 0,
+        "patch_chars": 692,
+        "patch_sha256": "f84805d4ceeff8a61256d72eae21a4a2ce610e0585e4a43f61d77730b8885826",
+        "changed_paths": [
+          "src/requests/utils.py"
+        ],
+        "tool_calls": 22,
+        "duration_seconds": 138.33446109100078,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_3052",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 1,
+        "patch_chars": 3596,
+        "patch_sha256": "39e33dc9dc9b508c9e9a12f727099e1b84d87ca7032416a526339952accb436e",
+        "changed_paths": [
+          "rich/prompt.py"
+        ],
+        "tool_calls": 14,
+        "duration_seconds": 303.2243036199998,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "fastapi_9753",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 1,
+        "patch_chars": 1543,
+        "patch_sha256": "ddac46fb52c2177c7162013351115fefa652a6b9dfd11ec9add630ac3b1f2682",
+        "changed_paths": [
+          "fastapi/dependencies/utils.py"
+        ],
+        "tool_calls": 27,
+        "duration_seconds": 305.6293937440005,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_6592",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 1,
+        "patch_chars": 579,
+        "patch_sha256": "b43e59d37f9ef0610347c5bb9caa74fe01b22132f3beb2efe02770943b45c6e0",
+        "changed_paths": [
+          "src/requests/status_codes.py"
+        ],
+        "tool_calls": 24,
+        "duration_seconds": 199.38636255500023,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
       }
     ]
   },
   "latest_observed_checkpoint": {
     "path": "/kaggle/working/gemma-confirmation-policy-v1-latest.zip",
-    "sha256": "120b00d6fa921014e078609f38e3f6d60577cabd851c0fbae2a68249090e3106",
-    "bytes": 958045,
-    "files": 192
+    "sha256": "f17f4a63ac4cff020beb89f4c29baf29adf623226e465f2abb90a470f67d5015",
+    "bytes": 1063596,
+    "files": 216
   },
   "raw_archive_authenticated": false,
   "startup_seconds": 345.86521948200004,

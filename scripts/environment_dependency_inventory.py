@@ -36,7 +36,10 @@ def inspect_wheel(path):
     """Return only targeted package/plugin metadata; never execute wheel code."""
     with zipfile.ZipFile(path) as archive:
         names = archive.namelist()
-        files = [n for n in names if n.endswith('.dist-info/METADATA')]
+        # Build backends may vendor other distributions' metadata. Wheel
+        # identity belongs to its top-level dist-info, never a vendored copy.
+        files = [n for n in names if n.endswith('.dist-info/METADATA')
+                 and len(n.split('/')) == 2]
         if len(files) != 1:
             raise ValueError('Wheel must contain exactly one METADATA file')
         info = BytesParser().parsebytes(archive.read(files[0]))

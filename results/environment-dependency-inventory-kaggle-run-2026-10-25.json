@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-25",
+  "status": "completed",
+  "kaggle_version": 2,
+  "version_id": 361931709,
+  "url": "https://www.kaggle.com/code/shubhidixit06/gemma-environment-dependency-inventory?scriptVersionId=361931709",
+  "runtime_seconds": 34.8,
+  "hardware": "CPU",
+  "internet": "off",
+  "draft_session_started": false,
+  "code_cell_exactly_verified": true,
+  "notebook_sha256": "0651a4c7aa7d15bba37e114cf6a40f6aced4c0c46ff13bdba0eecbcf812c4722",
+  "result_file": "results/environment-dependency-inventory-2026-10-25.json",
+  "result_sha256": "6956434d1f35cb8a234abc6a4a8a02f35bf70708808a744ba09d9eb0d1971d1b",
+  "wheel_metadata_errors": 0,
+  "installed_runtime_python": "3.13.15",
+  "comparison_runtime_python": "3.12.13",
+  "missing_target_distributions_in_installed_and_offline_wheel_inventory": [
+    "dirty-equals",
+    "inline-snapshot",
+    "pytest-httpbin",
+    "httpbin"
+  ],
+  "scope": "Separate stock CPU container, no official wheel installation performed. Installed-package observations do not authenticate Python 3.12 V23 sandbox. Both input roots exist and wheel scan completed without errors. No environment repair, fixture validation or improved reference pass rate claimed.",
+  "prior_version": {
+    "version_id": 361931344,
+    "runtime_seconds": 30.0,
+    "status": "completed_with_three_inventory_reader_errors",
+    "cause": "Vendored dist-info metadata confused the reader; corrected to top-level wheel identity and rerun successfully."
+  }
+}

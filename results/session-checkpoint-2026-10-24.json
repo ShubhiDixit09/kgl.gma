@@ -91,16 +91,16 @@
     "all_24_retained": true
   },
   "continuation_2026_10_25": {
-    "status": "confirmation_running_41_of_48_scalar_results",
+    "status": "confirmation_running_47_of_48_scalar_results",
     "run_version": 23,
     "verbose_resolved": 6,
     "verbose_observed": 24,
-    "concise_resolved": 5,
-    "concise_observed": 17,
+    "concise_resolved": 6,
+    "concise_observed": 23,
     "planned_per_arm": 24,
     "promotion_established": false,
     "leaderboard_score": null,
-    "tests_this_checkpoint": "18 unittest checks passed; full repository historical suite not present in partial workspace",
+    "tests_this_checkpoint": "21 unittest checks passed; full historical repository suite not present",
     "next_actions": [
       "Finish frozen 48-run comparison and authenticate raw archive",
       "Inspect timeout/empty-patch mechanism before new policy edits",
@@ -108,6 +108,6 @@
       "Recheck submission rules and existing sharing/license decision before official submit"
     ],
     "reference_diagnosis": "All ten reference-failure diagnostics inspected: four missing modules, five recursive httpbin fixtures, one lexer identity mismatch",
-    "dependency_inventory": "Prepared notebook and read-only script, locally checked; not run on Kaggle"
+    "dependency_inventory": "CPU V2 completed34.8s, zero metadata errors; CPU V3 identities35.0s; CPU V4 snapshot dependency declarations21.8s; CPU V5 separate CPython312 supplemental wheel downloads26.8s, 3/3 groups staged privately, none installed"
   }
 }

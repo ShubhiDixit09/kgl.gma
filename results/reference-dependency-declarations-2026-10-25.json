@@ -1,0 +1,237 @@
+{
+  "status": "completed_read_only",
+  "rows": [
+    {
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "345f26b9f691435e39d0eb6f7f4150a390f43175b22f8d61ac95e7f2827f0a77",
+          "dependency_lines": [
+            "\"pytest-httpbin==2.1.0\",",
+            "\"httpbin~=0.10.0\","
+          ]
+        },
+        {
+          "file": "./requirements-dev.txt",
+          "sha256": "aed8622c9a3d9361a9cdbe71a4643831387aff5f622ebdd68de598a8b258c841",
+          "dependency_lines": [
+            "pytest-httpbin==2.1.0",
+            "httpbin~=0.10.0"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "requests_7502",
+      "repo": "psf/requests",
+      "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "345f26b9f691435e39d0eb6f7f4150a390f43175b22f8d61ac95e7f2827f0a77",
+          "dependency_lines": [
+            "\"pytest-httpbin==2.1.0\",",
+            "\"httpbin~=0.10.0\","
+          ]
+        },
+        {
+          "file": "./requirements-dev.txt",
+          "sha256": "aed8622c9a3d9361a9cdbe71a4643831387aff5f622ebdd68de598a8b258c841",
+          "dependency_lines": [
+            "pytest-httpbin==2.1.0",
+            "httpbin~=0.10.0"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "requests_7328",
+      "repo": "psf/requests",
+      "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "e62d769627494ae197cec428cf93bce61278ac0ce7c3f29eab9127d6ca6ba2f6",
+          "dependency_lines": [
+            "\"pytest-httpbin==2.1.0\",",
+            "\"httpbin~=0.10.0\","
+          ]
+        },
+        {
+          "file": "./requirements-dev.txt",
+          "sha256": "74d9e52c4dda032917c64ede457adc2885e4b66ddbfaefac89eada149384f81d",
+          "dependency_lines": [
+            "pytest-httpbin==2.1.0",
+            "httpbin~=0.10.0"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "rich_4070",
+      "repo": "Textualize/rich",
+      "base_commit": "fc41075a3206d2a5fd846c6f41c4d2becab814fa",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "c1ed0f8b5c27801c1cfd9baf367fef11681a9689525b191dabe9e5734a9c4a89",
+          "dependency_lines": [
+            "\"Framework :: IPython\",",
+            "pygments = \"^2.13.0\"",
+            "module = [\"pygments.*\", \"IPython.*\", \"ipywidgets.*\"]"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "fastapi_14361",
+      "repo": "fastapi/fastapi",
+      "base_commit": "5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "d95713b614c399b44bc5afe3ec9ad04dfe242b1ca4ca9d9e6027529fcd0a320e",
+          "dependency_lines": [
+            "[tool.inline-snapshot]"
+          ]
+        },
+        {
+          "file": "./requirements-tests.txt",
+          "sha256": "7270f374a781c12df21fd501b200c93918abe18c67aac08283402c8e4f9a3358",
+          "dependency_lines": [
+            "dirty-equals ==0.9.0",
+            "inline-snapshot>=0.21.1"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "fastapi_14356",
+      "repo": "fastapi/fastapi",
+      "base_commit": "6cf40df24d1d199fd25d034fc87fcae284fc23a2",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "d95713b614c399b44bc5afe3ec9ad04dfe242b1ca4ca9d9e6027529fcd0a320e",
+          "dependency_lines": [
+            "[tool.inline-snapshot]"
+          ]
+        },
+        {
+          "file": "./requirements-tests.txt",
+          "sha256": "7270f374a781c12df21fd501b200c93918abe18c67aac08283402c8e4f9a3358",
+          "dependency_lines": [
+            "dirty-equals ==0.9.0",
+            "inline-snapshot>=0.21.1"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "fastapi_14246",
+      "repo": "fastapi/fastapi",
+      "base_commit": "7132a690461c2367f22556eb87c2b5eb7d9cfb45",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "6744712cd5823b122e7a63c69ff8afae0ff1176d4ad216540a307fcca43760f4",
+          "dependency_lines": [
+            "[tool.inline-snapshot]"
+          ]
+        },
+        {
+          "file": "./requirements-tests.txt",
+          "sha256": "7270f374a781c12df21fd501b200c93918abe18c67aac08283402c8e4f9a3358",
+          "dependency_lines": [
+            "dirty-equals ==0.9.0",
+            "inline-snapshot>=0.21.1"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "fastapi_15745",
+      "repo": "fastapi/fastapi",
+      "base_commit": "016ab760faba1813ba235d5582a014a58bd2f417",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./pyproject.toml",
+          "sha256": "e7aa37e64103ba05507140fcfbe8da41348645fd9cb7c3ee9a674a7e149d8b92",
+          "dependency_lines": [
+            "\"dirty-equals >=0.9.0\",",
+            "\"inline-snapshot >=0.21.1\",",
+            "[tool.inline-snapshot]"
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "requests_6589",
+      "repo": "psf/requests",
+      "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./requirements-dev.txt",
+          "sha256": "ad61553c237e9a6c292e9e21dbe0df7f2879689373d7b64f14e0223e57ea24f9",
+          "dependency_lines": [
+            "pytest-httpbin==2.0.0",
+            "httpbin~=0.10.0"
+          ]
+        },
+        {
+          "file": "./setup.py",
+          "sha256": "b45df91c5c6c34e6a799e5a2cbec75eb8bfcead682aaddd10d5da4583f20bfc1",
+          "dependency_lines": [
+            "\"pytest-httpbin==2.0.0\","
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "instance_id": "requests_6592",
+      "repo": "psf/requests",
+      "base_commit": "0b4d494192de489701d3a2e32acef8fb5d3f042e",
+      "snapshot_found": true,
+      "matches": [
+        {
+          "file": "./requirements-dev.txt",
+          "sha256": "5f2cf8065f5033b26f77a69fd83cd2f69e075ce9c2244ecfd85bebefa0713cb1",
+          "dependency_lines": [
+            "pytest-httpbin==2.0.0",
+            "httpbin==0.10.0"
+          ]
+        },
+        {
+          "file": "./setup.py",
+          "sha256": "65bf5d064f829514e12d1c73920507943860d437b3a15f37f70dece9956f3d35",
+          "dependency_lines": [
+            "\"pytest-httpbin==2.0.0\","
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "scope": "Base snapshot dependency declaration lines only, matched by fixed package-name pattern. No issue/test/reference patch content, installs, package choices or calibration. Matching lines may describe optional extras or tooling and require review."
+}

@@ -1,0 +1,81 @@
+{
+  "repositories": [
+    {
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6"
+    },
+    {
+      "instance_id": "requests_7502",
+      "repo": "psf/requests",
+      "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0"
+    },
+    {
+      "instance_id": "requests_7328",
+      "repo": "psf/requests",
+      "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53"
+    },
+    {
+      "instance_id": "rich_4070",
+      "repo": "Textualize/rich",
+      "base_commit": "fc41075a3206d2a5fd846c6f41c4d2becab814fa"
+    },
+    {
+      "instance_id": "fastapi_14361",
+      "repo": "fastapi/fastapi",
+      "base_commit": "5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044"
+    },
+    {
+      "instance_id": "fastapi_14356",
+      "repo": "fastapi/fastapi",
+      "base_commit": "6cf40df24d1d199fd25d034fc87fcae284fc23a2"
+    },
+    {
+      "instance_id": "fastapi_14246",
+      "repo": "fastapi/fastapi",
+      "base_commit": "7132a690461c2367f22556eb87c2b5eb7d9cfb45"
+    },
+    {
+      "instance_id": "fastapi_15745",
+      "repo": "fastapi/fastapi",
+      "base_commit": "016ab760faba1813ba235d5582a014a58bd2f417"
+    },
+    {
+      "instance_id": "requests_6589",
+      "repo": "psf/requests",
+      "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a"
+    },
+    {
+      "instance_id": "requests_6592",
+      "repo": "psf/requests",
+      "base_commit": "0b4d494192de489701d3a2e32acef8fb5d3f042e"
+    }
+  ],
+  "snapshot_layout_sample": [
+    {
+      "name": "fastapi_11194.tgz",
+      "is_dir": false
+    },
+    {
+      "name": "fastapi_11355.tgz",
+      "is_dir": false
+    },
+    {
+      "name": "fastapi_12942.tgz",
+      "is_dir": false
+    },
+    {
+      "name": "fastapi_13207.tgz",
+      "is_dir": false
+    },
+    {
+      "name": "fastapi_13537.tgz",
+      "is_dir": false
+    },
+    {
+      "name": "fastapi_13713.tgz",
+      "is_dir": false
+    }
+  ],
+  "scope": "Allowlisted repository identities only. No task statements, tests or patches exported. No installation or calibration."
+}

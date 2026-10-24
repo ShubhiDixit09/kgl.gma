@@ -1,0 +1,12 @@
+{
+  "status": "completed_read_only",
+  "version": 4,
+  "version_id": 361933226,
+  "runtime_seconds": 21.8,
+  "url": "https://www.kaggle.com/code/shubhidixit06/gemma-environment-dependency-inventory?scriptVersionId=361933226",
+  "hardware": "CPU",
+  "internet": "off",
+  "code_exactly_verified": true,
+  "snapshots_found": 10,
+  "scope": "Only matched dependency declaration lines and hashes read from base snapshots. No installation, test execution, reference patches, or improved calibration."
+}

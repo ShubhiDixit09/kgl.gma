@@ -1,0 +1,318 @@
+{
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+  "target_distributions": [
+    "dirty-equals",
+    "httpbin",
+    "inline-snapshot",
+    "ipython",
+    "ipython-pygments-lexers",
+    "pygments",
+    "pytest",
+    "pytest-httpbin"
+  ],
+  "installed": [
+    {
+      "name": "anyio",
+      "version": "4.14.2",
+      "entry_points": [
+        {
+          "group": "pytest11",
+          "name": "anyio",
+          "value": "anyio.pytest_plugin"
+        }
+      ]
+    },
+    {
+      "name": "ipython",
+      "version": "7.34.0",
+      "entry_points": [
+        {
+          "group": "pygments.lexers",
+          "name": "ipython",
+          "value": "IPython.lib.lexers:IPythonLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "ipython3",
+          "value": "IPython.lib.lexers:IPython3Lexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "ipythonconsole",
+          "value": "IPython.lib.lexers:IPythonConsoleLexer"
+        }
+      ]
+    },
+    {
+      "name": "ipython_pygments_lexers",
+      "version": "1.1.1",
+      "entry_points": [
+        {
+          "group": "pygments.lexers",
+          "name": "ipython",
+          "value": "ipython_pygments_lexers:IPythonLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "ipython3",
+          "value": "ipython_pygments_lexers:IPython3Lexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "ipythonconsole",
+          "value": "ipython_pygments_lexers:IPythonConsoleLexer"
+        }
+      ]
+    },
+    {
+      "name": "langsmith",
+      "version": "0.12.1",
+      "entry_points": [
+        {
+          "group": "pytest11",
+          "name": "langsmith_plugin",
+          "value": "langsmith.pytest_plugin"
+        }
+      ]
+    },
+    {
+      "name": "Mako",
+      "version": "1.4.3",
+      "entry_points": [
+        {
+          "group": "pygments.lexers",
+          "name": "css_mako",
+          "value": "mako.ext.pygmentplugin:MakoCssLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "html_mako",
+          "value": "mako.ext.pygmentplugin:MakoHtmlLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "js_mako",
+          "value": "mako.ext.pygmentplugin:MakoJavascriptLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "mako",
+          "value": "mako.ext.pygmentplugin:MakoLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "xml_mako",
+          "value": "mako.ext.pygmentplugin:MakoXmlLexer"
+        }
+      ]
+    },
+    {
+      "name": "Mako",
+      "version": "1.3.2.dev0",
+      "entry_points": [
+        {
+          "group": "pygments.lexers",
+          "name": "css+mako",
+          "value": "mako.ext.pygmentplugin:MakoCssLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "html+mako",
+          "value": "mako.ext.pygmentplugin:MakoHtmlLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "js+mako",
+          "value": "mako.ext.pygmentplugin:MakoJavascriptLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "mako",
+          "value": "mako.ext.pygmentplugin:MakoLexer"
+        },
+        {
+          "group": "pygments.lexers",
+          "name": "xml+mako",
+          "value": "mako.ext.pygmentplugin:MakoXmlLexer"
+        }
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "entry_points": []
+    },
+    {
+      "name": "pytest",
+      "version": "8.4.2",
+      "entry_points": []
+    },
+    {
+      "name": "typeguard",
+      "version": "4.6.0",
+      "entry_points": [
+        {
+          "group": "pytest11",
+          "name": "typeguard",
+          "value": "typeguard._pytest_plugin"
+        }
+      ]
+    }
+  ],
+  "offline_wheels": [
+    {
+      "filename": "anyio-4.14.1-py3-none-any.whl",
+      "name": "anyio",
+      "version": "4.14.1",
+      "requires_python": ">=3.10",
+      "requires_dist": [
+        "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+        "idna>=2.8",
+        "typing_extensions>=4.5; python_version < \"3.13\"",
+        "trio>=0.32.0; extra == \"trio\""
+      ],
+      "entry_points": [
+        {
+          "group": "pytest11",
+          "name": "anyio",
+          "value": "anyio.pytest_plugin"
+        }
+      ],
+      "sha256": "4e5533c5b8ff0a24f5d7a176cbe6877129cd183893f66b537f8f227d10527d72",
+      "root_index": 1
+    },
+    {
+      "filename": "anyio-4.14.2-py3-none-any.whl",
+      "name": "anyio",
+      "version": "4.14.2",
+      "requires_python": ">=3.10",
+      "requires_dist": [
+        "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+        "idna>=2.8",
+        "typing_extensions>=4.5; python_version < \"3.13\"",
+        "trio>=0.32.0; extra == \"trio\""
+      ],
+      "entry_points": [
+        {
+          "group": "pytest11",
+          "name": "anyio",
+          "value": "anyio.pytest_plugin"
+        }
+      ],
+      "sha256": "9f505dda5ac9f0c8309b5e8bd445a8c2bf7246f3ce950121e45ea15bc41d1494",
+      "root_index": 1
+    },
+    {
+      "filename": "pygments-2.20.0-py3-none-any.whl",
+      "name": "Pygments",
+      "version": "2.20.0",
+      "requires_python": ">=3.9",
+      "requires_dist": [
+        "colorama>=0.4.6; extra == 'windows-terminal'"
+      ],
+      "entry_points": [],
+      "sha256": "81a9e26dd42fd28a23a2d169d86d7ac03b46e2f8b59ed4698fb4785f946d0176",
+      "root_index": 1
+    },
+    {
+      "filename": "pygments-2.21.0-py3-none-any.whl",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "requires_python": ">=3.9",
+      "requires_dist": [
+        "colorama>=0.4.6; extra == 'windows-terminal'"
+      ],
+      "entry_points": [],
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "root_index": 1
+    },
+    {
+      "filename": "pytest-6.2.5-py3-none-any.whl",
+      "name": "pytest",
+      "version": "6.2.5",
+      "requires_python": ">=3.6",
+      "requires_dist": [
+        "attrs (>=19.2.0)",
+        "iniconfig",
+        "packaging",
+        "pluggy (<2.0,>=0.12)",
+        "py (>=1.8.2)",
+        "toml",
+        "importlib-metadata (>=0.12) ; python_version < \"3.8\"",
+        "atomicwrites (>=1.0) ; sys_platform == \"win32\"",
+        "colorama ; sys_platform == \"win32\"",
+        "argcomplete ; extra == 'testing'",
+        "hypothesis (>=3.56) ; extra == 'testing'",
+        "mock ; extra == 'testing'",
+        "nose ; extra == 'testing'",
+        "requests ; extra == 'testing'",
+        "xmlschema ; extra == 'testing'"
+      ],
+      "entry_points": [],
+      "sha256": "7310f8d27bc79ced999e760ca304d69f6ba6c6649c0b60fb0e04a4a77cacc134",
+      "root_index": 1
+    },
+    {
+      "filename": "pytest-8.3.4-py3-none-any.whl",
+      "name": "pytest",
+      "version": "8.3.4",
+      "requires_python": ">=3.8",
+      "requires_dist": [
+        "colorama; sys_platform == \"win32\"",
+        "exceptiongroup>=1.0.0rc8; python_version < \"3.11\"",
+        "iniconfig",
+        "packaging",
+        "pluggy<2,>=1.5",
+        "tomli>=1; python_version < \"3.11\"",
+        "argcomplete; extra == \"dev\"",
+        "attrs>=19.2; extra == \"dev\"",
+        "hypothesis>=3.56; extra == \"dev\"",
+        "mock; extra == \"dev\"",
+        "pygments>=2.7.2; extra == \"dev\"",
+        "requests; extra == \"dev\"",
+        "setuptools; extra == \"dev\"",
+        "xmlschema; extra == \"dev\""
+      ],
+      "entry_points": [],
+      "sha256": "50e16d954148559c9a74109af1eaf0c945ba2d8f30f0a3d3335edde19788b6f6",
+      "root_index": 1
+    },
+    {
+      "filename": "pytest-9.1.1-py3-none-any.whl",
+      "name": "pytest",
+      "version": "9.1.1",
+      "requires_python": ">=3.10",
+      "requires_dist": [
+        "colorama>=0.4; sys_platform == \"win32\"",
+        "exceptiongroup>=1; python_version < \"3.11\"",
+        "iniconfig>=1.0.1",
+        "packaging>=22",
+        "pluggy<2,>=1.5",
+        "pygments>=2.7.2",
+        "tomli>=1; python_version < \"3.11\"",
+        "argcomplete; extra == \"dev\"",
+        "attrs>=19.2; extra == \"dev\"",
+        "hypothesis>=3.56; extra == \"dev\"",
+        "mock; extra == \"dev\"",
+        "requests; extra == \"dev\"",
+        "setuptools; extra == \"dev\"",
+        "xmlschema; extra == \"dev\""
+      ],
+      "entry_points": [],
+      "sha256": "37a86b45efb9a47a61a36449063e8e18d0cab3161329fc099eb21783169c4f0c",
+      "root_index": 1
+    }
+  ],
+  "wheel_errors": [],
+  "roots": [
+    {
+      "root_index": 0,
+      "exists": true
+    },
+    {
+      "root_index": 1,
+      "exists": true
+    }
+  ],
+  "scope": "Read-only metadata inventory. Package metadata and entry points do not establish fixture discovery, dependency compatibility, successful installation or reference calibration. No code/plugins imported or environment modified."
+}

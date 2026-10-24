@@ -28,4 +28,28 @@ At this checkpoint V23 has 41/48 scalar results: verbose 6/24, concise 5 resolut
 
 ## Checks completed here
 
-All 18 available unittest checks pass from the project directory. A synthetic wheel smoke check verified targeted metadata, pytest plugin parsing, SHA-256, omitted directory paths, corrupt-wheel reporting and missing roots. The inventory notebook code compiles. No Kaggle package installation or environment repair was executed.
+All 18 available unittest checks pass from the project directory. A synthetic wheel smoke check verified targeted metadata, pytest plugin parsing, SHA-256, omitted directory paths, corrupt-wheel reporting and missing roots. No Kaggle package installation or environment repair was executed.
+
+## Completed CPU inventory
+
+The separate inventory notebook V2 (361931709) completed in 34.8 seconds, CPU only, internet off. Both official input roots existed. The corrected wheel reader reported zero errors. The initial V1 reader incorrectly counted vendored dist-info inside build tools; a targeted synthetic regression check verified the top-level metadata correction before V2.
+
+Neither the installed metadata nor the attached offline wheel metadata contained dirty-equals, inline-snapshot, pytest-httpbin or httpbin. The CPU image contains IPython 7.34.0 and ipython-pygments-lexers 1.1.1, both advertising Python-family lexer entry points. This supports checking plugin interactions but does not prove the cause in V21. Available wheels include several pytest and Pygments versions; installing all of them or selecting a version just because it passes a reference test would be unsound.
+
+The stock CPU runtime is Python 3.13.15, while V23 uses Python 3.12.13 after its own wheelhouse setup. Offline wheel identities are useful for acquisition planning. Installed-package facts from this CPU session do not authenticate V23's actor/scorer environment. Repository-declared requirements and a separate reference/empty-control rerun are still needed.
+
+## Exact snapshot requirements recovered
+
+Separate CPU V3 recovered all ten base commits in 35.0 seconds. V4 read the corresponding bundled `.tgz` snapshots without extraction or execution and completed in 21.8 seconds. All ten snapshots existed; matched declaration lines and source-file SHA-256 values are recorded in `results/reference-dependency-declarations-2026-10-25.json`.
+
+The older Requests tasks 6589/6592 declare pytest-httpbin 2.0.0. The newer 7328/7502/7505 tasks declare 2.1.0. All specify httpbin 0.10.x, and 6592 pins 0.10.0 exactly. This directly rules out treating a single globally installed pytest-httpbin version as the declared setup for all five tasks.
+
+FastAPI 14356/14246/14361 declare dirty-equals 0.9.0 and inline-snapshot at least 0.21.1. Task 15745 allows dirty-equals at least 0.9.0 and inline-snapshot at least 0.21.1. Rich declares Pygments ^2.13.0; this range alone does not resolve the IPython lexer interaction.
+
+The next executable step is separate dependency resolution for these snapshot groups, recording all resolved versions and wheel hashes, then isolated Python 3.12 actor/scorer environments. These selected lines are not a complete lock file or the full test dependency graph. Review the full declared test groups before installation. Do not silently modify V23 or use the reference patch to choose package versions.
+
+## Supplemental wheels staged privately
+
+CPU V5 (361933879) completed in 26.8 seconds with all three PyPI resolution groups successful: FastAPI missing modules, Requests pytest-httpbin 2.0.0, and Requests pytest-httpbin 2.1.0. The download command targeted CPython 3.12, accepted wheels only, and installed nothing. Internet was enabled only in this separate acquisition notebook. The saved scalar manifest records each requested constraint, downloaded filename and SHA-256.
+
+The groups contain 13, 26 and 26 wheels respectively; copies shared between groups are not distinct dependencies. Full repository test requirements have not been reproduced, and compatibility with the official harness remains untested. These files remain private acquisition outputs; no third-party wheel code or raw pip logs is published here. Review licenses, inspect the resolved dependency graph, create isolated per-snapshot environments, then run all reference and empty controls before any accuracy claim. The unchanged V23 comparison remains in environment V3.
