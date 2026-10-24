@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-24",
+  "kaggle_version": 14,
+  "source": "Rendered notebook text inspected in Chrome",
+  "raw_archive_audit": false,
+  "rows": [
+    {
+      "task_id": "fastapi_14266",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "patch_chars": 0,
+      "resolved": false,
+      "displayed_actions": 40,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 0,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "fastapi_11194",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "patch_chars": 953,
+      "resolved": false,
+      "displayed_actions": 42,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 0,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "rich_3063",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "patch_chars": 0,
+      "resolved": false,
+      "displayed_actions": 40,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 1,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "rich_3905",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "patch_chars": 852,
+      "resolved": true,
+      "displayed_actions": 39,
+      "displayed_edit_file_attempts": 1,
+      "displayed_temporary_file_write_attempts": 4,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "requests_7205",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "patch_chars": 139,
+      "resolved": false,
+      "displayed_actions": 10,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 5,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "requests_6757",
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "patch_chars": 0,
+      "resolved": false,
+      "displayed_actions": 32,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 0,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "fastapi_14266",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "patch_chars": 828,
+      "resolved": false,
+      "displayed_actions": 30,
+      "displayed_edit_file_attempts": 3,
+      "displayed_temporary_file_write_attempts": 6,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "fastapi_11194",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "patch_chars": 0,
+      "resolved": false,
+      "displayed_actions": 31,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 5,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "rich_3063",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "patch_chars": 0,
+      "resolved": false,
+      "displayed_actions": 16,
+      "displayed_edit_file_attempts": 0,
+      "displayed_temporary_file_write_attempts": 9,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "rich_3905",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "patch_chars": 627,
+      "resolved": true,
+      "displayed_actions": 14,
+      "displayed_edit_file_attempts": 1,
+      "displayed_temporary_file_write_attempts": 1,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "requests_7205",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "patch_chars": 503,
+      "resolved": true,
+      "displayed_actions": 27,
+      "displayed_edit_file_attempts": 2,
+      "displayed_temporary_file_write_attempts": 2,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    },
+    {
+      "task_id": "requests_6757",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "patch_chars": 0,
+      "resolved": false,
+      "displayed_actions": 12,
+      "displayed_edit_file_attempts": 2,
+      "displayed_temporary_file_write_attempts": 0,
+      "missing_argument_error_mentions": 0,
+      "scope": "Rendered text counters only; condensed displays may omit events or quote them again. No raw-archive audit."
+    }
+  ],
+  "interpretation": [
+    "No displayed missing-argument errors were found, which does not prove none occurred in raw logs.",
+    "The 31B rich_3063 display has nine temporary-file write attempts, zero edit_file attempts and an empty final patch; fastapi_11194 also ends empty after repeated exploration/reproducer work.",
+    "These observations support testing bounded reproducer work or better stopping behavior, not declaring parser corruption the cause of current failures.",
+    "V18 parser-recovery comparison remains an exploratory fixed-policy experiment; no result yet."
+  ],
+  "limits": "Counters over condensed rendered text can omit or repeat events. First-task prefixes were trimmed at displayed System Prompt markers where present. No commands, task text or private test output are published."
+}
