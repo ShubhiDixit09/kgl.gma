@@ -14,6 +14,10 @@ def build(output):
     manifest = json.loads((ROOT / 'experiments/model-size-baselines-v1/manifest.json').read_text())
     loader = ''.join(old[0]['source']).replace('gemma-guarded-suite-v3-', 'gemma-model-comparison-v1-')
     setup = "import time, importlib.metadata, gc\nfrom adk_submission import validate_directory, VllmConfig, VllmServer, discover_adapters\nfrom adk_submission.discovery import discover_declared_models\nfrom swegemma.config import ALLOWED_ADAPTER_EXTENSIONS\nfrom swegemma.evaluate import Evaluator\nfrom scripts import kaggle_smoke as smoke\nfrom scripts.experiment_backup import snapshot_run\n"
+    environment_source = (ROOT / 'scripts/local_source_environment.py').read_text()
+    setup += '\n' + environment_source + '\nrestore_environment, environment_identity = install()\n'
+    setup += "print('LOCAL_ENVIRONMENT', json.dumps(environment_identity), flush=True)\n"
+    setup += "(RUN_ROOT / 'local-environment-source.py').write_text(" + repr(environment_source) + ")\n"
     setup += 'PAYLOADS = ' + repr(payloads) + '\nBASELINES = ' + repr(manifest) + '\n'
     setup += '''
 smoke.WORK = RUN_ROOT / 'artifacts'
@@ -32,7 +36,7 @@ for size, files in PAYLOADS.items():
     agents[size] = folder
     print('OFFICIAL_AGENT_VALIDATED', size, digest, flush=True)
 run_manifest = {'status':'prepared', 'protocol':BASELINES, 'tasks':TASK_IDS,
-    'arm_order':['12b','31b'], 'packages':{p:importlib.metadata.version(p) for p in
+    'environment':environment_identity, 'arm_order':['12b','31b'], 'packages':{p:importlib.metadata.version(p) for p in
     ('swegemma','adk-submission','adk-eval-core','vllm','transformers')},
     'scope':'Model-only development comparison, fixed order and seed, inspected training tasks; not held-out accuracy. CPU reference failures remain in the denominator.'}
 BACKUP = Path('/kaggle/working/gemma-model-comparison-v1-latest.zip')
@@ -112,10 +116,10 @@ print('DOWNLOAD_FROM_KAGGLE_OUTPUT',BACKUP.name,flush=True)
     for code in codes:
         compile(code, '<model-comparison>', 'exec', flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
     nb = {'nbformat':4,'nbformat_minor':5,'metadata':original['metadata'],'cells':[
-        {'cell_type':'markdown','metadata':{},'source':['# Matched 12B / 31B model comparison\n\nSame verbose five-tool policy, generation, six development tasks and per-task budget. Fixed model order; no held-out or leaderboard claim. Preserve failed controls and private test output. Four L4 GPUs, pinned original Python 3.12, internet off. The inherited starter/bootstrap is attributed to Ryan Holbrook; the 12B serving override follows the official harness model mapping.']},
+        {'cell_type':'markdown','metadata':{},'source':['# Matched 12B / 31B model comparison\n\nSame verbose five-tool policy, generation, six development tasks and per-task budget. Explicit environment V3 aligns actor/scorer source imports. Fixed model order; no held-out or leaderboard claim. Preserve failed controls and private test output. Four L4 GPUs, pinned original Python 3.12, internet off. The inherited starter/bootstrap is attributed to Ryan Holbrook; the 12B serving override follows the official harness model mapping.']},
         *({'cell_type':'code','metadata':{},'execution_count':None,'outputs':[],'source':c.splitlines(True)} for c in codes)]}
     Path(output).write_text(json.dumps(nb,indent=2)+'\n')
     return {'code_cells_compiled':len(codes),'arms':list(payloads),'tasks':6,'status':'prepared_not_executed'}
 
 if __name__ == '__main__':
-    print(json.dumps(build(ROOT/'notebooks/model-comparison-v1-2026-10-24.ipynb'),indent=2))
+    print(json.dumps(build(ROOT/'notebooks/model-comparison-v2-environment-v3-2026-10-24.ipynb'),indent=2))
