@@ -717,6 +717,22 @@
       "duration_seconds": 199.38636255500023,
       "scope": "operational_smoke_not_held_out_or_security_isolation_test",
       "execution_status": "completed"
+    },
+    {
+      "task_id": "rich_3938",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 1,
+      "patch_chars": 1238,
+      "patch_sha256": "0bb44b0d64e2b6e2260922a5b5491468c53cc9bd4b27b5751d3f48421411111c",
+      "changed_paths": [
+        "output.html",
+        "reproduce_issue.py"
+      ],
+      "tool_calls": 40,
+      "duration_seconds": 281.3346071630003,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
     }
   ],
   "uncalibrated_task_ids": [
@@ -735,6 +751,6 @@
     "control": "verbose",
     "candidate": "concise"
   },
-  "status": "partial_running_or_interrupted",
+  "status": "all_scalar_rows_observed",
   "arm_assignment": "Inferred from frozen verbose-first sequential loop and ordered scalar stream; raw archive authentication pending."
 }

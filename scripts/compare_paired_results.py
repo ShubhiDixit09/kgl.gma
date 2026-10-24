@@ -11,6 +11,7 @@ from pathlib import Path
 
 
 def compare(task_ids, control_rows, candidate_rows, *, uncalibrated=()):
+    control_rows, candidate_rows = list(control_rows), list(candidate_rows)
     tasks = list(task_ids)
     if not tasks or len(tasks) != len(set(tasks)):
         raise ValueError('Planned task IDs must be nonempty and unique')
@@ -35,6 +36,21 @@ def compare(task_ids, control_rows, candidate_rows, *, uncalibrated=()):
         return result
 
     control, candidate = index(control_rows), index(candidate_rows)
+    details = {'control': {r['task_id']: r for r in control_rows},
+               'candidate': {r['task_id']: r for r in candidate_rows}}
+
+    # Missing costs remain missing, including when old summaries contain only
+    # resolution. Never extrapolate a partially observed arm to a full run.
+    for rows in details.values():
+        for row in rows.values():
+            for field in ('tool_calls', 'patch_chars', 'duration_seconds'):
+                value = row.get(field)
+                if value is None:
+                    continue
+                numeric = (type(value) is int if field != 'duration_seconds'
+                           else type(value) in (int, float))
+                if not numeric or not math.isfinite(value) or value < 0:
+                    raise ValueError(f'{field} must be nonnegative and finite, or null')
 
     def panel(ids):
         n = len(ids)
@@ -47,6 +63,19 @@ def compare(task_ids, control_rows, candidate_rows, *, uncalibrated=()):
                 'unknown_or_missing': n - wins - losses,
                 'resolution_lower_bound': wins / n if n else None,
                 'resolution_upper_bound': (n - losses) / n if n else None,
+            }
+            observed = [details[name][t] for t in ids if t in details[name]]
+            calls = [r['tool_calls'] for r in observed if r.get('tool_calls') is not None]
+            durations = [r['duration_seconds'] for r in observed if r.get('duration_seconds') is not None]
+            patches = [r['patch_chars'] for r in observed if r.get('patch_chars') is not None]
+            summaries[name]['observed_costs'] = {
+                'tool_calls_total': sum(calls) if calls else None,
+                'tool_call_rows_observed': len(calls), 'tool_call_rows_missing': n - len(calls),
+                'duration_seconds_total': sum(durations) if durations else None,
+                'duration_rows_observed': len(durations), 'duration_rows_missing': n - len(durations),
+                'empty_patches_observed': sum(v == 0 for v in patches) if patches else None,
+                'patch_rows_observed': len(patches), 'patch_rows_missing': n - len(patches),
+                'scope': 'Recorded tool calls and per-task elapsed duration, which may include verification overhead; excludes shared model startup. Partial arms and differently sized subsets are not cost-matched comparisons.',
             }
         pairs = [(t, control.get(t), candidate.get(t)) for t in ids]
         known = [(t, a, b) for t, a, b in pairs if a is not None and b is not None]

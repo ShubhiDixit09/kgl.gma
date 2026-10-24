@@ -7,21 +7,43 @@
         "graded_failures": 18,
         "unknown_or_missing": 0,
         "resolution_lower_bound": 0.25,
-        "resolution_upper_bound": 0.25
+        "resolution_upper_bound": 0.25,
+        "observed_costs": {
+          "tool_calls_total": 625,
+          "tool_call_rows_observed": 24,
+          "tool_call_rows_missing": 0,
+          "duration_seconds_total": 6836.688278484,
+          "duration_rows_observed": 24,
+          "duration_rows_missing": 0,
+          "empty_patches_observed": 6,
+          "patch_rows_observed": 24,
+          "patch_rows_missing": 0,
+          "scope": "Recorded tool calls and per-task elapsed duration, which may include verification overhead; excludes shared model startup. Partial arms and differently sized subsets are not cost-matched comparisons."
+        }
       },
       "candidate": {
         "planned": 24,
         "resolved": 6,
-        "graded_failures": 17,
-        "unknown_or_missing": 1,
+        "graded_failures": 18,
+        "unknown_or_missing": 0,
         "resolution_lower_bound": 0.25,
-        "resolution_upper_bound": 0.2916666666666667
+        "resolution_upper_bound": 0.25,
+        "observed_costs": {
+          "tool_calls_total": 593,
+          "tool_call_rows_observed": 24,
+          "tool_call_rows_missing": 0,
+          "duration_seconds_total": 6722.8370237170075,
+          "duration_rows_observed": 24,
+          "duration_rows_missing": 0,
+          "empty_patches_observed": 5,
+          "patch_rows_observed": 24,
+          "patch_rows_missing": 0,
+          "scope": "Recorded tool calls and per-task elapsed duration, which may include verification overhead; excludes shared model startup. Partial arms and differently sized subsets are not cost-matched comparisons."
+        }
       }
     },
-    "known_pairs": 23,
-    "unknown_pairs": [
-      "rich_3938"
-    ],
+    "known_pairs": 24,
+    "unknown_pairs": [],
     "candidate_only_repairs": [
       "requests_7427",
       "rich_4077"
@@ -51,12 +73,13 @@
       "rich_4006",
       "fastapi_14361",
       "rich_3052",
-      "requests_6592"
+      "requests_6592",
+      "rich_3938"
     ],
     "net_resolved_known_pairs": 0,
     "net_resolved_bounds": [
-      -1,
-      1
+      0,
+      0
     ],
     "exact_paired_sign_test_two_sided_p": 1.0,
     "sign_test_discordant_pairs": 4,
@@ -70,21 +93,43 @@
         "graded_failures": 8,
         "unknown_or_missing": 0,
         "resolution_lower_bound": 0.42857142857142855,
-        "resolution_upper_bound": 0.42857142857142855
+        "resolution_upper_bound": 0.42857142857142855,
+        "observed_costs": {
+          "tool_calls_total": 353,
+          "tool_call_rows_observed": 14,
+          "tool_call_rows_missing": 0,
+          "duration_seconds_total": 3716.606082589,
+          "duration_rows_observed": 14,
+          "duration_rows_missing": 0,
+          "empty_patches_observed": 4,
+          "patch_rows_observed": 14,
+          "patch_rows_missing": 0,
+          "scope": "Recorded tool calls and per-task elapsed duration, which may include verification overhead; excludes shared model startup. Partial arms and differently sized subsets are not cost-matched comparisons."
+        }
       },
       "candidate": {
         "planned": 14,
         "resolved": 6,
-        "graded_failures": 7,
-        "unknown_or_missing": 1,
+        "graded_failures": 8,
+        "unknown_or_missing": 0,
         "resolution_lower_bound": 0.42857142857142855,
-        "resolution_upper_bound": 0.5
+        "resolution_upper_bound": 0.42857142857142855,
+        "observed_costs": {
+          "tool_calls_total": 356,
+          "tool_call_rows_observed": 14,
+          "tool_call_rows_missing": 0,
+          "duration_seconds_total": 3770.8284088749997,
+          "duration_rows_observed": 14,
+          "duration_rows_missing": 0,
+          "empty_patches_observed": 3,
+          "patch_rows_observed": 14,
+          "patch_rows_missing": 0,
+          "scope": "Recorded tool calls and per-task elapsed duration, which may include verification overhead; excludes shared model startup. Partial arms and differently sized subsets are not cost-matched comparisons."
+        }
       }
     },
-    "known_pairs": 13,
-    "unknown_pairs": [
-      "rich_3938"
-    ],
+    "known_pairs": 14,
+    "unknown_pairs": [],
     "candidate_only_repairs": [
       "requests_7427",
       "rich_4077"
@@ -104,12 +149,13 @@
       "fastapi_15588",
       "rich_3675",
       "rich_4006",
-      "rich_3052"
+      "rich_3052",
+      "rich_3938"
     ],
     "net_resolved_known_pairs": 0,
     "net_resolved_bounds": [
-      -1,
-      1
+      0,
+      0
     ],
     "exact_paired_sign_test_two_sided_p": 1.0,
     "sign_test_discordant_pairs": 4,
@@ -131,8 +177,8 @@
   "raw_archive_authenticated": false,
   "promotion_established": false,
   "scope": "Paired development accounting only. A positive delta is not proof of generalization or an official leaderboard score. Repeat frozen policies on untouched tasks before promotion.",
-  "status": "partial_running_or_interrupted",
-  "observed_model_runs": 47,
+  "status": "all_scalar_rows_observed",
+  "observed_model_runs": 48,
   "planned_model_runs": 48,
   "arm_mapping": {
     "control": "verbose",

@@ -91,16 +91,16 @@
     "all_24_retained": true
   },
   "continuation_2026_10_25": {
-    "status": "confirmation_running_47_of_48_scalar_results",
+    "status": "confirmation_all48_completed_scalar_comparison_observed",
     "run_version": 23,
     "verbose_resolved": 6,
     "verbose_observed": 24,
     "concise_resolved": 6,
-    "concise_observed": 23,
+    "concise_observed": 24,
     "planned_per_arm": 24,
     "promotion_established": false,
     "leaderboard_score": null,
-    "tests_this_checkpoint": "21 unittest checks passed; full historical repository suite not present",
+    "tests_this_checkpoint": "23 unittest checks passed; full historical repository suite not present",
     "next_actions": [
       "Finish frozen 48-run comparison and authenticate raw archive",
       "Inspect timeout/empty-patch mechanism before new policy edits",

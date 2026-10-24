@@ -7,6 +7,22 @@ def rows(outcomes):
 
 
 class PairedResultsTests(unittest.TestCase):
+    def test_partial_costs_and_zero_values_remain_explicit(self):
+        report = compare(['a', 'b'], iter([{'task_id':'a', 'resolved':False,
+                         'tool_calls':0, 'duration_seconds':0, 'patch_chars':0}]), [])
+        costs = report['all_planned_tasks']['arms']['control']['observed_costs']
+        self.assertEqual(costs['tool_calls_total'], 0)
+        self.assertEqual(costs['empty_patches_observed'], 1)
+        self.assertEqual(costs['duration_rows_missing'], 1)
+        self.assertIsNone(report['all_planned_tasks']['arms']['candidate']['observed_costs']['tool_calls_total'])
+
+    def test_invalid_costs_are_rejected(self):
+        for field, value in [('tool_calls',True), ('tool_calls',1.5),
+                             ('patch_chars',-1), ('duration_seconds',float('nan')),
+                             ('duration_seconds',float('inf'))]:
+            with self.assertRaises(ValueError):
+                compare(['a'], [{'task_id':'a','resolved':False,field:value}], [])
+
     def test_one_discordant_task_does_not_establish_promotion(self):
         r = compare(['a', 'b', 'c'], rows({'a': True, 'b': False, 'c': False}),
                     rows({'a': True, 'b': True, 'c': False}), uncalibrated=['c'])

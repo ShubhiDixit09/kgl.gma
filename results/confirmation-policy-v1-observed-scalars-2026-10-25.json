@@ -689,6 +689,22 @@
       "duration_seconds": 199.38636255500023,
       "scope": "operational_smoke_not_held_out_or_security_isolation_test",
       "execution_status": "completed"
+    },
+    {
+      "task_id": "rich_3938",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 1,
+      "patch_chars": 1238,
+      "patch_sha256": "0bb44b0d64e2b6e2260922a5b5491468c53cc9bd4b27b5751d3f48421411111c",
+      "changed_paths": [
+        "output.html",
+        "reproduce_issue.py"
+      ],
+      "tool_calls": 40,
+      "duration_seconds": 281.3346071630003,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
     }
   ],
   "official_validation": [
@@ -701,10 +717,11 @@
   ],
   "latest_checkpoint": {
     "path": "/kaggle/working/gemma-confirmation-policy-v1-latest.zip",
-    "sha256": "f17f4a63ac4cff020beb89f4c29baf29adf623226e465f2abb90a470f67d5015",
-    "bytes": 1063596,
-    "files": 216
+    "sha256": "e6d3aafeccdd00de767c13cbfa6d5d2a68059f07625a3da3fd5d7691fff0009f",
+    "bytes": 1097763,
+    "files": 222
   },
-  "row_count": 47,
-  "startup_seconds": 345.86521948200004
+  "row_count": 48,
+  "startup_seconds": 345.86521948200004,
+  "completion_marker_observed": true
 }
