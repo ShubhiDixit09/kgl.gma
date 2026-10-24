@@ -33,6 +33,40 @@ verifier configuration means that decomposition alone is already direct
 competition prior art. Its repair ablation reports a failed compliance check and
 an inconclusive result. No code from that entry has been imported into our agent.
 
+## Stronger performance reference and budget confounds
+
+The live [public leaderboard](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard)
+was inspected in Chrome on 24 October: the top four displayed 0.24, with
+0.22 displayed at ranks 5–15. These rounded scores on the public half of the
+test set are not comparable to our six-task development screen. A published
+0.17 or 0.18 entry is a reproducible public baseline, not the performance ceiling.
+
+[Budget-Fit Single Agent V5](https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent?scriptVersionId=355310852)
+was read through its rendered code, settings, outputs and score panel. It uses
+31B, eight minutes, 28 calls, 80 turns, a 240-second command timeout, and
+8,192 output tokens with 4,096 thinking tokens. Its displayed public score is
+0.18. The author reports that many successful patches arrive after four minutes,
+and that late exploration is usually unproductive. Those are observational
+associations, not a controlled demonstration that forcing an early edit helps.
+The notebook packages a submission on CPU in 25 seconds; that runtime does not
+measure the agent or establish local repair accuracy.
+
+Our baseline already has 8,192 output tokens. A direct adoption would still
+change model, prompt, tools, thinking budget, time, calls, turns and verification
+settings at once. First preserve a model-only pair. Next compare budget arms
+under a fixed model and policy, and report differing resource allowances rather
+than calling an eight-minute arm an equal-budget improvement. Keep grader
+verification limits fixed across policy arms: changing a setting that also affects
+verification can turn a measurement change into a false actor improvement.
+The public author's claim that `timeout_seconds` also gates scoring tests must
+be checked against the installed harness version, not assumed from a notebook.
+
+The concise-policy candidate should remove repeated process instructions and
+repeated per-edit hygiene overhead, retain source integrity and a final diff
+check, and avoid forcing unsupported guesses merely to reduce empty patches.
+Whether this helps remains an experiment. Resolution, total wall time, and
+source-patch correctness take priority over intermediate compliance metrics.
+
 ## Relevant methods, with limits of transfer
 
 ### Editing and context
@@ -90,12 +124,17 @@ on multiple H100s, so it is not evidence that the same recipe fits our L4 quota.
 Use its data diversity and verification principles for an affordable adapter
 pilot, with explicit tool-format conversion and repository separation.
 
-[SWE-Gym](https://proceedings.mlr.press/v267/pan25g.html), publication abstract
-and author repository overview reviewed: supplies executable environments and
-trajectories for training actors and verifiers. Its verifier-based gains require
-additional candidate-generation compute. Training only on successful patches
-without the observations and tool actions would miss the behavior causing our
-empty-patch failures.
+[SWE-Gym](https://arxiv.org/html/2412.21139v1), sections 3 and 4.1 now
+reviewed in addition to the publication abstract: uses successful trajectories
+for actor training and balanced successful/failed trajectories for a learned
+verifier. Its own OpenHands self-improvement experiment got worse when adding
+on-policy successes, while instance capping helped in a different scaffold.
+Thus more self-generated successful data is not automatically useful. Its
+Pass@K oracle bound exceeds the actually selected Best@K result; a verifier
+still makes selection errors. The actor is evaluated with up to 100 turns,
+not our five-minute limit. Track empty patches and loops as diagnostics, while
+optimizing resolution: their table includes a 32B setting where resolution
+improves despite more empty patches.
 
 [SWE-RL](https://arxiv.org/html/2502.18449v1), reward/training/evaluation sections
 reviewed: optimizes a format-checked patch-similarity reward with GRPO. The
