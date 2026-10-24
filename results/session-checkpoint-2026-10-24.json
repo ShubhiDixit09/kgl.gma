@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "recovery_running_31b_baseline_ready",
+  "status": "concise_3_of_6_confirmation_calibrating",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -33,14 +33,20 @@
     "V18 reached VLLM_READY on four L4 GPUs in 349.898s; both exact policy hashes and environment V3 verified. First concise-arm task observed, failed on uncalibrated fastapi_14266 with repro.py only.",
     "V19 CPU packaging completed in 138.1s; exact tested 31B root submission.zip officially validated, 1577 bytes, SHA256 5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7.",
     "Independently reconstructed dist/submission-31b.zip; hash matches Kaggle and fetched GitHub bytes match local bytes.",
-    "Added paired development comparison utility and four passing tests; prior 1/6 versus 2/6 has one discordant task and does not establish promotion."
+    "Added paired development comparison utility and four passing tests; prior 1/6 versus 2/6 has one discordant task and does not establish promotion.",
+    "V18 concise control completed all six development tasks: 3/6 resolved, passing patches touch only product source. Recovery arm is still running; no recovery gain established.",
+    "Built and tested metadata-only balanced confirmation selector: five tests pass. V20 completed in 24.6s; 24 tasks frozen, eight each FastAPI/Rich/Requests, 13 known exposed IDs excluded. No eligible novel repository tasks; no transfer claim.",
+    "V21 CPU reference/empty calibration launched on all 24 frozen tasks, same V3 environment; scalar logging omits private errors. Partial rows saved, reference outcomes pending.",
+    "Built and pushed exact verbose/concise 31B GPU confirmation notebook and protocol for 24 tasks. Four cells compile; archive-auditor binding confirms unchanged source pack/environment and exact policy bytes. Prepared, not launched.",
+    "Packaged and pushed dist/submission-31b-concise.zip, 1129 bytes, SHA256 89fb4cf558f83cc76070eb8dcde3e73d2d7653b1f917699c6b5d32e6d84f1f4e; exact policy validation and local ZIP integrity/roundtrip passed. Not promoted or submitted."
   ],
-  "current": "V18 is running concise then concise_recovery on one 31B server. First control task fastapi_14266 failed with scratch-only patch; two reference-failing tasks remain in the six-task denominator. V19's exact tested 31B root ZIP is prepared and independently reconstructed. No official submission or leaderboard score.",
+  "current": "V18 concise arm completed 3/6; concise_recovery arm remains incomplete. V21 CPU calibration is running for the 24 pre-frozen confirmation tasks. Existing concise candidate packaged separately from V19 verbose baseline. No official leaderboard score.",
   "next": [
-    "Collect all V18 scalar task rows and final checkpoint; separate control/candidate by execution order and frozen policy identity.",
-    "Audit raw V14/V18 experiment archives independently; reconstruction proof applies only to the small baseline submission ZIP.",
-    "Resolve original-code license and prepared Kaggle public-sharing notice with explicit authorization. Then recheck live daily/pending limits, select V19's root ZIP and record official submission ID/status/score.",
-    "Before promoting a policy, repeat it and evaluate on untouched tasks; current trace evidence points to scratch reproduction and setup waste, not established missing-argument parser failures."
+    "Collect all remaining V18 recovery rows and checkpoint identities; do not change the running policy.",
+    "Finish V21 calibration; retain all 24 tasks in primary model denominator and flag failed reference controls separately. Private diagnostic text must remain private.",
+    "After current V18 and calibration review, check remaining L4 quota and run notebooks/confirmation-policy-pair-v1-2026-10-24.ipynb. Exact existing verbose versus concise policies only; no prompt tuning on the frozen panel.",
+    "Audit raw experiment archives independently; small submission ZIP checks are not raw V14/V18 archive audits.",
+    "Official submission still awaits explicit original-code license/public-sharing authorization; do not post the prepared notice based on generic continue messages."
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
@@ -51,10 +57,26 @@
   "gpu_quota": "Kaggle accelerator modal reported 27 hours remaining immediately before V18 launch. Internet off; draft session off.",
   "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
   "submission_candidate_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361863642",
-  "research_review": "research/tool-reliability-review-2026-10-24.md",
+  "research_review": "research/confirmation-evaluation-plan-2026-10-24.md",
   "submission_archive": {
     "path": "dist/submission-31b.zip",
     "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
     "verified_remote_bytes": true
+  },
+  "best_completed_development": {
+    "policy": "concise",
+    "kaggle_version": 18,
+    "resolved": 3,
+    "total": 6,
+    "uncalibrated": 2,
+    "comparison_scope": "Earlier verbose V14 2/6 is historical context; one additional repair is not proven generalization."
+  },
+  "confirmation": {
+    "panel": "experiments/confirmation-panel-v1/manifest.json",
+    "protocol": "experiments/confirmation-panel-v1/policy-protocol.json",
+    "cpu_control_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361869155",
+    "freeze_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361868310",
+    "gpu_notebook": "notebooks/confirmation-policy-pair-v1-2026-10-24.ipynb",
+    "gpu_status": "prepared_not_launched"
   }
 }
