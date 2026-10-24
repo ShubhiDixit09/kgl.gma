@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "source_layout_defect_confirmed_focused_correction_verified",
+  "status": "environment_v3_calibrated_matched_gpu_comparison_running",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -16,20 +16,23 @@
     "55 CPU tests pass.",
     "V11 source probes confirmed global Requests imports and official setup functions skipping editable/dependency installation in subprocess mode.",
     "V12 explicit source-layout environment correction passed focused positive/negative controls; original scores remain unchanged.",
-    "56 CPU tests pass."
+    "56 CPU tests pass.",
+    "V13 all 12 controls completed: reference 4/6, empty 0/6; Requests imports workspace/src in both snapshots; official subprocess API verified.",
+    "60 local CPU tests pass; matched comparison environment V3 builder and notebook pushed to GitHub."
   ],
-  "current": "V12 CPU source-layout correction completed in 159.2s: requests_7205 reference passes, empty patch fails, both import Requests from workspace/src. No actor run or official submission.",
+  "current": "V14 matched 12B/31B comparison launched on GPU L4 x4, Python 3.12.13; source pack exact hash verified and 41 official wheels installed. Model startup and task results pending.",
   "next": [
-    "Apply a generic source-layout correction consistently to actor and scorer local sandboxes as a new environment version; verify import provenance",
-    "Calibrate all six references/empty controls under that new environment; resolve or explicitly account for missing inline_snapshot/httpbin and expired fixture certificates without bypasses",
-    "Then execute the saved matched 12B/31B comparison; do not interpret the uncorrected Requests scores as repair quality",
-    "Prepare a clean submission-only notebook and obtain an official baseline score after runtime checks; no official submission yet"
+    "Monitor V14 per-task journals and backups; verify model startup for both 12B and 31B before comparing outcomes.",
+    "Keep six-task denominator and flag two reference-failing tasks. Distinguish setup failures, empty patches, budget exhaustion and genuine repair failures.",
+    "Use resulting trace evidence to choose the next policy experiment; avoid claiming gains from schema validation or environment calibration.",
+    "Prepare clean submission-only notebook and obtain official baseline after runtime checks. No official submission yet."
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
   "repository": "https://github.com/ShubhiDixit09/kgl.gma",
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
-  "blocker": "Remaining work is evaluation environment alignment, not browser access. GPU comparison is prepared but not launched.",
+  "blocker": "Two local reference tasks remain uncalibrated (fastapi_14266 and requests_6757). GPU comparison is running; no performance gain established.",
   "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
-  "gpu_quota": "Kaggle modal reported 30 hours remaining. Selection label separately showed Quota 00:00/30hrs. No GPU run was started."
+  "gpu_quota": "V14 GPU L4 x4 launched; duplicate interactive draft stopped. No precise remaining balance independently read after launch.",
+  "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511"
 }
