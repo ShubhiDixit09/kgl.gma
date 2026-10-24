@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-24",
+  "kaggle_version": 21,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361869155",
+  "status": "running",
+  "hardware": "CPU",
+  "all_four_code_cells_exactly_verified": true,
+  "notebook": "notebooks/confirmation-controls-v1-2026-10-24.ipynb",
+  "planned_tasks": 24,
+  "planned_control_rows": 48,
+  "panel": "experiments/confirmation-panel-v1/manifest.json",
+  "environment": "subprocess_source_layout_v3_actor_and_scorer",
+  "environment_prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c",
+  "environment_identity_observed": true,
+  "results": [],
+  "scope": "Reference and empty-patch calibration only. No model inference. Outcomes pending; do not substitute easier tasks or drop failures from model denominator. Private diagnostic text excluded from published records."
+}
