@@ -77,9 +77,87 @@
       "duration_seconds": 308.38781174200005,
       "scope": "operational_smoke_not_held_out_or_security_isolation_test",
       "execution_status": "completed"
+    },
+    {
+      "arm": "concise",
+      "task_id": "fastapi_11194",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 993,
+      "patch_sha256": "f6ba6a59cec96f75dba56e05e65d5574a68ba832b84775f0b4d32c6f94c71041",
+      "changed_paths": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "tool_calls": 35,
+      "duration_seconds": 291.473771015,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise",
+      "task_id": "rich_3063",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 1,
+      "patch_chars": 579,
+      "patch_sha256": "70016724ba86de4defbbfb4f225c8604869d9abc533f533da00a0ec352dbb647",
+      "changed_paths": [
+        "repro.py"
+      ],
+      "tool_calls": 19,
+      "duration_seconds": 305.7985408249999,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise",
+      "task_id": "rich_3905",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 627,
+      "patch_sha256": "9b11a937517697599818f32064a546477f97add4e06b1599405f99209503064f",
+      "changed_paths": [
+        "rich/progress.py"
+      ],
+      "tool_calls": 15,
+      "duration_seconds": 97.35803440899986,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise",
+      "task_id": "requests_7205",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 503,
+      "patch_sha256": "f4b89587585b3006e785098a52572c3e122714517345c33c587af4160d33b58e",
+      "changed_paths": [
+        "src/requests/utils.py"
+      ],
+      "tool_calls": 10,
+      "duration_seconds": 106.85709955200014,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise",
+      "task_id": "requests_6757",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 2,
+      "patch_chars": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_paths": [],
+      "tool_calls": 25,
+      "duration_seconds": 296.0215504380001,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
     }
   ],
-  "scope": "Running prompt-only 31B development experiment. Exact policies and V3 environment observed; 31B serving verified. Partial control-arm outcomes only; candidate arm not yet observed. No official leaderboard submission.",
+  "scope": "Concise control arm completed 3/6 on inspected development tasks, including two locally reference-failing tasks retained in denominator. Historical verbose V14 2/6 is context, not a concurrent causal control. Recovery arm and full comparison remain incomplete. No official leaderboard score.",
   "observed_runtime": {
     "python": "3.12.13",
     "gpus": "4 x NVIDIA L4, 23034 MiB",
@@ -88,5 +166,22 @@
     "environment_prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c"
   },
   "startup_seconds": 349.89842568299997,
-  "current_arm": "concise"
+  "current_arm": "concise_recovery_pending_or_running",
+  "arm_summaries": {
+    "concise": {
+      "completed": true,
+      "resolved": 3,
+      "total": 6,
+      "recorded": 6,
+      "empty_patches": 1,
+      "recorded_tool_calls": 140,
+      "recorded_task_duration_seconds": 1405.896807981
+    },
+    "concise_recovery": {
+      "completed": false,
+      "recorded": 0,
+      "total": 6,
+      "unknown_or_missing": 6
+    }
+  }
 }
