@@ -1,0 +1,652 @@
+{
+  "date": "2026-10-24",
+  "kind": "evaluation_environment_calibration",
+  "status": "completed",
+  "kaggle_version": 13,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361774217",
+  "runtime_seconds": 336.6,
+  "environment": {
+    "environment": "subprocess_source_layout_v3_actor_and_scorer",
+    "backend": "SubprocessManager",
+    "exec_signature": "(self, sandbox_id: 'str', command: 'str', *, timeout: 'int | None' = None) -> 'ExecutionResult'",
+    "prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c",
+    "scope": "local actor and scorer subprocess calls only; no hidden Docker equivalence"
+  },
+  "reference_resolved": 4,
+  "reference_total": 6,
+  "empty_resolved": 0,
+  "empty_total": 6,
+  "records": [
+    {
+      "task_id": "fastapi_14266",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 2,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 1105,
+            "original_sha256": "7e95e2ba7ca3388aed3ac3d30e689c55d7512d0982cc30659f4d0a15317862e4",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 10.797877821000043
+    },
+    {
+      "task_id": "fastapi_11194",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 3992,
+            "original_sha256": "b95d2e00991243fa1ecdd10cab22cb20fe49b9090ff3ef0fc614791464aa94c3",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 9.59750903400004
+    },
+    {
+      "task_id": "rich_3063",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 866,
+            "original_sha256": "83249e57e59ecd2fb2ef06aae66153970ec59c14733209871cac641c6f3e6241",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 7.041516204000004
+    },
+    {
+      "task_id": "rich_3905",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 1582,
+            "original_sha256": "5d0902442dfc62852759ce045d3870c8e6d9555291c67e8b4d5d763f8be6ed1f",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 6.985662041000012
+    },
+    {
+      "task_id": "requests_7205",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 1613,
+            "original_sha256": "9bda9bb419f5b6bba1b8482f39b4e356753f5b96c545f4849ebda9e2420798fa",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 5.055855328999996
+    },
+    {
+      "task_id": "requests_6757",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 2,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 1109,
+            "original_sha256": "363da5243d61a77a8eb8a4b687779719726d470ed98dd5d0af37c202a512ff15",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 5.27527612199998
+    },
+    {
+      "task_id": "fastapi_14266",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 2,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 1105,
+            "original_sha256": "458a00f3ed3004c92dbf87a68884ed43b95f82c2fa34bf05e661d77fa084cb3e",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 5.970710297000039
+    },
+    {
+      "task_id": "fastapi_11194",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 220,
+            "original_sha256": "bf6d102c068ae3dda4f17bb18d00291c5b227daa112e02e98836f0fab7638b9c",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 5.39199739999998
+    },
+    {
+      "task_id": "rich_3063",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 221,
+            "original_sha256": "295db0ed859dece5960a0695a3afc5cd3d39803f0b34546e9616e87b6bba73a0",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 4.057531056000016
+    },
+    {
+      "task_id": "rich_3905",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 221,
+            "original_sha256": "4a4e46f13c4b88ca5fd42786e8de189bd0f267ca36bd34e20a4e1e9da259a27b",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 4.329421788000047
+    },
+    {
+      "task_id": "requests_7205",
+      "control": "reference",
+      "resolved": true,
+      "test_exit_code": 0,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 474,
+            "original_sha256": "04a27bd0ffe3bc50099e6a2f0e3f0ad5f4140774a2386da6250ad1ce80218d6e",
+            "truncated": false
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 3.8807399480000413
+    },
+    {
+      "task_id": "requests_6757",
+      "control": "reference",
+      "resolved": false,
+      "test_exit_code": 1,
+      "error": "",
+      "execution_status": "completed",
+      "diagnostics": {
+        "result_fields": [
+          "agent_patch",
+          "cost_usd",
+          "duration_seconds",
+          "error_message",
+          "metadata",
+          "repo",
+          "resolved",
+          "status",
+          "task_id",
+          "task_index",
+          "test_exit_code",
+          "test_output",
+          "tool_calls",
+          "total_llm_calls",
+          "total_tokens",
+          "trace",
+          "trace_path"
+        ],
+        "captured": {
+          "test_output": {
+            "original_bytes": 214649,
+            "original_sha256": "7fffcd8f8e0a65f8f6aa0ef15c5ec907159deb3ac5ee3ff572d80d7b2b64765a",
+            "truncated": true
+          }
+        },
+        "status": "captured_private_text"
+      },
+      "duration_seconds": 76.27379125099998
+    }
+  ],
+  "import_provenance": [
+    {
+      "index": 1,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/tmp/swegemma_sandbox_2931f06e-261_zcv417yk/workspace/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_2931f06e-261_zcv417yk/workspace"
+      ]
+    },
+    {
+      "index": 2,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/tmp/swegemma_sandbox_2a5e6f15-7f5_fyy09e1m/workspace/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_2a5e6f15-7f5_fyy09e1m/workspace"
+      ]
+    },
+    {
+      "index": 3,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/tmp/swegemma_sandbox_d6285ab1-6a1_aw_5qzs8/workspace/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_d6285ab1-6a1_aw_5qzs8/workspace"
+      ]
+    },
+    {
+      "index": 4,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/tmp/swegemma_sandbox_91efa73c-cd9_lox4s1w5/workspace/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_91efa73c-cd9_lox4s1w5/workspace"
+      ]
+    },
+    {
+      "index": 5,
+      "modules": {
+        "requests": "/tmp/swegemma_sandbox_ab993cfa-385_l3qwpxwm/workspace/src/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_ab993cfa-385_l3qwpxwm/workspace/src",
+        "/tmp/swegemma_sandbox_ab993cfa-385_l3qwpxwm/workspace"
+      ]
+    },
+    {
+      "index": 6,
+      "modules": {
+        "requests": "/tmp/swegemma_sandbox_ac0caaa4-ae8_dh6j3w7y/workspace/src/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_ac0caaa4-ae8_dh6j3w7y/workspace/src",
+        "/tmp/swegemma_sandbox_ac0caaa4-ae8_dh6j3w7y/workspace"
+      ]
+    },
+    {
+      "index": 7,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/tmp/swegemma_sandbox_a892e733-268_pru5umo2/workspace/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_a892e733-268_pru5umo2/workspace"
+      ]
+    },
+    {
+      "index": 8,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/tmp/swegemma_sandbox_874b463b-8c7_5isio00n/workspace/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_874b463b-8c7_5isio00n/workspace"
+      ]
+    },
+    {
+      "index": 9,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/tmp/swegemma_sandbox_8c7d7392-a9e_9vv6odw4/workspace/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_8c7d7392-a9e_9vv6odw4/workspace"
+      ]
+    },
+    {
+      "index": 10,
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/tmp/swegemma_sandbox_dce7c61d-739_3hjw1k39/workspace/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_dce7c61d-739_3hjw1k39/workspace"
+      ]
+    },
+    {
+      "index": 11,
+      "modules": {
+        "requests": "/tmp/swegemma_sandbox_cb6fb223-720_8z47rv10/workspace/src/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_cb6fb223-720_8z47rv10/workspace/src",
+        "/tmp/swegemma_sandbox_cb6fb223-720_8z47rv10/workspace"
+      ]
+    },
+    {
+      "index": 12,
+      "modules": {
+        "requests": "/tmp/swegemma_sandbox_3bc9f426-68f_949x689o/workspace/src/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      },
+      "path": [
+        "/tmp/swegemma_sandbox_3bc9f426-68f_949x689o/workspace/src",
+        "/tmp/swegemma_sandbox_3bc9f426-68f_949x689o/workspace"
+      ]
+    }
+  ],
+  "interpretation": [
+    "Local source-layout correction is consistently installed for actor and scorer subprocess calls; this run performs scorer-only controls and no model inference.",
+    "Requests reference requests_7205 now passes while its empty control fails; both Requests snapshots import workspace/src/requests.",
+    "fastapi_14266 and requests_6757 reference failures remain uncalibrated. V10/V11 diagnosed missing inline_snapshot and httpbin/certificate failures; V13 bounded private output remains on Kaggle and was not independently re-read here.",
+    "All six task IDs remain in subsequent development comparison denominator. These reference pass counts are not agent accuracy or leaderboard scores.",
+    "Previous V6 and other frozen results retain original environment identity; no retrospective score edits.",
+    "No protected test edits, dependency pins, or TLS bypasses. Hidden Docker equivalence has not been established."
+  ],
+  "validation": {
+    "local_tests": 60,
+    "local_tests_passed": true,
+    "official_subprocess_signature_verified": true
+  }
+}
