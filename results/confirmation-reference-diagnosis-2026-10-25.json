@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-25",
+  "kaggle_version": 21,
+  "status": "all_10_failing_reference_diagnostics_inspected",
+  "source": "Private V21 output/private_diagnostics/reference_NNN.json viewed in Chrome; raw text not published",
+  "rows": [
+    {"task_id":"fastapi_14356","diagnostic_file":"reference_001.json","observed":"missing_module","module":"dirty_equals"},
+    {"task_id":"requests_7328","diagnostic_file":"reference_005.json","observed":"recursive_fixture_dependency","fixture":"httpbin"},
+    {"task_id":"requests_7502","diagnostic_file":"reference_008.json","observed":"recursive_fixture_dependency","fixture":"httpbin"},
+    {"task_id":"fastapi_15745","diagnostic_file":"reference_010.json","observed":"missing_module","module":"inline_snapshot"},
+    {"task_id":"requests_6589","diagnostic_file":"reference_011.json","observed":"recursive_fixture_dependency","fixture":"httpbin"},
+    {"task_id":"requests_7505","diagnostic_file":"reference_014.json","observed":"recursive_fixture_dependency","fixture":"httpbin"},
+    {"task_id":"rich_4070","diagnostic_file":"reference_015.json","observed":"lexer_identity_assertion_mismatch","expected_language":"Python","observed_language":"IPython"},
+    {"task_id":"fastapi_14246","diagnostic_file":"reference_016.json","observed":"missing_module","module":"inline_snapshot"},
+    {"task_id":"fastapi_14361","diagnostic_file":"reference_019.json","observed":"missing_module","module":"inline_snapshot"},
+    {"task_id":"requests_6592","diagnostic_file":"reference_023.json","observed":"recursive_fixture_dependency","fixture":"httpbin"}
+  ],
+  "counts": {"missing_test_modules":4,"recursive_httpbin_fixture":5,"lexer_identity_mismatch":1},
+  "inference": {
+    "requests": "A missing or undiscovered external pytest-httpbin fixture provider is a candidate explanation; inspect installed distribution and pytest11 entry points before installing or changing anything.",
+    "rich": "An IPython/Pygments plugin or version interaction is a candidate explanation; inspect entry points and pinned repository test dependencies. Do not modify expected assertions."
+  },
+  "scope": "Observed blockers in failed reference controls, not proof these are the only blockers. No environment fix has been executed, no new calibration pass is claimed, and no actor or hidden grading environment was modified. Keep V23 frozen."
+}

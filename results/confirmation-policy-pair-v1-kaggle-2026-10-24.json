@@ -92,7 +92,7 @@
     "all_24_retained": true
   },
   "scope": "Partial running frozen comparison; verbose complete, concise incomplete. No promotion, completed comparison or leaderboard-score claim. Arm assignment from frozen sequential loop and ordered scalar stream; raw archive audit pending.",
-  "observed_model_runs": 38,
+  "observed_model_runs": 41,
   "results_by_arm": {
     "verbose": [
       {
@@ -652,14 +652,60 @@
         "duration_seconds": 300.66678712000066,
         "scope": "operational_smoke_not_held_out_or_security_isolation_test",
         "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_4070",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 1,
+        "patch_chars": 3490,
+        "patch_sha256": "6b0502edefeaabda2ce2cd2469ef9c8e7e833b55dde44641c2dbcbc644668271",
+        "changed_paths": [
+          "rich/console.py",
+          "rich/logging.py"
+        ],
+        "tool_calls": 40,
+        "duration_seconds": 306.0597287110013,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "fastapi_14246",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 2,
+        "patch_chars": 734,
+        "patch_sha256": "7d251dac2a950427b55ea535bc9010846d4dc055e97973583bad19c4ae0659ec",
+        "changed_paths": [
+          "repro.py"
+        ],
+        "tool_calls": 20,
+        "duration_seconds": 304.5727800150016,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_6644",
+        "model": "gemma-4-31b-it-qat-w4a16-ct",
+        "resolved": true,
+        "test_exit_code": 0,
+        "patch_chars": 376,
+        "patch_sha256": "05cf7f697b69ca7df68b9d80b2e48d3487ee288667a216747c0a8b063c3bc44b",
+        "changed_paths": [
+          "src/requests/models.py"
+        ],
+        "tool_calls": 18,
+        "duration_seconds": 119.63323534399933,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
       }
     ]
   },
   "latest_observed_checkpoint": {
     "path": "/kaggle/working/gemma-confirmation-policy-v1-latest.zip",
-    "sha256": "4e917fb8473548fd34ad4c2440febec8973f813dac679ab3eeff7cdbd7e75180",
-    "bytes": 891358,
-    "files": 180
+    "sha256": "120b00d6fa921014e078609f38e3f6d60577cabd851c0fbae2a68249090e3106",
+    "bytes": 958045,
+    "files": 192
   },
   "raw_archive_authenticated": false,
   "startup_seconds": 345.86521948200004,

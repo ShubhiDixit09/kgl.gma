@@ -11,18 +11,15 @@
       },
       "candidate": {
         "planned": 24,
-        "resolved": 4,
-        "graded_failures": 10,
-        "unknown_or_missing": 10,
-        "resolution_lower_bound": 0.16666666666666666,
-        "resolution_upper_bound": 0.5833333333333334
+        "resolved": 5,
+        "graded_failures": 12,
+        "unknown_or_missing": 7,
+        "resolution_lower_bound": 0.20833333333333334,
+        "resolution_upper_bound": 0.5
       }
     },
-    "known_pairs": 14,
+    "known_pairs": 17,
     "unknown_pairs": [
-      "rich_4070",
-      "fastapi_14246",
-      "requests_6644",
       "rich_4006",
       "fastapi_14361",
       "requests_7309",
@@ -40,7 +37,8 @@
     ],
     "both_resolved": [
       "rich_3067",
-      "fastapi_14794"
+      "fastapi_14794",
+      "requests_6644"
     ],
     "both_failed": [
       "fastapi_14356",
@@ -51,12 +49,14 @@
       "rich_3675",
       "fastapi_15745",
       "requests_6589",
-      "requests_7505"
+      "requests_7505",
+      "rich_4070",
+      "fastapi_14246"
     ],
     "net_resolved_known_pairs": 1,
     "net_resolved_bounds": [
-      -9,
-      11
+      -6,
+      8
     ],
     "exact_paired_sign_test_two_sided_p": 1.0,
     "sign_test_discordant_pairs": 3,
@@ -74,16 +74,15 @@
       },
       "candidate": {
         "planned": 14,
-        "resolved": 4,
+        "resolved": 5,
         "graded_failures": 4,
-        "unknown_or_missing": 6,
-        "resolution_lower_bound": 0.2857142857142857,
+        "unknown_or_missing": 5,
+        "resolution_lower_bound": 0.35714285714285715,
         "resolution_upper_bound": 0.7142857142857143
       }
     },
-    "known_pairs": 8,
+    "known_pairs": 9,
     "unknown_pairs": [
-      "requests_6644",
       "rich_4006",
       "requests_7309",
       "rich_3052",
@@ -99,7 +98,8 @@
     ],
     "both_resolved": [
       "rich_3067",
-      "fastapi_14794"
+      "fastapi_14794",
+      "requests_6644"
     ],
     "both_failed": [
       "rich_4076",
@@ -108,8 +108,8 @@
     ],
     "net_resolved_known_pairs": 1,
     "net_resolved_bounds": [
-      -5,
-      7
+      -4,
+      6
     ],
     "exact_paired_sign_test_two_sided_p": 1.0,
     "sign_test_discordant_pairs": 3,
@@ -132,7 +132,7 @@
   "promotion_established": false,
   "scope": "Paired development accounting only. A positive delta is not proof of generalization or an official leaderboard score. Repeat frozen policies on untouched tasks before promotion.",
   "status": "partial_running_or_interrupted",
-  "observed_model_runs": 38,
+  "observed_model_runs": 41,
   "planned_model_runs": 48,
   "arm_mapping": {
     "control": "verbose",
