@@ -1,0 +1,21 @@
+{
+  "kaggle_version": 10,
+  "kaggle_id": "361765827",
+  "reference_failures": {
+    "fastapi_14266": {
+      "classification": "test_collection_dependency_error",
+      "observation": "ModuleNotFoundError for inline_snapshot; no verification assertions ran."
+    },
+    "requests_7205": {
+      "classification": "assertion_failure_cause_unresolved",
+      "observation": "One empty-default netrc credentials assertion failed; 205 tests passed and 13 skipped. No environment causality established."
+    },
+    "requests_6757": {
+      "classification": "fixture_setup_and_certificate_errors",
+      "observation": "187 fixture setup errors involving recursive httpbin dependency, plus one mTLS certificate-expired failure; 139 passed, one skipped, one xfailed.",
+      "additional_clue": "Traceback references requests/adapters.py under global dist-packages while tests come from the extracted workspace. Import-origin probe prepared; wrong-source scoring not yet proven by direct probe."
+    }
+  },
+  "scope": "Descriptions of private scorer diagnostics only. Raw test text, reference patches and test patches are excluded. No change to previous actor scores or denominators.",
+  "gpu_comparison": "Prepared, not launched; pause for import provenance diagnosis before spending GPU time."
+}
