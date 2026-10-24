@@ -1,6 +1,6 @@
 {
   "date_ist": "2026-10-24",
-  "status": "running_after_official_agent_validation",
+  "status": "completed_rendered_logs_reviewed_archive_audit_pending",
   "kaggle_version": 6,
   "kaggle_version_id": 361572156,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361572156",
@@ -31,6 +31,195 @@
     "files": 24,
     "scope": "Prepared checkpoint only; will be replaced during execution. Raw ZIP not downloaded or independently audited."
   },
-  "evaluated_task_count_at_this_checkpoint": 0,
-  "results_claim": "No fresh task outcome observed yet."
+  "results_claim": "All twelve rows read from completed Kaggle logs, not an independent raw-archive audit.",
+  "runtime_seconds": 3839.5,
+  "startup_seconds": 263.329296517,
+  "evaluated_task_count": 12,
+  "arms": {
+    "measured_hygiene_three_tools": [
+      {
+        "task_id": "fastapi_14266",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 26,
+        "duration_seconds": 306.58211791400004,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "fastapi_11194",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 28,
+        "duration_seconds": 304.48916171199994,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_3063",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 26,
+        "duration_seconds": 303.55952550100005,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_3905",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": true,
+        "test_exit_code": 0,
+        "patch_chars": 677,
+        "patch_sha256": "ba98ee8c93acae3a6079aa9d22f124aef393de5df860113ccc1046104b187d85",
+        "changed_paths": [
+          "rich/progress.py"
+        ],
+        "tool_calls": 30,
+        "duration_seconds": 306.99246445100016,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_7205",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 18,
+        "duration_seconds": 301.9657130300002,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_6757",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 17,
+        "duration_seconds": 302.0533577770002,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      }
+    ],
+    "tools_only_guarded_five_tools": [
+      {
+        "task_id": "fastapi_14266",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 40,
+        "duration_seconds": 247.7512397239998,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "fastapi_11194",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": 1,
+        "patch_chars": 968,
+        "patch_sha256": "d7a5ebc9aaf0152970df4f276438f29e1c0253b7f612102d862a0144e0c2a3b2",
+        "changed_paths": [
+          "reproduce_issue.py"
+        ],
+        "tool_calls": 40,
+        "duration_seconds": 171.61759778399983,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_3063",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 16,
+        "duration_seconds": 300.91779933299995,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "rich_3905",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": true,
+        "test_exit_code": 0,
+        "patch_chars": 627,
+        "patch_sha256": "9b11a937517697599818f32064a546477f97add4e06b1599405f99209503064f",
+        "changed_paths": [
+          "rich/progress.py"
+        ],
+        "tool_calls": 40,
+        "duration_seconds": 303.69891985600043,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_7205",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 14,
+        "duration_seconds": 300.6903956420001,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      },
+      {
+        "task_id": "requests_6757",
+        "model": "gemma-4-12b-it-qat-w4a16-ct",
+        "resolved": false,
+        "test_exit_code": -1,
+        "patch_chars": 0,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "changed_paths": [],
+        "tool_calls": 40,
+        "duration_seconds": 279.77648847000046,
+        "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+        "execution_status": "completed"
+      }
+    ]
+  },
+  "comparison": {
+    "resolved": {
+      "measured_hygiene_three_tools": 1,
+      "tools_only_guarded_five_tools": 1
+    },
+    "resolved_task_ids": [
+      "rich_3905"
+    ],
+    "paired_net_gain": 0,
+    "empty_patches": 9,
+    "total": 12,
+    "interpretation": "No measured resolution gain from guarded tools in this six-task training screen. Environment calibration pending; empty patches are a separate observed actor failure."
+  },
+  "final_checkpoint": {
+    "sha256": "dd389a5e5af7ff51bc909535f55dc81358f9865dcad7dc580e5c54aae567dd25",
+    "bytes": 336862,
+    "files": 65,
+    "scope": "Printed by completed Kaggle run. Raw ZIP not yet downloaded or independently audited."
+  }
 }
