@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-24",
+  "status": "queued",
+  "kaggle_version": 18,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
+  "notebook": "notebooks/tool-recovery-pair-v1-2026-10-24.ipynb",
+  "protocol": {
+    "status": "prepared_not_runtime_tested",
+    "arms": {
+      "concise": {
+        "agent_sha256": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8",
+        "eval_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+        "instruction_characters": 1083
+      },
+      "concise_recovery": {
+        "agent_sha256": "ccd32ee854518e5f315aa748f78a426c111d89648699762fac7dad08d7a4e6eb",
+        "eval_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+        "instruction_characters": 1736
+      }
+    },
+    "changed_factor": "Additional bounded edit-call recovery instructions only",
+    "environment": "subprocess_source_layout_v3_actor_and_scorer",
+    "task_ids": [
+      "fastapi_14266",
+      "fastapi_11194",
+      "rich_3063",
+      "rich_3905",
+      "requests_7205",
+      "requests_6757"
+    ],
+    "uncalibrated_task_ids": [
+      "fastapi_14266",
+      "requests_6757"
+    ],
+    "fixed": [
+      "31B base",
+      "five built-in tools",
+      "seed 17",
+      "temperature 0.2",
+      "8192 output tokens",
+      "2048 thinking tokens",
+      "thought summaries enabled",
+      "5 minutes",
+      "40 tool calls",
+      "60 turns",
+      "90-second actor commands",
+      "300-second local verification"
+    ],
+    "acceptance": "Compare resolved tasks and total cost, with all six retained. Count rejected calls, repeated calls and source edits from traces; reduced retries alone is not a repair gain. Repeat and evaluate on untouched repositories before promotion.",
+    "scope": "Inspected development tasks only. Parser failure is externally reported, not established as the cause of our current failures. No external prompt or code copied.",
+    "sources": [
+      "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747168",
+      "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/746250",
+      "https://mini-swe-agent.com/latest/advanced/v2_migration/"
+    ]
+  },
+  "hardware": "GPU L4 x4",
+  "internet": "off",
+  "observed_remaining_quota_hours_before_launch": 27,
+  "all_four_draft_code_cells_exactly_verified": true,
+  "official_policy_validation": "Version 17, both exact policy hashes passed schema and model discovery",
+  "environment": "subprocess_source_layout_v3_actor_and_scorer",
+  "model_startup_verified": false,
+  "results": [],
+  "scope": "New queued prompt-only 31B development experiment. No task result, repair gain or official leaderboard submission. Six tasks per arm, including two reference-failing tasks."
+}
