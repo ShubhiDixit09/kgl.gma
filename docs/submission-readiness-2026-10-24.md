@@ -2,6 +2,14 @@
 
 Checked the live competition Rules, Overview, Submissions, submission dialog and pinned Kaggle staff queue announcement in the signed-in account. No submission was sent during this review.
 
+## Latest verified candidate and experiment
+
+V19 completed successfully in 138.1 seconds on CPU. It officially validated the exact 31B verbose policy used in V14, checked deterministic archive integrity and payload roundtrip, and copied it to `/kaggle/working/submission.zip`. The root ZIP is 1,577 bytes with SHA-256 `5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7`. An independent local reconstruction matches this hash; the copy at `dist/submission-31b.zip` was fetched back from GitHub and equals the local bytes. This is separate from auditing the raw V14/V18 experiment archives, which remains incomplete.
+
+V14 finished: 12B resolved 1/6 and 31B 2/6, with one discordant task, three empty patches each and two uncalibrated tasks retained. The paired development report does not establish a reliable general advantage or a hidden score. V18 is running the separate concise versus bounded-recovery policies on four L4 GPUs; 31B startup succeeded. Do not replace the baseline with either experimental policy before reviewing its actual results.
+
+The preferred prepared initial baseline is now V19's exact tested 31B archive; V16's 12B archive remains available. No official submission has been sent. Recheck the submission selector, available daily/pending slot and public-sharing/license requirements immediately before submitting. Do not assume an old selector preview selects the current candidate.
+
 ## Current account and limits
 
 - Rules page explicitly shows accepted rules. Submissions page shows no submissions.
@@ -53,4 +61,4 @@ The main final deadline currently reads 2 December 2026, 23:59 UTC; entry/team d
 
 ## Next decision
 
-Finish official candidate packaging and inspect V14 runtime results. Resolve Kaggle public sharing with the participant's authorization. Choose one exact candidate archive as the initial official baseline; record its digest, submission ID, status, errors and eventual public score. A submitted or queued job is not a scored result. Later changes should be separate versioned submissions, within daily/pending limits, with final selections reviewed before the deadline.
+Candidate packaging and V14 runtime comparison are complete. Resolve Kaggle public sharing with the participant's authorization, including an explicit OSI-approved commercial-use license for original project code while preserving third-party terms. Apache 2.0 is the proposed choice; no license was applied without approval. Recheck the selector and choose the exact V19 31B archive as the initial baseline if approved; record its digest, submission ID, status, errors and eventual public score. A submitted or queued job is not a scored result. Later changes should be separate versioned submissions, within daily/pending limits, with final selections reviewed before the deadline.
