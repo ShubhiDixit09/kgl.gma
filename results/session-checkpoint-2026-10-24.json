@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "recovery_pair_validated_browser_not_responding",
+  "status": "browser_reconnected_model_comparison_completed",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -27,20 +27,20 @@
     "Built and pushed frozen prompt-only bounded edit-call recovery pair, matched GPU notebook, CPU validation notebook and reproducible builders.",
     "V17 official validation passed both exact policy identities. All 60 local tests pass.",
     "Added frozen-notebook-bound archive auditor for V14 and recovery experiments; tests reject altered policy/environment/patch, duplicate journals and false completion. Reports omit private test text.",
-    "All 62 local tests pass. Actual V14 raw archive has not yet been independently audited."
+    "All 62 local tests pass. Actual V14 raw archive has not yet been independently audited.",
+    "Chrome reconnected; read all completed V14 scalar rows and final checkpoint identity. Final ZIP SHA256 fb0f5f4cb524f3243c0dd26e17a37adc260300c8580b69946996410cc002816e, 333480 bytes, 78 payload files; raw ZIP not independently audited."
   ],
-  "current": "Last live V14 observation: 12B arm finished 1/6, three empty patches; 31B server ready in 313.389s and task evaluation started. V17 validates both recovery-policy arms. The V18 draft code was transferred and verified exactly, but the GPU experiment has NOT been launched. Current Chrome reconnection is not responding; no fresher Kaggle task result is verified.",
+  "current": "Chrome reconnected and completed V14 logs inspected. Runtime 3842.9s: 12B 1/6, 31B 2/6, three empty patches each. 31B adds requests_7205 with a source-only patch. No official leaderboard score. V17 recovery policies validated; follow-up GPU experiment still NOT launched.",
   "next": [
-    "Restore Chrome connection; inspect V14 latest logs without restarting the running job.",
-    "If resources permit, finish selecting GPU L4 x4 in the current draft and Save & Run All for the validated recovery pair; record the new run ID before claiming launch.",
-    "Recover the final V14 ZIP and run scripts.audit_policy_experiment against the frozen model-comparison notebook. Do not mistake synthetic audit tests for a real archive audit.",
-    "Public repository notice remains prepared and awaiting explicit authorization. The already validated V16 submission ZIP is unchanged and no submission was sent."
+    "Recover and audit V14 raw archive against the frozen notebook before declaring artifact verification.",
+    "Reopen latest editor, verify transferred recovery-pair code and GPU capacity, then launch a separately versioned experiment.",
+    "Public repository notice remains prepared and awaiting explicit authorization. V16 initial baseline ZIP is validated; V15 also contains the validated 31B ZIP. Choose the next official candidate using completed runtime evidence."
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
   "repository": "https://github.com/ShubhiDixit09/kgl.gma",
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
-  "blocker": "Chrome browser connection is not responding after runtime bindings reset. Need browser connection restored to inspect live Kaggle status and launch the prepared GPU experiment. Public Kaggle announcement authorization is separately still pending; no official leaderboard submission has been made.",
+  "blocker": "Browser access restored. Public Kaggle repository announcement authorization remains pending; no official leaderboard submission has been sent.",
   "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
   "gpu_quota": "V14 GPU run active; CPU draft off. Additional matched GPU experiment is prepared, not started.",
   "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
