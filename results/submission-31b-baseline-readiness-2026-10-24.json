@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-24",
+  "status": "completed",
+  "kaggle_version": 19,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361863642",
+  "runtime_seconds": 138.1,
+  "hardware": "CPU",
+  "notebook": "notebooks/submission-31b-baseline-2026-10-24.ipynb",
+  "all_four_code_cells_exactly_verified": true,
+  "root_submission": {
+    "path": "/kaggle/working/submission.zip",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "bytes": 1577,
+    "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
+    "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+    "eval_config_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+    "members": [
+      "agent.yaml",
+      "eval_config.yaml"
+    ]
+  },
+  "checks": [
+    "Official validate_directory passed",
+    "discover_declared_models matched",
+    "Deterministic ZIP integrity and exact payload roundtrip passed in notebook",
+    "Root copy hash equals validated 31B candidate",
+    "Output tab lists root submission.zip"
+  ],
+  "runtime_evidence": {
+    "kaggle_version": 14,
+    "development_resolved": 2,
+    "development_total": 6,
+    "uncalibrated_tasks": 2,
+    "scope": "Inspected development tasks, no held-out or leaderboard claim"
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0"
+  },
+  "official_competition_submission": false,
+  "remaining": [
+    "Resolve public GitHub sharing/license requirements before official submission",
+    "No independent downloaded ZIP audit yet"
+  ],
+  "scope": "CPU packaging only. Experimental recovery policy is a separate candidate in Version 18."
+}
