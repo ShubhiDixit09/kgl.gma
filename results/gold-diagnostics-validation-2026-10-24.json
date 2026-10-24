@@ -1,0 +1,558 @@
+{
+  "kaggle_version": 10,
+  "kaggle_id": "361765827",
+  "status": "completed_controls_and_schema_validation",
+  "summary": {
+    "manifest": {
+      "task_ids": [
+        "fastapi_14266",
+        "fastapi_11194",
+        "rich_3063",
+        "rich_3905",
+        "requests_7205",
+        "requests_6757"
+      ],
+      "tasks_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+      "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-eval-core": "0.1.0",
+        "adk-submission": "0.2.13",
+        "pytest": "8.4.2",
+        "pydantic": "2.12.3",
+        "starlette": "0.52.1",
+        "httpx": "0.28.1"
+      },
+      "sandbox": "subprocess_default_unchanged",
+      "scope": "Scorer-only controls; no actor, no model serving, no task-specific dependency pins, no hidden-scorer equivalence claim."
+    },
+    "rows": [
+      {
+        "task_id": "fastapi_14266",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 2,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1105,
+              "original_sha256": "f8a3780324971e986e0815a2ace653cea8e51a94f64076079dfd5b5b7db37404",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 8.103442492
+      },
+      {
+        "task_id": "fastapi_11194",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 3992,
+              "original_sha256": "2003bc0d733e39446b1f5ec85b6eeae3095e1842209afbb95aec77a49c0c77f0",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 7.16384738000005
+      },
+      {
+        "task_id": "rich_3063",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 866,
+              "original_sha256": "a1a500d6736427c9eef52098933857bbe1a35ad4f1c7f4a4503e325883d9d9ff",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 4.498384176000059
+      },
+      {
+        "task_id": "rich_3905",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1582,
+              "original_sha256": "c729e62201405cdfba5f10deffee30c633ded1032ce755924c6dd1e352769eaf",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 5.044861571999945
+      },
+      {
+        "task_id": "requests_7205",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1613,
+              "original_sha256": "358159275c9fa92350fdb6087758ccaefa80976633bd570c2381d7ad644a9ab0",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 3.862815462999947
+      },
+      {
+        "task_id": "requests_6757",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 214829,
+              "original_sha256": "e5f00ac46767bd57447bf9a6ede6fa137fa736c5506ab2d27b1cb63ac29ba81f",
+              "truncated": true
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 76.00042624100001
+      },
+      {
+        "task_id": "fastapi_14266",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 2,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1105,
+              "original_sha256": "2aefc4ee938338aa88369fdd368d9fd04afe55166cc2c547f301d7f78b9508e9",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 4.852997751999965
+      },
+      {
+        "task_id": "fastapi_11194",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 220,
+              "original_sha256": "3f7d764a735883969cb7799f4bc820c7b41ccbe256dd26949206de58312db77d",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 4.528041747999964
+      },
+      {
+        "task_id": "rich_3063",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 221,
+              "original_sha256": "7e4cd935a179d52c0c196d82c7a89b54a3105d8196c2094f4edf0f000b2d6256",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 3.4658645260000185
+      },
+      {
+        "task_id": "rich_3905",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 221,
+              "original_sha256": "c95e5fc0d4b2cac2552cb25e2358a874219e38998b200bade9a928f0d921560e",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 4.103990543999998
+      },
+      {
+        "task_id": "requests_7205",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1613,
+              "original_sha256": "780d068aefebf7580bbc8251bb71707b6f4d95ae588b918fa34de64d70b2df0b",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 3.831541498999968
+      },
+      {
+        "task_id": "requests_6757",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 214829,
+              "original_sha256": "6969401a460a0b7299adad78ac571b1d6bc8742c41f8145fa39e3766362eb37a",
+              "truncated": true
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 76.10249713400003
+      }
+    ],
+    "reference_resolved": 3,
+    "reference_total": 6,
+    "empty_resolved": 0,
+    "limits": "An empty-patch control may bypass verification. Reference failures identify uncalibrated tasks, not necessarily agent errors; passing references do not prove the hidden scorer matches."
+  },
+  "validation": {
+    "status": "schema_and_model_discovery_only",
+    "arms": {
+      "verbose": {
+        "validated": true,
+        "declared_models": [
+          "gemma-4-31b-it-qat-w4a16-ct"
+        ],
+        "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b"
+      },
+      "concise": {
+        "validated": true,
+        "declared_models": [
+          "gemma-4-31b-it-qat-w4a16-ct"
+        ],
+        "agent_sha256": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8"
+      }
+    },
+    "attached_configs": [
+      {
+        "path": "/kaggle/input/models/google/gemma-4/other/gemma-4-12b-it-qat-w4a16-ct/2/config.json",
+        "sha256": "ba14713d084391532b285f7c252b954b7c6c0db97f427a9d8fb788edc2949168",
+        "architectures": [
+          "Gemma4UnifiedForConditionalGeneration"
+        ],
+        "model_type": "gemma4_unified",
+        "text_model_type": "gemma4_unified_text",
+        "text_architectures": null,
+        "quant_method": "compressed-tensors"
+      },
+      {
+        "path": "/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2/config.json",
+        "sha256": "b100d85e571c25b688e82919d819253063a1defb0e6cee3b9b1c1fbad99bd0c2",
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "model_type": "gemma4",
+        "text_model_type": "gemma4_text",
+        "text_architectures": null,
+        "quant_method": "compressed-tensors"
+      },
+      {
+        "path": "/kaggle/input/models/google/gemma-4/other/gemma-4-e2b-it-qat-w4a16-ct/2/config.json",
+        "sha256": "d1b2018bd9bd9459ce40b2998c0e32ab7df693053520cfbcdcf47a93cd4410d7",
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "model_type": "gemma4",
+        "text_model_type": "gemma4_text",
+        "text_architectures": null,
+        "quant_method": "compressed-tensors"
+      },
+      {
+        "path": "/kaggle/input/models/google/gemma-4/other/gemma-4-e4b-it-qat-w4a16-ct/2/config.json",
+        "sha256": "7f0cd2d17bdb0d5adc6db8e7168bb9a9aa68a6c4ad879d80ecf83e6819c893d3",
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "model_type": "gemma4",
+        "text_model_type": "gemma4_text",
+        "text_architectures": null,
+        "quant_method": "compressed-tensors"
+      }
+    ]
+  },
+  "scope": "CPU diagnostic repeat, no actor or weight loading. Runtime serving and hidden score not established."
+}
