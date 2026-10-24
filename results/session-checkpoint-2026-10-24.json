@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-24",
+  "status": "checkpoint_before_session_limit",
+  "completed": [
+    "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
+    "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
+    "22-source research ledger including full selected SWE-Gym ablations and public Budget-Fit code",
+    "31B model-only baseline pair and prompt-only concise pair generated with hashes; not executed",
+    "49 CPU tests passed"
+  ],
+  "current": "CPU V9 official harness source inspection launched; no packages installed, no tasks or model loaded. Check its saved output before modifying verification instrumentation.",
+  "next": [
+    "Read V9 evaluator result fields and verification timeout wiring",
+    "Preserve detailed failing reference verification output; diagnose fastapi_14266, requests_7205, requests_6757",
+    "Do not change frozen V6 results or denominator",
+    "Verify actual 31B architecture, official validation and GPU availability before running comparisons",
+    "Use untouched repositories for transfer; inspected six tasks are development data"
+  ],
+  "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
+  "scope": "No model training, improved repair performance, or winning result established."
+}
