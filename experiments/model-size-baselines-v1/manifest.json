@@ -1,0 +1,28 @@
+{
+  "status": "prepared_not_officially_validated_or_executed",
+  "source_agent_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+  "arms": {
+    "12b": {
+      "agent_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+      "model": "gemma-4-12b-it-qat-w4a16-ct"
+    },
+    "31b": {
+      "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+      "model": "gemma-4-31b-it-qat-w4a16-ct"
+    }
+  },
+  "per_task_limits": {
+    "max_time_minutes": 5,
+    "max_tool_calls": 40,
+    "max_turns": 60,
+    "timeout_seconds": 90
+  },
+  "requirements": [
+    "Reference controls in the same environment",
+    "Inspect each attached model config; do not reuse the 12B architecture override blindly",
+    "Official model discovery/validation; record package and hardware identities",
+    "Keep task selection, actor policy, seed and total budget fixed",
+    "Fresh-repository repeated evaluation before claiming transfer"
+  ],
+  "scope": "Model comparison preparation only. No runtime or repair gain established."
+}
