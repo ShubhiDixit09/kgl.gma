@@ -7,10 +7,12 @@
     "22-source research ledger including full selected SWE-Gym ablations and public Budget-Fit code",
     "31B model-only baseline pair and prompt-only concise pair generated with hashes; not executed",
     "49 CPU tests passed",
-    "Both 31B prompt arms packaged reproducibly as submission.zip; ZIP integrity and exact config roundtrip passed. Official/runtime validation still pending."
+    "Both 31B prompt arms packaged reproducibly as submission.zip; ZIP integrity and exact config roundtrip passed. Official/runtime validation still pending.",
+    "Prepared bounded private verification diagnostic capture and notebook; 53 CPU tests pass. New diagnostic adapter has not run against official Kaggle results."
   ],
   "current": "CPU V9 official harness source inspection launched; no packages installed, no tasks or model loaded. Check its saved output before modifying verification instrumentation.",
   "next": [
+    "Use V9 source inspection to confirm exposed result fields; the prepared diagnostics adapter reports missing fields explicitly and cannot reconstruct omitted logs.",
     "Read V9 evaluator result fields and verification timeout wiring",
     "Preserve detailed failing reference verification output; diagnose fastapi_14266, requests_7205, requests_6757",
     "Do not change frozen V6 results or denominator",
