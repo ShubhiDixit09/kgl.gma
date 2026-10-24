@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "queued",
+  "status": "running_model_startup_pending",
   "kaggle_version": 18,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
   "notebook": "notebooks/tool-recovery-pair-v1-2026-10-24.ipynb",
@@ -62,5 +62,12 @@
   "environment": "subprocess_source_layout_v3_actor_and_scorer",
   "model_startup_verified": false,
   "results": [],
-  "scope": "New queued prompt-only 31B development experiment. No task result, repair gain or official leaderboard submission. Six tasks per arm, including two reference-failing tasks."
+  "scope": "Running prompt-only 31B development experiment. Setup and exact policy validation observed; model startup and repair outcomes remain pending. No official leaderboard submission.",
+  "observed_runtime": {
+    "python": "3.12.13",
+    "gpus": "4 x NVIDIA L4, 23034 MiB",
+    "source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
+    "official_agent_validation_both_hashes": true,
+    "environment_prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c"
+  }
 }
