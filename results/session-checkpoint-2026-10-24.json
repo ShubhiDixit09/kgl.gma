@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "browser_reconnected_model_comparison_completed",
+  "status": "recovery_experiment_queued",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -28,13 +28,15 @@
     "V17 official validation passed both exact policy identities. All 60 local tests pass.",
     "Added frozen-notebook-bound archive auditor for V14 and recovery experiments; tests reject altered policy/environment/patch, duplicate journals and false completion. Reports omit private test text.",
     "All 62 local tests pass. Actual V14 raw archive has not yet been independently audited.",
-    "Chrome reconnected; read all completed V14 scalar rows and final checkpoint identity. Final ZIP SHA256 fb0f5f4cb524f3243c0dd26e17a37adc260300c8580b69946996410cc002816e, 333480 bytes, 78 payload files; raw ZIP not independently audited."
+    "Chrome reconnected; read all completed V14 scalar rows and final checkpoint identity. Final ZIP SHA256 fb0f5f4cb524f3243c0dd26e17a37adc260300c8580b69946996410cc002816e, 333480 bytes, 78 payload files; raw ZIP not independently audited.",
+    "V18 Save & Run All accepted; viewer shows Queued with GPU L4 x4. Exact experiment record pushed. No leaderboard submission."
   ],
-  "current": "Chrome reconnected and completed V14 logs inspected. Runtime 3842.9s: 12B 1/6, 31B 2/6, three empty patches each. 31B adds requests_7205 with a source-only patch. No official leaderboard score. V17 recovery policies validated; follow-up GPU experiment still NOT launched.",
+  "current": "V18 concise versus bounded edit-call recovery has been launched and is queued on GPU L4 x4, run ID 361860343. All four draft cells exactly match the frozen GitHub notebook. V14 completed 12B 1/6 and 31B 2/6. Actual V14 ZIP download did not complete, so raw-archive audit remains pending.",
   "next": [
-    "Recover and audit V14 raw archive against the frozen notebook before declaring artifact verification.",
-    "Reopen latest editor, verify transferred recovery-pair code and GPU capacity, then launch a separately versioned experiment.",
-    "Public repository notice remains prepared and awaiting explicit authorization. V16 initial baseline ZIP is validated; V15 also contains the validated 31B ZIP. Choose the next official candidate using completed runtime evidence."
+    "Monitor V18 startup, policy identities and per-task checkpoints; do not claim a recovery gain until both arms finish.",
+    "Recover V14 raw ZIP or perform an explicitly partial transferred-output audit; rendered scalar outcomes alone do not establish archive integrity.",
+    "Inspect current agent traces for actual malformed edit-call failures and policy compliance before promoting further prompt changes.",
+    "Public repository announcement is still awaiting explicit authorization. No official leaderboard submission or score yet."
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
@@ -42,8 +44,8 @@
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
   "blocker": "Browser access restored. Public Kaggle repository announcement authorization remains pending; no official leaderboard submission has been sent.",
   "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
-  "gpu_quota": "V14 GPU run active; CPU draft off. Additional matched GPU experiment is prepared, not started.",
-  "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
+  "gpu_quota": "Kaggle accelerator modal reported 27 hours remaining immediately before V18 launch. Internet off; draft session off.",
+  "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
   "submission_candidate_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361780773",
   "research_review": "research/tool-reliability-review-2026-10-24.md"
 }
