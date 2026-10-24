@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "concise_3_of_6_confirmation_calibrating",
+  "status": "confirmation_48_runs_queued",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -38,15 +38,22 @@
     "Built and tested metadata-only balanced confirmation selector: five tests pass. V20 completed in 24.6s; 24 tasks frozen, eight each FastAPI/Rich/Requests, 13 known exposed IDs excluded. No eligible novel repository tasks; no transfer claim.",
     "V21 CPU reference/empty calibration launched on all 24 frozen tasks, same V3 environment; scalar logging omits private errors. Partial rows saved, reference outcomes pending.",
     "Built and pushed exact verbose/concise 31B GPU confirmation notebook and protocol for 24 tasks. Four cells compile; archive-auditor binding confirms unchanged source pack/environment and exact policy bytes. Prepared, not launched.",
-    "Packaged and pushed dist/submission-31b-concise.zip, 1129 bytes, SHA256 89fb4cf558f83cc76070eb8dcde3e73d2d7653b1f917699c6b5d32e6d84f1f4e; exact policy validation and local ZIP integrity/roundtrip passed. Not promoted or submitted."
+    "Packaged and pushed dist/submission-31b-concise.zip, 1129 bytes, SHA256 89fb4cf558f83cc76070eb8dcde3e73d2d7653b1f917699c6b5d32e6d84f1f4e; exact policy validation and local ZIP integrity/roundtrip passed. Not promoted or submitted.",
+    "V18 full recovery comparison completed in 3576.5s: concise 3/6 versus recovery 3/6 on identical resolved tasks. Concise 140 calls / 1405.897 recorded task seconds; recovery 178 calls / 1677.565 seconds, with scratch files in two passing patches. No recovery repair gain on this screen.",
+    "V18 final backup observed: 57334a488092143d885e35fc15bebc6f377cdb9f52a1e851ce232615ca713254, 312519 bytes, 78 files. Raw ZIP remains independently unaudited.",
+    "V21 completed all 48 controls in 1357.2s: reference 14/24, empty 0/24. Rich 7/8, FastAPI 4/8, Requests 3/8 calibrate. Ten failed references remain flagged in the full panel.",
+    "Added strict calibration summarizer and five passing tests for missing/duplicate/order/boolean/anomaly behavior; complete matrix and interpretation sidecar pushed.",
+    "CPU input-pinning check completed in 10.1s; old V14 search URL attached latest V20 output. Panel-copy hash verified; experiment ZIP absent, so raw archive audit remains pending.",
+    "V22 official wheel source review completed in 21.3s on Python 3.12.13. Confirms local backend skips test dependency setup and inherits host packages; no environment/test/package/TLS changes applied.",
+    "V23 Save & Run All accepted and viewer queued with GPU L4 x4. Exact four code cells verified; 26 quota hours shown before launch; interactive draft off; V18 already successful."
   ],
-  "current": "V18 concise arm completed 3/6; concise_recovery arm remains incomplete. V21 CPU calibration is running for the 24 pre-frozen confirmation tasks. Existing concise candidate packaged separately from V19 verbose baseline. No official leaderboard score.",
+  "current": "V23 frozen verbose-versus-concise comparison is queued on four L4 GPUs for 24 tasks per arm. V18 full comparison and V21 calibration are complete. Plain concise remains the current development candidate with 3/6; recovery has no observed repair gain. No official submission or leaderboard score.",
   "next": [
-    "Collect all remaining V18 recovery rows and checkpoint identities; do not change the running policy.",
-    "Finish V21 calibration; retain all 24 tasks in primary model denominator and flag failed reference controls separately. Private diagnostic text must remain private.",
-    "After current V18 and calibration review, check remaining L4 quota and run notebooks/confirmation-policy-pair-v1-2026-10-24.ipynb. Exact existing verbose versus concise policies only; no prompt tuning on the frozen panel.",
-    "Audit raw experiment archives independently; small submission ZIP checks are not raw V14/V18 archive audits.",
-    "Official submission still awaits explicit original-code license/public-sharing authorization; do not post the prepared notice based on generic continue messages."
+    "Monitor V23 source pack, Python 3.12, exact policy identities, V3 environment and serving startup before claiming execution.",
+    "Collect all 48 V23 model rows with exact arm/task mapping. Report all 24 tasks plus separately flagged 14-task calibrated subset; no replacing failed references.",
+    "Compare paired resolution and recorded costs using scripts/compare_paired_results.py. Do not tune on the consumed confirmation panel or call familiar repositories new-repository transfer.",
+    "Audit raw V14/V18/V23 archives independently when a verified transfer path is available; neither UI scalar text nor small submission ZIP checks prove archive integrity.",
+    "Official submission still awaits explicit license/public-sharing approval. Preserve user root README deletion and separate baseline/candidate archives."
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
@@ -54,10 +61,10 @@
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
   "blocker": "Official submission awaits explicit authorization for Kaggle public-sharing notice and original-code license. GPU experiment itself is running.",
   "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
-  "gpu_quota": "Kaggle accelerator modal reported 27 hours remaining immediately before V18 launch. Internet off; draft session off.",
-  "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
+  "gpu_quota": "26 hours reported before V23 launch. Four L4 GPUs; internet off; draft off. V18 completed before launch.",
+  "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361877884",
   "submission_candidate_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361863642",
-  "research_review": "research/confirmation-evaluation-plan-2026-10-24.md",
+  "research_review": "research/confirmation-calibration-decision-2026-10-24.md",
   "submission_archive": {
     "path": "dist/submission-31b.zip",
     "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
@@ -77,6 +84,10 @@
     "cpu_control_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361869155",
     "freeze_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361868310",
     "gpu_notebook": "notebooks/confirmation-policy-pair-v1-2026-10-24.ipynb",
-    "gpu_status": "prepared_not_launched"
+    "gpu_status": "queued",
+    "gpu_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361877884",
+    "calibrated_tasks": 14,
+    "reference_failed_tasks": 10,
+    "all_24_retained": true
   }
 }
