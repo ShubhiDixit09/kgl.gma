@@ -58,8 +58,11 @@ under a fixed model and policy, and report differing resource allowances rather
 than calling an eight-minute arm an equal-budget improvement. Keep grader
 verification limits fixed across policy arms: changing a setting that also affects
 verification can turn a measurement change into a false actor improvement.
-The public author's claim that `timeout_seconds` also gates scoring tests must
-be checked against the installed harness version, not assumed from a notebook.
+The [executed official-wheel inspection](../results/harness-inspection-2026-10-24.json)
+now resolves this for swegemma 0.2.11: scoring uses the separate verification timeout
+when supplied, and falls back to the command timeout only when absent. Our
+verification timeout is 300 seconds, so a 90-second actor command cap does not
+explain these reference failures. Other harness versions may differ.
 
 The concise-policy candidate should remove repeated process instructions and
 repeated per-edit hygiene overhead, retain source integrity and a final diff
@@ -193,3 +196,21 @@ reported limitation. Novelty and a performance gain remain unestablished.
 
 The practical fallback is a well-calibrated 31B agent with a concise policy.
 A complex mechanism that loses to that baseline should be removed.
+
+## Executed calibration and import provenance
+
+The [CPU diagnostic rerun](../results/gold-diagnostics-validation-2026-10-24.json)
+reproduced 3/6 passing references and 0/6 empty controls. Both 31B declarations
+passed official schema and model discovery, without weight loading. The
+[private-log diagnosis](../results/reference-failure-diagnosis-2026-10-24.json)
+found a missing `inline_snapshot` dependency for FastAPI, a netrc assertion
+failure for one Requests task, and recursive httpbin fixture errors plus an
+expired mTLS certificate for the other. An assertion failure is not automatically
+an environment failure; its cause remains unproven.
+
+A Requests traceback resolves product code under global dist-packages, while
+its tests come from the extracted repository. A scorer-only import probe is
+being run before the unchanged pytest command to establish which source is
+actually loaded. Do not change protected tests, bypass certificates, tune
+per-task dependencies from reference answers, or discard failed tasks to raise
+a score. Establish source provenance before spending GPU time on a new comparison.
