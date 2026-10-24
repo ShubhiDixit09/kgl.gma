@@ -18,9 +18,10 @@
     "V12 explicit source-layout environment correction passed focused positive/negative controls; original scores remain unchanged.",
     "56 CPU tests pass.",
     "V13 all 12 controls completed: reference 4/6, empty 0/6; Requests imports workspace/src in both snapshots; official subprocess API verified.",
-    "60 local CPU tests pass; matched comparison environment V3 builder and notebook pushed to GitHub."
+    "60 local CPU tests pass; matched comparison environment V3 builder and notebook pushed to GitHub.",
+    "V14 12B vLLM startup verified; next backup SHA256 3b6e2c3c83d1c061cf229fc9a71d52e628f1c8a14484ee6838778f7b9ae63533."
   ],
-  "current": "V14 matched 12B/31B comparison launched on GPU L4 x4, Python 3.12.13; source pack exact hash verified and 41 official wheels installed. Model startup and task results pending.",
+  "current": "V14 running on four L4 GPUs: 12B server ready after 231.283s startup, evaluation underway. Both agent configs officially validated. 31B startup and all task outcomes pending.",
   "next": [
     "Monitor V14 per-task journals and backups; verify model startup for both 12B and 31B before comparing outcomes.",
     "Keep six-task denominator and flag two reference-failing tasks. Distinguish setup failures, empty patches, budget exhaustion and genuine repair failures.",
