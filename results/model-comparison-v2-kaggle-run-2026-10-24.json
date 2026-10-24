@@ -65,6 +65,23 @@
           "duration_seconds": 302.3803256969999,
           "scope": "operational_smoke_not_held_out_or_security_isolation_test",
           "execution_status": "completed"
+        },
+        {
+          "task_id": "rich_3905",
+          "model": "gemma-4-12b-it-qat-w4a16-ct",
+          "resolved": true,
+          "test_exit_code": 0,
+          "patch_chars": 852,
+          "patch_sha256": "18ced408d2ad49794087ad4dfe729501ba22bf2c406f6d38d22f547501363a85",
+          "changed_paths": [
+            "output.txt",
+            "rich/progress.py",
+            "test_print.txt"
+          ],
+          "tool_calls": 39,
+          "duration_seconds": 304.707423738,
+          "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+          "execution_status": "completed"
         }
       ],
       "startup_seconds": 231.28336139799998
@@ -113,9 +130,9 @@
     "raw_archive_independently_audited": false
   },
   "partial_observations": {
-    "completed_12b_tasks": 3,
-    "resolved_12b_so_far": 0,
+    "completed_12b_tasks": 4,
+    "resolved_12b_so_far": 1,
     "empty_patches_12b_so_far": 2,
-    "note": "The only nonempty patch so far changes reproduce_issue.py, not the product source. Incomplete development results; all six per arm remain denominator."
+    "note": "rich_3905 passes but changed paths also include output.txt and test_print.txt. fastapi_11194 changes only reproduce_issue.py. Patch hygiene remains weak. Incomplete development results; all six per arm remain denominator."
   }
 }
