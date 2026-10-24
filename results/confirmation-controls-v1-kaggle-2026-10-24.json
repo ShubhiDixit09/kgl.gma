@@ -76,8 +76,48 @@
       "test_exit_code": 1,
       "execution_status": "completed",
       "duration_seconds": 76.41559564499994
+    },
+    {
+      "task_id": "rich_3675",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 5.377171700999952
+    },
+    {
+      "task_id": "fastapi_15745",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 8.906852167000011
+    },
+    {
+      "task_id": "requests_6589",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 68.3958033450001
+    },
+    {
+      "task_id": "rich_3067",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 4.405752548999999
+    },
+    {
+      "task_id": "fastapi_14794",
+      "control": "empty",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 7.874516216000075
     }
   ],
   "scope": "Reference and empty-patch calibration only. No model inference. Outcomes pending; do not substitute easier tasks or drop failures from model denominator. Private diagnostic text excluded from published records.",
-  "recorded_control_rows": 8
+  "recorded_control_rows": 13
 }
