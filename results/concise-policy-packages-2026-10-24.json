@@ -1,0 +1,66 @@
+{
+  "verbose": {
+    "status": "packaged_not_officially_validated_or_run",
+    "archive": "submission.zip",
+    "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
+    "bytes": 1577,
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "files": {
+      "agent.yaml": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+      "eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649"
+    },
+    "prompt": "inline in agent.yaml",
+    "tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "get_status",
+      "submit_patch"
+    ],
+    "adapters": null,
+    "custom_tools_or_skills": null,
+    "envelope": {
+      "files": 2,
+      "unpacked_bytes": 2717,
+      "errors": []
+    },
+    "remaining": [
+      "Official schema/model validation in the competition environment",
+      "Serving architecture and runtime validation",
+      "Calibrated matched evaluation and untouched-repository transfer",
+      "Select and submit only after measured evidence"
+    ]
+  },
+  "concise": {
+    "status": "packaged_not_officially_validated_or_run",
+    "archive": "submission.zip",
+    "sha256": "89fb4cf558f83cc76070eb8dcde3e73d2d7653b1f917699c6b5d32e6d84f1f4e",
+    "bytes": 1129,
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "files": {
+      "agent.yaml": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8",
+      "eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649"
+    },
+    "prompt": "inline in agent.yaml",
+    "tools": [
+      "run_command",
+      "read_file",
+      "edit_file",
+      "get_status",
+      "submit_patch"
+    ],
+    "adapters": null,
+    "custom_tools_or_skills": null,
+    "envelope": {
+      "files": 2,
+      "unpacked_bytes": 1644,
+      "errors": []
+    },
+    "remaining": [
+      "Official schema/model validation in the competition environment",
+      "Serving architecture and runtime validation",
+      "Calibrated matched evaluation and untouched-repository transfer",
+      "Select and submit only after measured evidence"
+    ]
+  }
+}
