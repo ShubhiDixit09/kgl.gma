@@ -1,0 +1,41 @@
+{
+  "status": "prepared_not_officially_validated_or_executed",
+  "source_sha256": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+  "arms": {
+    "verbose": {
+      "agent_sha256": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+      "eval_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+      "instruction_characters": 2143
+    },
+    "concise": {
+      "agent_sha256": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8",
+      "eval_sha256": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+      "instruction_characters": 1083
+    }
+  },
+  "hypothesis": "Removing repeated workflow gates leaves more budget for source repair.",
+  "changed_factor": "instruction only; no forced first-edit deadline",
+  "fixed": [
+    "31B model",
+    "five tools",
+    "seed 17",
+    "temperature 0.2",
+    "8192 output tokens",
+    "2048 thinking tokens",
+    "5 minutes",
+    "40 tool calls",
+    "60 turns",
+    "90 second command limit"
+  ],
+  "decision": "Resolution and total cost determine promotion; empty patches are descriptive only.",
+  "requirements": [
+    "Run reference controls in the exact scoring environment first",
+    "Inspect 31B model architecture and validate with official loader before serving",
+    "Evaluate both arms on the same preregistered tasks and repeated seeds",
+    "Use the six inspected tasks only for development, not unbiased transfer claims",
+    "Do not tune or discard tasks based on actor outcomes",
+    "Confirm any gain on untouched repositories and record setup failures",
+    "Compare 8min/28call allocation separately with fixed scorer verification limits"
+  ],
+  "prior_art": "Research motivation only: research/competitive-review-2026-10-24.md. No external prompt copied."
+}
