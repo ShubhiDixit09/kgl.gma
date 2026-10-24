@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "submission_candidate_ready_public_sharing_authorization_pending",
+  "status": "31b_baseline_running_recovery_pair_validated",
   "completed": [
     "Frozen V6 paired experiment: 1/6 each, 9/12 empty patches; no gain",
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
@@ -22,13 +22,16 @@
     "V14 12B vLLM startup verified; next backup SHA256 3b6e2c3c83d1c061cf229fc9a71d52e628f1c8a14484ee6838778f7b9ae63533.",
     "V15 officially validated and packaged both candidates; discovered nested ZIPs cannot be selected by Notebook submission.",
     "V16 root submission.zip completed and platform preview verified; local rebuild matches bb77e31b6d9ac931aed0e6f5a03ae5b0d65e4bff25b2baa7ed47ed05d72f7ad2.",
-    "Re-read live rules and host queue announcement: one daily attempt, one pending submission, two final selections. Public GitHub competition code must also be shared on Kaggle."
+    "Re-read live rules and host queue announcement: one daily attempt, one pending submission, two final selections. Public GitHub competition code must also be shared on Kaggle.",
+    "Read three larger primary participant studies: teacher comparison, sampling/thinking/tool ablations, and runtime/empty-prompt follow-up; reviewed current mini-SWE-agent interface documentation.",
+    "Built and pushed frozen prompt-only bounded edit-call recovery pair, matched GPU notebook, CPU validation notebook and reproducible builders.",
+    "V17 official validation passed both exact policy identities. All 60 local tests pass."
   ],
-  "current": "V16 CPU packaging completed in 130.7s. Exact 12B ZIP validates and is selectable in Kaggle's submission dialog with Submit enabled; no submission has been sent. V14 matched GPU comparison continues; first three 12B tasks failed (two empty patches, one scratch-only).",
+  "current": "V14 12B arm complete: 1/6, three empty patches. 31B server ready in 313.389s; its evaluations are running. V17 officially validated both concise/recovery policies. Follow-up GPU notebook prepared and transferred to draft, but not launched yet.",
   "next": [
-    "Obtain authorization to publish the prepared Kaggle repository notice, including competition open-source terms. Do not ask again for already-authorized submission/GitHub operations.",
-    "Then submit exact validated 12B baseline from V16, record submission ID/status/score. Do not claim immediate score; queue/pending limits apply.",
-    "Continue V14 12B/31B comparison and use measured runtime/trace outcomes to choose later submissions; keep prior scores and final selections versioned."
+    "Start the validated concise/recovery GPU comparison if resources permit, preserving V14 unchanged.",
+    "Monitor V14 31B results, recover private traces and audit artifacts before selecting further policy changes.",
+    "Public Kaggle repository announcement still needs explicit authorization; the exact V16 baseline ZIP is validated/selectable but no leaderboard submission has been made."
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
   "scope": "No model training, improved repair performance, or winning result established.",
@@ -36,7 +39,8 @@
   "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
   "blocker": "Need explicit authorization to publish prepared repository announcement on Kaggle under public-sharing rule 6(b). Submission itself is already requested, but has not been sent while this rules issue is unresolved.",
   "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion.",
-  "gpu_quota": "V14 GPU L4 x4 launched; duplicate interactive draft stopped. No precise remaining balance independently read after launch.",
+  "gpu_quota": "V14 GPU run active; CPU draft off. Additional matched GPU experiment is prepared, not started.",
   "current_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361776511",
-  "submission_candidate_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361780773"
+  "submission_candidate_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361780773",
+  "research_review": "research/tool-reliability-review-2026-10-24.md"
 }
