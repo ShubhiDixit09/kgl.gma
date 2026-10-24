@@ -1,0 +1,220 @@
+{
+  "kaggle_version": 11,
+  "kaggle_id": "361769669",
+  "status": "all_three_reference_controls_reported",
+  "summary": {
+    "manifest": {
+      "task_ids": [
+        "fastapi_14266",
+        "requests_7205",
+        "requests_6757"
+      ],
+      "tasks_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+      "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-eval-core": "0.1.0",
+        "adk-submission": "0.2.13",
+        "pytest": "8.4.2",
+        "pydantic": "2.12.3",
+        "starlette": "0.52.1",
+        "httpx": "0.28.1"
+      },
+      "sandbox": "subprocess_default_unchanged",
+      "scope": "Scorer-only controls; no actor, no model serving, no task-specific dependency pins, no hidden-scorer equivalence claim."
+    },
+    "rows": [
+      {
+        "task_id": "fastapi_14266",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 2,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1105,
+              "original_sha256": "1da96538937643a4a2859fc03f93701876a20744ada85186c2a2e03d0331441c",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 8.638569662999998
+      },
+      {
+        "task_id": "requests_7205",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1613,
+              "original_sha256": "8f9814b1d48f15a678a1571b315b2cb26ab449535f3948c15e962ace05f3750b",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 3.220711816000062
+      },
+      {
+        "task_id": "requests_6757",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 214829,
+              "original_sha256": "4bd4e6fde51921fc01105724ee755f001bdf310a606642ea4b5552fd0c659098",
+              "truncated": true
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 75.86088172299992
+      }
+    ],
+    "reference_resolved": 0,
+    "reference_total": 3,
+    "empty_resolved": 0,
+    "limits": "An empty-patch control may bypass verification. Reference failures identify uncalibrated tasks, not necessarily agent errors; passing references do not prove the hidden scorer matches."
+  },
+  "probes": [
+    {
+      "index": 1,
+      "exit_code": 0,
+      "executable": "/tmp/swegemma_sandbox_515a928f-988_xvgavxmi/venv/bin/python3",
+      "cwd": "/tmp/swegemma_sandbox_515a928f-988_xvgavxmi/workspace",
+      "path": [
+        "/tmp/swegemma_sandbox_515a928f-988_xvgavxmi/workspace",
+        "/usr/lib/python312.zip",
+        "/usr/lib/python3.12",
+        "/usr/lib/python3.12/lib-dynload",
+        "/tmp/swegemma_sandbox_515a928f-988_xvgavxmi/venv/lib/python3.12/site-packages",
+        "/usr/local/lib/python3.12/dist-packages",
+        "/usr/lib/python3/dist-packages"
+      ],
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/tmp/swegemma_sandbox_515a928f-988_xvgavxmi/workspace/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      }
+    },
+    {
+      "index": 2,
+      "exit_code": 0,
+      "executable": "/tmp/swegemma_sandbox_a4a2c888-c37_omah5ar5/venv/bin/python3",
+      "cwd": "/tmp/swegemma_sandbox_a4a2c888-c37_omah5ar5/workspace",
+      "path": [
+        "/tmp/swegemma_sandbox_a4a2c888-c37_omah5ar5/workspace",
+        "/usr/lib/python312.zip",
+        "/usr/lib/python3.12",
+        "/usr/lib/python3.12/lib-dynload",
+        "/tmp/swegemma_sandbox_a4a2c888-c37_omah5ar5/venv/lib/python3.12/site-packages",
+        "/usr/local/lib/python3.12/dist-packages",
+        "/usr/lib/python3/dist-packages"
+      ],
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      }
+    },
+    {
+      "index": 3,
+      "exit_code": 0,
+      "executable": "/tmp/swegemma_sandbox_19e91727-b86_d8hwr2n0/venv/bin/python3",
+      "cwd": "/tmp/swegemma_sandbox_19e91727-b86_d8hwr2n0/workspace",
+      "path": [
+        "/tmp/swegemma_sandbox_19e91727-b86_d8hwr2n0/workspace",
+        "/usr/lib/python312.zip",
+        "/usr/lib/python3.12",
+        "/usr/lib/python3.12/lib-dynload",
+        "/tmp/swegemma_sandbox_19e91727-b86_d8hwr2n0/venv/lib/python3.12/site-packages",
+        "/usr/local/lib/python3.12/dist-packages",
+        "/usr/lib/python3/dist-packages"
+      ],
+      "modules": {
+        "requests": "/usr/local/lib/python3.12/dist-packages/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      }
+    }
+  ],
+  "source_inspection": {
+    "install_editable_package": "Returns immediately for SubprocessManager/SubprocessSandbox.",
+    "install_test_dependencies": "Returns immediately for SubprocessManager/SubprocessSandbox."
+  },
+  "finding": "Requests resolves to global dist-packages on both Requests snapshots, while their tests come from workspace. FastAPI on its own snapshot resolves to workspace. Source-layout correction is a separate local environment diagnostic, not an actor improvement or hidden-scorer claim."
+}
