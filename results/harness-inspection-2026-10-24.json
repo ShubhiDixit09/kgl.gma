@@ -1,0 +1,35 @@
+{
+  "kaggle_version": 9,
+  "kaggle_id": "361695416",
+  "runtime_seconds": 22.8,
+  "source_members": [
+    {
+      "wheel": "swegemma-0.2.11-py3-none-any.whl",
+      "member": "swegemma/config.py",
+      "sha256": "0cf65965d713a883eaf779652979e281f1fbd3d24707f1bd7e91e054c5069f0b",
+      "characters": 7750,
+      "selected_sections": 1
+    },
+    {
+      "wheel": "swegemma-0.2.11-py3-none-any.whl",
+      "member": "swegemma/evaluate.py",
+      "sha256": "96a46f49267ffcf861f7f90b98efbe828d03f27553ceefce745819028589de1e",
+      "characters": 25197,
+      "selected_sections": 2
+    },
+    {
+      "wheel": "swegemma-0.2.11-py3-none-any.whl",
+      "member": "swegemma/harness/verification.py",
+      "sha256": "99e2a5fdab2be2b5e0388de29080da9d6e7003cf8b53299cda790464f4ecd2aa",
+      "characters": 27196,
+      "selected_sections": 4
+    }
+  ],
+  "findings": [
+    "Official swegemma 0.2.11 TaskResult carries test_output with stdout and stderr.",
+    "Verification passes config.harness.verification_timeout_seconds to sandbox_exec; command timeout is a fallback only when it is None. Our configured verification timeout is 300 seconds, separate from the 90-second actor command limit.",
+    "Normal empty-patch controls with no actor error reach verification; this differs from early exit on actor_error plus empty_patch.",
+    "No model or task evaluation in this source-inspection run."
+  ],
+  "scope": "Read-only inspection of three wheel source members. Does not establish hidden scorer equivalence."
+}
