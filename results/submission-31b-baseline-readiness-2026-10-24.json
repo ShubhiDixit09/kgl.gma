@@ -41,7 +41,22 @@
   "official_competition_submission": false,
   "remaining": [
     "Resolve public GitHub sharing/license requirements before official submission",
-    "No independent downloaded ZIP audit yet"
+    "V14/V18 raw experiment archives still require independent audit"
   ],
-  "scope": "CPU packaging only. Experimental recovery policy is a separate candidate in Version 18."
+  "scope": "CPU packaging only. Experimental recovery policy is a separate candidate in Version 18.",
+  "independent_reconstruction": {
+    "status": "passed",
+    "archive": "dist/submission-31b.zip",
+    "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
+    "bytes": 1577,
+    "github_blob_sha": "25da233d27fbd721662d29ec862bb158bd1a36ea",
+    "remote_github_bytes_equal_local": true,
+    "checks": [
+      "Built independently from literal payloads in frozen CPU notebook",
+      "Local ZIP integrity and exact payload roundtrip passed",
+      "Exact SHA-256 matches Kaggle ROOT_SUBMISSION",
+      "Fetched remote GitHub base64 content equals local ZIP"
+    ],
+    "scope": "Independent deterministic reconstruction; not a downloaded Kaggle artifact audit"
+  }
 }
