@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-25",
+  "status": "completed_static_review",
+  "cpu_python": "3.12.13",
+  "environment_pin": "2026-07-01",
+  "hardware": "CPU",
+  "internet": "off",
+  "version1": {
+    "id": 361936505,
+    "runtime_seconds": 24.0
+  },
+  "version2": {
+    "id": 361937613,
+    "runtime_seconds": 18.6
+  },
+  "official_setup_script": {
+    "member": "sandbox/setup.py",
+    "sha256": "0263995ade90f83c8efa0ab5c7c9b7629696f39bc75274d58fc27ab774568409",
+    "bytes": 13883
+  },
+  "observations": [
+    "Subprocess backend defaults to inherited host packages and skips test dependency installation.",
+    "Official sandbox setup script also rewrites pytest.ini and conftest.py and does not preserve all package version constraints.",
+    "No official setup script was executed; no tests or host packages were changed."
+  ],
+  "scope": "Static source review only; confirms pinned CPU Python3.12 is usable. No repaired calibration result or hidden Docker equivalence."
+}

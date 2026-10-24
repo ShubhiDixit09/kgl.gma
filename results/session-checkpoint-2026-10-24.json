@@ -109,5 +109,30 @@
     ],
     "reference_diagnosis": "All ten reference-failure diagnostics inspected: four missing modules, five recursive httpbin fixtures, one lexer identity mismatch",
     "dependency_inventory": "CPU V2 completed34.8s, zero metadata errors; CPU V3 identities35.0s; CPU V4 snapshot dependency declarations21.8s; CPU V5 separate CPython312 supplemental wheel downloads26.8s, 3/3 groups staged privately, none installed"
+  },
+  "isolation_continuation_2026_10_25": {
+    "status": "two_of_four_interface_groups_passed_requests_compatibility_pending",
+    "pinned_cpu_python": "3.12.13",
+    "completed_setup_reviews": [
+      361936505,
+      361937613
+    ],
+    "initial_probe_id": 361938524,
+    "strict_probe_id": 361938922,
+    "fastapi_missing_modules_import": true,
+    "isolated_python_lexer": true,
+    "requests_httpbin20_ready": false,
+    "requests_httpbin21_ready": false,
+    "requests_failure": "httpbin imports removed werkzeug.http.parse_authorization_header; flasgger0.9.5 also imports Flask JSONEncoder removed in2.3",
+    "prepared_compatibility_candidate": [
+      "Werkzeug==2.3.8",
+      "Flask==2.2.5"
+    ],
+    "compatibility_candidate_runtime_verified": false,
+    "full_reference_controls_rerun": false,
+    "agent_policy_changed": false,
+    "leaderboard_score": null,
+    "tests": "25 available unittests pass",
+    "browser_blocker": "Repeated browser MCP timeouts; compatibility code transfer/save not verified. Inspect acquisition editor and version history before retrying; do not assume a new run exists."
   }
 }
