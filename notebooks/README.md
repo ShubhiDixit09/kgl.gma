@@ -1,5 +1,11 @@
 # Notebooks and run records
 
+## Fresh guarded-tools screen — completed 24 October 2026
+
+[Version 6](https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361572156) completed in 3,839.5 seconds. Both frozen agents resolved 1/6, on `rich_3905`; nine of twelve patches were empty. The guarded arm also included an unsuccessful scratch-only patch on `fastapi_11194`. No resolution improvement was measured. [Full rendered rows and archive audit status](../results/frozen-guarded-tools-v3-kaggle-run-2026-10-24.json).
+
+The [corrected runnable notebook](frozen-guarded-tools-v3-2026-10-24.ipynb) and [CPU packaging check](../scripts/preflight_frozen_notebook.py) preserve both agent hashes. The [archive auditor](../scripts/audit_guarded_suite.py) verifies policy, budget, embedded source and patch identities and keeps missing outcomes in the denominator. All 49 CPU tests passed after these additions. The [reference-patch preflight](../scripts/gold_preflight.py) is scorer-only, uses no model, and must stay out of actor packs; its actual runtime calibration is pending.
+
 ## Edit-interface pilot, 22 October
 
 `tool-interface-pilot-v1-2026-10-22-r1.ipynb` is a self-contained offline
