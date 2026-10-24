@@ -46,3 +46,25 @@ class ScorerImportProbeTests(unittest.IsolatedAsyncioTestCase):
             result = await verification.sandbox_exec('sandbox', 'container', 'python3 -s -m pytest test.py', timeout=300)
         self.assertEqual(result, 'original result')
         self.assertEqual(len(calls), 2)
+
+    async def test_source_layout_variant_is_explicit_and_leaves_other_commands_alone(self):
+        calls = []
+        async def execute(*args, **kwargs):
+            calls.append((args, kwargs))
+            return SimpleNamespace(exit_code=0, stdout='', stderr='')
+        verification = ModuleType('swegemma.harness.verification')
+        verification.sandbox_exec = execute
+        harness = ModuleType('swegemma.harness')
+        harness.verification = verification
+        with tempfile.TemporaryDirectory() as directory, patch.dict(sys.modules, {
+                'swegemma': ModuleType('swegemma'), 'swegemma.harness': harness,
+                'swegemma.harness.verification': verification}):
+            install_probe(directory + '/probe', source_layout=True)
+            await verification.sandbox_exec('sandbox', 'container', 'git status', timeout=90)
+            self.assertEqual(calls[-1], (('sandbox', 'container', 'git status'), {'timeout':90}))
+            await verification.sandbox_exec('sandbox', 'container', 'python3 -s -m pytest test.py', timeout=300)
+            command, options = calls[-1][0][-1], calls[-1][1]
+            self.assertIn('if [ -d src ]', command)
+            self.assertIn('PYTHONPATH=', command)
+            self.assertTrue(command.endswith('python3 -s -m pytest test.py'))
+            self.assertEqual(options, {'timeout':300})
