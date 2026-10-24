@@ -1,0 +1,163 @@
+{
+  "kaggle_version": 12,
+  "kaggle_id": "361771307",
+  "runtime_seconds": 159.2,
+  "status": "focused_positive_negative_controls_passed",
+  "summary": {
+    "manifest": {
+      "task_ids": [
+        "requests_7205"
+      ],
+      "tasks_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+      "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-eval-core": "0.1.0",
+        "adk-submission": "0.2.13",
+        "pytest": "8.4.2",
+        "pydantic": "2.12.3",
+        "starlette": "0.52.1",
+        "httpx": "0.28.1"
+      },
+      "sandbox": "subprocess_source_layout_v2",
+      "scope": "Explicit local source-layout correction; no actor, no dependency or test changes, not hidden-scorer parity."
+    },
+    "rows": [
+      {
+        "task_id": "requests_7205",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 1613,
+              "original_sha256": "ebae8af7ca6681451f694c7d3bfaf1af04734da545725372f49a5852f062c423",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 4.354344370000035
+      },
+      {
+        "task_id": "requests_7205",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "diagnostics": {
+          "result_fields": [
+            "agent_patch",
+            "cost_usd",
+            "duration_seconds",
+            "error_message",
+            "metadata",
+            "repo",
+            "resolved",
+            "status",
+            "task_id",
+            "task_index",
+            "test_exit_code",
+            "test_output",
+            "tool_calls",
+            "total_llm_calls",
+            "total_tokens",
+            "trace",
+            "trace_path"
+          ],
+          "captured": {
+            "test_output": {
+              "original_bytes": 474,
+              "original_sha256": "b6eb2e58a2c1efc7cde7898b22a351055efcbec2691c15e5d0510e487e30726c",
+              "truncated": false
+            }
+          },
+          "status": "captured_private_text"
+        },
+        "duration_seconds": 3.145052625999938
+      }
+    ],
+    "reference_resolved": 1,
+    "reference_total": 1,
+    "empty_resolved": 0,
+    "limits": "An empty-patch control may bypass verification. Reference failures identify uncalibrated tasks, not necessarily agent errors; passing references do not prove the hidden scorer matches."
+  },
+  "probes": [
+    {
+      "index": 1,
+      "source_layout_variant": true,
+      "executable": "/tmp/swegemma_sandbox_1c01daee-cfc_olte1mm0/venv/bin/python3",
+      "cwd": "/tmp/swegemma_sandbox_1c01daee-cfc_olte1mm0/workspace",
+      "path": [
+        "/tmp/swegemma_sandbox_1c01daee-cfc_olte1mm0/workspace/src",
+        "/tmp/swegemma_sandbox_1c01daee-cfc_olte1mm0/workspace",
+        "/usr/lib/python312.zip",
+        "/usr/lib/python3.12",
+        "/usr/lib/python3.12/lib-dynload",
+        "/tmp/swegemma_sandbox_1c01daee-cfc_olte1mm0/venv/lib/python3.12/site-packages",
+        "/usr/local/lib/python3.12/dist-packages",
+        "/usr/lib/python3/dist-packages"
+      ],
+      "modules": {
+        "requests": "/tmp/swegemma_sandbox_1c01daee-cfc_olte1mm0/workspace/src/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      }
+    },
+    {
+      "index": 2,
+      "source_layout_variant": true,
+      "executable": "/tmp/swegemma_sandbox_bf3235a7-3b9_z0jkpzt9/venv/bin/python3",
+      "cwd": "/tmp/swegemma_sandbox_bf3235a7-3b9_z0jkpzt9/workspace",
+      "path": [
+        "/tmp/swegemma_sandbox_bf3235a7-3b9_z0jkpzt9/workspace/src",
+        "/tmp/swegemma_sandbox_bf3235a7-3b9_z0jkpzt9/workspace",
+        "/usr/lib/python312.zip",
+        "/usr/lib/python3.12",
+        "/usr/lib/python3.12/lib-dynload",
+        "/tmp/swegemma_sandbox_bf3235a7-3b9_z0jkpzt9/venv/lib/python3.12/site-packages",
+        "/usr/local/lib/python3.12/dist-packages",
+        "/usr/lib/python3/dist-packages"
+      ],
+      "modules": {
+        "requests": "/tmp/swegemma_sandbox_bf3235a7-3b9_z0jkpzt9/workspace/src/requests/__init__.py",
+        "fastapi": "/usr/local/lib/python3.12/dist-packages/fastapi/__init__.py",
+        "rich": "/usr/local/lib/python3.12/dist-packages/rich/__init__.py",
+        "inline_snapshot": null,
+        "pytest_httpbin": null
+      }
+    }
+  ],
+  "comparison": "V11 unchanged subprocess reference requests_7205 failed while importing global Requests. V12 adds src/ to the scorer Python path: the same reference passes and empty control fails.",
+  "limits": [
+    "Focused single-task local calibration; no actor inference or repair gain.",
+    "Other frozen tasks are not yet revalidated under this environment variant.",
+    "This correction is scorer-only and has not been applied to actor sandbox execution.",
+    "No claim that the hidden Docker scorer shares the subprocess defect; no task/test edits, dependency pins or certificate bypasses."
+  ]
+}
