@@ -2,7 +2,7 @@
   "date": "2026-10-24",
   "kaggle_version": 21,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361869155",
-  "status": "running",
+  "status": "completed",
   "hardware": "CPU",
   "all_four_code_cells_exactly_verified": true,
   "notebook": "notebooks/confirmation-controls-v1-2026-10-24.ipynb",
@@ -399,5 +399,10 @@
     }
   ],
   "scope": "Reference and empty-patch calibration only. No model inference. Outcomes pending; do not substitute easier tasks or drop failures from model denominator. Private diagnostic text excluded from published records.",
-  "recorded_control_rows": 48
+  "recorded_control_rows": 48,
+  "runtime_seconds": 1357.2,
+  "reference_resolved": 14,
+  "reference_total": 24,
+  "empty_resolved": 0,
+  "empty_total": 24
 }
