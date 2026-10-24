@@ -6,7 +6,8 @@
     "CPU V8: all 12 controls reported, reference 3/6, empty 0/6; runtime 371.1 seconds",
     "22-source research ledger including full selected SWE-Gym ablations and public Budget-Fit code",
     "31B model-only baseline pair and prompt-only concise pair generated with hashes; not executed",
-    "49 CPU tests passed"
+    "49 CPU tests passed",
+    "Both 31B prompt arms packaged reproducibly as submission.zip; ZIP integrity and exact config roundtrip passed. Official/runtime validation still pending."
   ],
   "current": "CPU V9 official harness source inspection launched; no packages installed, no tasks or model loaded. Check its saved output before modifying verification instrumentation.",
   "next": [
@@ -17,5 +18,9 @@
     "Use untouched repositories for transfer; inspected six tasks are development data"
   ],
   "storage": "GitHub files and cloud working folder updated. Laptop folder has not been synchronized.",
-  "scope": "No model training, improved repair performance, or winning result established."
+  "scope": "No model training, improved repair performance, or winning result established.",
+  "repository": "https://github.com/ShubhiDixit09/kgl.gma",
+  "objective": "Maximize hidden coding-task resolution by passing protected tests under actual runtime limits.",
+  "blocker": "Chrome Go to Viewer action was rejected because automatic approval review hit the usage limit. V9 output not read; do not bypass the browser approval gate.",
+  "preserve_user_changes": "Repository was renamed to kgl.gma and the root README was removed in d5ee31e. Preserve that deletion."
 }
