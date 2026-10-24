@@ -33,9 +33,10 @@
     },
     {
       "title": "SWE-Gym",
-      "url": "https://proceedings.mlr.press/v267/pan25g.html",
-      "depth": "abstract_and_metadata",
-      "limitation": "Publication abstract and author overview, not full training ablations."
+      "url": "https://arxiv.org/html/2412.21139v1",
+      "depth": "selected_fulltext_sections",
+      "limitation": "Version 1 full text; 100-turn Qwen evaluation, no Gemma reproduction. Self-improvement can regress; Pass@K oracle is not selected Best@K.",
+      "sections": "3, 4.1, actor and verifier ablations"
     },
     {
       "title": "SWE-Replay",
@@ -139,6 +140,20 @@
       "retrieval": "Hugging Face connector",
       "license_metadata": "mit",
       "limitation": "No schema samples or repository-license audit."
+    },
+    {
+      "title": "Budget-Fit Single Agent V5",
+      "url": "https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent?scriptVersionId=355310852",
+      "depth": "rendered_notebook_code_and_results",
+      "retrieval": "Chrome",
+      "limitation": "Public score 0.18 displayed; author timing claims not independently reproduced; 8min/28calls/240s, 31B, thinking4096. Multiple differences from our baseline."
+    },
+    {
+      "title": "Current public leaderboard",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard",
+      "depth": "top_rows_read",
+      "retrieval": "Chrome",
+      "limitation": "Observed top four 0.24 and ranks5-15 0.22 on 2026-10-24; rounded public subset scores; not comparable with our six-task diagnostic."
     }
   ]
 }
