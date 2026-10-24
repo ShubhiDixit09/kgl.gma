@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-24",
+  "status": "packaged_not_promoted",
+  "archive": "dist/submission-31b-concise.zip",
+  "sha256": "89fb4cf558f83cc76070eb8dcde3e73d2d7653b1f917699c6b5d32e6d84f1f4e",
+  "bytes": 1129,
+  "members": {
+    "agent.yaml": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8",
+    "eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649"
+  },
+  "official_policy_validation": "Exact policy bytes passed in V17 and V18; local archive integrity/roundtrip passed. No independent official ZIP ingestion yet.",
+  "runtime_evidence": {
+    "version": 18,
+    "arm": "concise",
+    "resolved": 3,
+    "total": 6,
+    "locally_uncalibrated_tasks": 2
+  },
+  "promotion": "Wait for recovery comparison and larger frozen panel; preserve V19 baseline separately.",
+  "official_submission": false,
+  "scope": "Development candidate, not leaderboard score or reliable generalization claim."
+}
