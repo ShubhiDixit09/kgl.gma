@@ -1,5 +1,7 @@
 # Research notes
 
+The [24 October competitive review](competitive-review-2026-10-24.md) is the latest research checkpoint. It records direct competition comparisons, calibration concerns, model trade-offs, training data and the next acceptance gates. Its [source ledger](sources-competitive-2026-10-24.json) records reading scope; it supplements the older generated bibliography.
+
 The [recovery notes](recovery-research-2026-10-22.md) explain the current direction:
 an agent can restore a file and still carry forward conclusions from the discarded
 edit. They cover the closest prior work, the unresolved questions and the proposed
