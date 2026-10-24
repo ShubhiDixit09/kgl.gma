@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "running_model_startup_pending",
+  "status": "running",
   "kaggle_version": 18,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
   "notebook": "notebooks/tool-recovery-pair-v1-2026-10-24.ipynb",
@@ -60,14 +60,33 @@
   "all_four_draft_code_cells_exactly_verified": true,
   "official_policy_validation": "Version 17, both exact policy hashes passed schema and model discovery",
   "environment": "subprocess_source_layout_v3_actor_and_scorer",
-  "model_startup_verified": false,
-  "results": [],
-  "scope": "Running prompt-only 31B development experiment. Setup and exact policy validation observed; model startup and repair outcomes remain pending. No official leaderboard submission.",
+  "model_startup_verified": true,
+  "results": [
+    {
+      "arm": "concise",
+      "task_id": "fastapi_14266",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 2,
+      "patch_chars": 491,
+      "patch_sha256": "4289c5a1e4b40b0896f27af1f262086318acd9d96dcfd3b6b18c37ef58d37a0f",
+      "changed_paths": [
+        "repro.py"
+      ],
+      "tool_calls": 36,
+      "duration_seconds": 308.38781174200005,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    }
+  ],
+  "scope": "Running prompt-only 31B development experiment. Exact policies and V3 environment observed; 31B serving verified. Partial control-arm outcomes only; candidate arm not yet observed. No official leaderboard submission.",
   "observed_runtime": {
     "python": "3.12.13",
     "gpus": "4 x NVIDIA L4, 23034 MiB",
     "source_pack_sha256": "74107389402d7aaacb683233e57e77de1944bcfc11e541ccfd7ca19c68ab7af3",
     "official_agent_validation_both_hashes": true,
     "environment_prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c"
-  }
+  },
+  "startup_seconds": 349.89842568299997,
+  "current_arm": "concise"
 }
