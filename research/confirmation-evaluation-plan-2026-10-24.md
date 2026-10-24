@@ -1,6 +1,6 @@
 # Verify improvement beyond the repeatedly inspected six tasks
 
-The current improvement hypothesis is that the existing concise 31B policy reaches useful source edits more reliably and sooner than the existing verbose 31B policy. This is a prompt comparison, not a new architecture or a claim of novelty. During V18 the concise control repaired `fastapi_11194`, `rich_3905` and `requests_7205` among its first five tasks. The earlier V14 verbose arm repaired the latter two. These are provisional development observations from different runs, not a concurrent verbose/concise causal comparison.
+The current improvement hypothesis is that the existing concise 31B policy reaches useful source edits more reliably and sooner than the existing verbose 31B policy. This is a prompt comparison, not a new architecture or a claim of novelty. The V18 concise control completed all six tasks and repaired `fastapi_11194`, `rich_3905` and `requests_7205` (3/6). The earlier V14 verbose arm repaired the latter two (2/6). These are development observations from different runs, not a concurrent verbose/concise causal comparison. The full V18 recovery comparison is still incomplete.
 
 Repeated failures still produce scratch-only patches. Adding more emphatic instructions to the same tasks is weak evidence of progress: older policies already requested early edits and budget checks. The immediate next step is a larger frozen comparison of the two existing policies, before choosing another mechanism or training objective.
 
