@@ -12,16 +12,14 @@
       "candidate": {
         "planned": 6,
         "resolved": 3,
-        "graded_failures": 2,
-        "unknown_or_missing": 1,
+        "graded_failures": 3,
+        "unknown_or_missing": 0,
         "resolution_lower_bound": 0.5,
-        "resolution_upper_bound": 0.6666666666666666
+        "resolution_upper_bound": 0.5
       }
     },
-    "known_pairs": 5,
-    "unknown_pairs": [
-      "requests_6757"
-    ],
+    "known_pairs": 6,
+    "unknown_pairs": [],
     "candidate_only_repairs": [],
     "control_only_repairs": [],
     "both_resolved": [
@@ -31,12 +29,13 @@
     ],
     "both_failed": [
       "fastapi_14266",
-      "rich_3063"
+      "rich_3063",
+      "requests_6757"
     ],
     "net_resolved_known_pairs": 0,
     "net_resolved_bounds": [
-      -1,
-      1
+      0,
+      0
     ],
     "exact_paired_sign_test_two_sided_p": 1.0,
     "sign_test_discordant_pairs": 0,
@@ -90,5 +89,5 @@
   "raw_archive_authenticated": false,
   "promotion_established": false,
   "scope": "Paired development accounting only. A positive delta is not proof of generalization or an official leaderboard score. Repeat frozen policies on untouched tasks before promotion.",
-  "scalar_input_sha256": "3602b284e1ac7a5eec6d32bce1c5983857aa353fa23fea570b378577daae4d30"
+  "scalar_input_sha256": "2a3b10ee4a0f6d7b78654a9d31098c220c5f43bc72f70204dc11d18750935dd0"
 }
