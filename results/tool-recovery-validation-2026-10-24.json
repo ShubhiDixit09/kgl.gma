@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-24",
+  "status": "completed_schema_validation_only",
+  "kaggle_version": 17,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361785779",
+  "arms": {
+    "concise": {
+      "agent_sha256": "2fe28be523d3ce03b0457cc6a68f9c2776017c8ffa747d8aba2c886d345ea3b8",
+      "official_validation": true,
+      "declared_model": "gemma-4-31b-it-qat-w4a16-ct"
+    },
+    "concise_recovery": {
+      "agent_sha256": "ccd32ee854518e5f315aa748f78a426c111d89648699762fac7dad08d7a4e6eb",
+      "official_validation": true,
+      "declared_model": "gemma-4-31b-it-qat-w4a16-ct"
+    }
+  },
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0"
+  },
+  "observed_validation_seconds": 118.1,
+  "scope": "No weights loaded or actor inference; no repair gain or leaderboard submission. Both exact policies pass official directory and declared-model checks."
+}
