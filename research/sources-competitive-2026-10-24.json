@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-24",
+  "report": "competitive-review-2026-10-24.md",
+  "scope": "Primary sources and participant reports; no independent reproduction of external results.",
+  "sources": [
+    {
+      "title": "SWE-Edit",
+      "url": "https://arxiv.org/html/2604.26102v2",
+      "depth": "selected_fulltext_sections",
+      "sections": "3, 4.1-4.4; limits",
+      "limitation": "Mixed model roles and Qwen editor; not directly admissible Gemma recipe."
+    },
+    {
+      "title": "Agentless",
+      "url": "https://arxiv.org/html/2407.01489v2",
+      "depth": "selected_fulltext_sections",
+      "sections": "3.1-3.3, 4",
+      "limitation": "Large candidate/test sampling differs from fixed runtime."
+    },
+    {
+      "title": "SWE-smith",
+      "url": "https://arxiv.org/html/2504.21798v1",
+      "depth": "selected_fulltext_sections",
+      "sections": "2, 3, 4.1, F.1-F.2",
+      "limitation": "Full fine-tuning multiple H100s; tool format differs."
+    },
+    {
+      "title": "SWE-RL",
+      "url": "https://arxiv.org/html/2502.18449v1",
+      "depth": "selected_fulltext_sections",
+      "sections": "2.1-2.2, 3.1",
+      "limitation": "70B training, similarity reward, 500 candidate evaluation; not comparable runtime."
+    },
+    {
+      "title": "SWE-Gym",
+      "url": "https://proceedings.mlr.press/v267/pan25g.html",
+      "depth": "abstract_and_metadata",
+      "limitation": "Publication abstract and author overview, not full training ablations."
+    },
+    {
+      "title": "SWE-Replay",
+      "url": "https://arxiv.org/abs/2601.22129",
+      "depth": "abstract_and_metadata",
+      "limitation": "Full methods not read."
+    },
+    {
+      "title": "Scaling Test-Time Compute for Agentic Coding",
+      "url": "https://arxiv.org/abs/2604.16529",
+      "depth": "abstract_and_metadata",
+      "limitation": "HTML retrieval failed; abstract only."
+    },
+    {
+      "title": "Budget-Aware Tool Use Enables Effective Agent Scaling",
+      "url": "https://research.google/pubs/cost-effective-agent-test-time-scaling/",
+      "depth": "abstract_and_metadata",
+      "limitation": "Search-agent setting; no Gemma repair reproduction."
+    },
+    {
+      "title": "SWE-agent ACI",
+      "url": "https://swe-agent.com/1.0/background/aci/",
+      "depth": "relevant_methods_results_read",
+      "limitation": "Design motivation, not evidence of gain here."
+    },
+    {
+      "title": "mini-SWE-agent",
+      "url": "https://mini-swe-agent.com/latest/",
+      "depth": "repository_readme_reviewed",
+      "limitation": "Minimal-system counterpoint; scores model-dependent."
+    },
+    {
+      "title": "Gold-patch calibration report",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751487",
+      "depth": "relevant_methods_results_read",
+      "retrieval": "Chrome",
+      "limitation": "Participant report; calibration includes gold-derived task pins."
+    },
+    {
+      "title": "Gold-patch executed notebook",
+      "url": "https://www.kaggle.com/code/zbigniewkirchner/gemma-4-agent-do-gold-patches-pass-locally",
+      "depth": "selected_fulltext_sections",
+      "retrieval": "Chrome",
+      "limitation": "Selected full rendered code/results read, not reproduced."
+    },
+    {
+      "title": "Model comparison",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/750974",
+      "depth": "relevant_methods_results_read",
+      "retrieval": "Chrome",
+      "limitation": "Participant A100 comparison; L4 comment unequal caps."
+    },
+    {
+      "title": "Public competition entry",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751973",
+      "depth": "relevant_methods_results_read",
+      "retrieval": "Chrome",
+      "limitation": "Participant local/leaderboard mismatch, best reported 0.17."
+    },
+    {
+      "title": "Public entry source",
+      "url": "https://github.com/rodriguescarson/gemma-swe-agent/tree/e96bc9b038287a1416ef146612168b6248c548a4",
+      "depth": "selected_fulltext_sections",
+      "sections": "sub2 system prompt, sub3 root config, repair ablation results, sandbox_setup",
+      "limitation": "Selected code reviewed; no code reused; repository license not independently located."
+    },
+    {
+      "title": "Current scorer questions",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/752017",
+      "depth": "relevant_methods_results_read",
+      "retrieval": "Chrome",
+      "limitation": "Participant questions/reply, not host confirmation."
+    },
+    {
+      "title": "Small-model bonus",
+      "url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/751104",
+      "depth": "relevant_methods_results_read",
+      "retrieval": "Chrome",
+      "limitation": "Host announcement, E2B/E4B selected final submission required."
+    },
+    {
+      "title": "SWE-smith Python dataset",
+      "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-py",
+      "depth": "abstract_and_metadata",
+      "retrieval": "Hugging Face connector",
+      "license_metadata": "mit",
+      "limitation": "Card/metadata only; no pinned dataset revision or download."
+    },
+    {
+      "title": "SWE-smith trajectories",
+      "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories",
+      "depth": "abstract_and_metadata",
+      "retrieval": "Hugging Face connector",
+      "license_metadata": "mit",
+      "limitation": "No tool-format replay or teacher-output license analysis."
+    },
+    {
+      "title": "SWE-Gym dataset",
+      "url": "https://huggingface.co/datasets/SWE-Gym/SWE-Gym",
+      "depth": "abstract_and_metadata",
+      "retrieval": "Hugging Face connector",
+      "license_metadata": "mit",
+      "limitation": "No schema samples or repository-license audit."
+    }
+  ]
+}
