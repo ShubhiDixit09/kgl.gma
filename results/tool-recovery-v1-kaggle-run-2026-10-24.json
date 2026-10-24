@@ -1,6 +1,6 @@
 {
   "date": "2026-10-24",
-  "status": "running",
+  "status": "comparison_completed_final_checkpoint_pending",
   "kaggle_version": 18,
   "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361860343",
   "notebook": "notebooks/tool-recovery-pair-v1-2026-10-24.ipynb",
@@ -155,9 +155,101 @@
       "duration_seconds": 296.0215504380001,
       "scope": "operational_smoke_not_held_out_or_security_isolation_test",
       "execution_status": "completed"
+    },
+    {
+      "arm": "concise_recovery",
+      "task_id": "fastapi_14266",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": -1,
+      "patch_chars": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_paths": [],
+      "tool_calls": 31,
+      "duration_seconds": 301.41015408199974,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise_recovery",
+      "task_id": "fastapi_11194",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 2136,
+      "patch_sha256": "0833c9347c58e0046010f252af49bab8c70e95747250be74805b5373ecaa175f",
+      "changed_paths": [
+        "fastapi/dependencies/utils.py",
+        "reproduce_issue.py"
+      ],
+      "tool_calls": 34,
+      "duration_seconds": 304.42240916699984,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise_recovery",
+      "task_id": "rich_3063",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": -1,
+      "patch_chars": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_paths": [],
+      "tool_calls": 18,
+      "duration_seconds": 300.9105985420001,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise_recovery",
+      "task_id": "rich_3905",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 1591,
+      "patch_sha256": "33f4c213a28a5f7471c96ebea9577b469a1f7cf9acde611b3c125f477dacae72",
+      "changed_paths": [
+        "repro.py",
+        "rich/progress.py"
+      ],
+      "tool_calls": 40,
+      "duration_seconds": 260.67489943600003,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise_recovery",
+      "task_id": "requests_7205",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": true,
+      "test_exit_code": 0,
+      "patch_chars": 503,
+      "patch_sha256": "f4b89587585b3006e785098a52572c3e122714517345c33c587af4160d33b58e",
+      "changed_paths": [
+        "src/requests/utils.py"
+      ],
+      "tool_calls": 17,
+      "duration_seconds": 217.5086975889999,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
+    },
+    {
+      "arm": "concise_recovery",
+      "task_id": "requests_6757",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "resolved": false,
+      "test_exit_code": 2,
+      "patch_chars": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed_paths": [],
+      "tool_calls": 38,
+      "duration_seconds": 292.638164513,
+      "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+      "execution_status": "completed"
     }
   ],
-  "scope": "Concise control arm completed 3/6 on inspected development tasks, including two locally reference-failing tasks retained in denominator. Historical verbose V14 2/6 is context, not a concurrent causal control. Recovery arm and full comparison remain incomplete. No official leaderboard score.",
+  "scope": "Completed 6-task paired development comparison: concise 3/6 and concise_recovery 3/6, identical resolved task IDs. No measured recovery repair gain. Recovery used more calls/time and included scratch files in two passing patches. Two reference-failing tasks retained. Final checkpoint verification and raw archive audit pending; no leaderboard score.",
   "observed_runtime": {
     "python": "3.12.13",
     "gpus": "4 x NVIDIA L4, 23034 MiB",
@@ -166,7 +258,7 @@
     "environment_prefix_sha256": "463d5846a4f7568970b1213fb28e78bd79aff24c00302b66b9d8f4bfa37c761c"
   },
   "startup_seconds": 349.89842568299997,
-  "current_arm": "concise_recovery_pending_or_running",
+  "current_arm": null,
   "arm_summaries": {
     "concise": {
       "completed": true,
@@ -178,10 +270,14 @@
       "recorded_task_duration_seconds": 1405.896807981
     },
     "concise_recovery": {
-      "completed": false,
-      "recorded": 0,
+      "completed": true,
+      "resolved": 3,
       "total": 6,
-      "unknown_or_missing": 6
+      "recorded": 6,
+      "empty_patches": 3,
+      "recorded_tool_calls": 178,
+      "recorded_task_duration_seconds": 1677.5649233289996
     }
-  }
+  },
+  "decision": "Keep plain concise as the current development candidate; do not promote recovery instructions from this screen."
 }
