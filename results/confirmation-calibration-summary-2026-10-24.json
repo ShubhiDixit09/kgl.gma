@@ -1,0 +1,213 @@
+{
+  "planned_tasks": 24,
+  "planned_control_rows": 48,
+  "recorded_control_rows": 48,
+  "missing_control_rows": 0,
+  "all_control_rows_recorded": true,
+  "known_control_outcomes": 48,
+  "all_control_outcomes_known": true,
+  "counts": {
+    "calibrated": 14,
+    "reference_failed": 10,
+    "negative_control_anomaly": 0,
+    "unknown_or_incomplete": 0
+  },
+  "has_negative_control_anomaly": false,
+  "by_repo": {
+    "Textualize/rich": {
+      "planned": 8,
+      "calibrated": 7,
+      "reference_failed": 1,
+      "negative_control_anomaly": 0,
+      "unknown_or_incomplete": 0
+    },
+    "fastapi/fastapi": {
+      "planned": 8,
+      "calibrated": 4,
+      "reference_failed": 4,
+      "negative_control_anomaly": 0,
+      "unknown_or_incomplete": 0
+    },
+    "psf/requests": {
+      "planned": 8,
+      "calibrated": 3,
+      "reference_failed": 5,
+      "negative_control_anomaly": 0,
+      "unknown_or_incomplete": 0
+    }
+  },
+  "task_matrix": [
+    {
+      "task_id": "fastapi_14356",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "requests_7427",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "rich_4076",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "fastapi_14372",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "requests_7328",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "rich_4077",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "fastapi_15588",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "requests_7502",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "rich_3675",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "fastapi_15745",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "requests_6589",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "rich_3067",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "fastapi_14794",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "requests_7505",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "rich_4070",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "fastapi_14246",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "requests_6644",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "rich_4006",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "fastapi_14361",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "requests_7309",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "rich_3052",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "fastapi_9753",
+      "repo": "fastapi/fastapi",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    },
+    {
+      "task_id": "requests_6592",
+      "repo": "psf/requests",
+      "empty_resolved": false,
+      "reference_resolved": false,
+      "calibration_status": "reference_failed"
+    },
+    {
+      "task_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "empty_resolved": false,
+      "reference_resolved": true,
+      "calibration_status": "calibrated"
+    }
+  ],
+  "primary_model_denominator": 24,
+  "interpretation": "A passing reference and failing empty control calibrate a task locally. Reference failures stay flagged in the full model denominator. A passing empty control requires scorer investigation. Unknown outcomes are never failures or passes.",
+  "raw_archive_authenticated": false,
+  "scope": "Frozen-panel calibration accounting only; private error/test text omitted. No hidden-scorer parity or model-performance claim."
+}
