@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-24",
+  "status": "completed",
+  "kaggle_version": 15,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361779613",
+  "runtime_seconds": 137.2,
+  "candidates": [
+    {
+      "status": "official_schema_and_model_discovery_validated",
+      "archive": "/kaggle/working/submission-candidates/12b/submission.zip",
+      "sha256": "bb77e31b6d9ac931aed0e6f5a03ae5b0d65e4bff25b2baa7ed47ed05d72f7ad2",
+      "bytes": 1577,
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "files": {
+        "agent.yaml": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+        "eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649"
+      },
+      "tools": [
+        "run_command",
+        "read_file",
+        "edit_file",
+        "get_status",
+        "submit_patch"
+      ],
+      "adapters": null,
+      "custom_code": null,
+      "scope": "No inference, reference controls or leaderboard submission in this notebook."
+    },
+    {
+      "status": "official_schema_and_model_discovery_validated",
+      "archive": "/kaggle/working/submission-candidates/31b/submission.zip",
+      "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
+      "bytes": 1577,
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "files": {
+        "agent.yaml": "d5eeed34526faa4dfff7d2f12fd87986f60727a738de6d50bdffc2ac1477cd6b",
+        "eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649"
+      },
+      "tools": [
+        "run_command",
+        "read_file",
+        "edit_file",
+        "get_status",
+        "submit_patch"
+      ],
+      "adapters": null,
+      "custom_code": null,
+      "scope": "No inference, reference controls or leaderboard submission in this notebook."
+    }
+  ],
+  "packages": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0"
+  },
+  "submission_sent": false,
+  "platform_check": "Kaggle Notebook submission selector rejects this version because both candidate ZIPs are nested. Version 16 copies the selected exact ZIP to /kaggle/working/submission.zip.",
+  "scope": "Official directory/model validation, deterministic ZIP roundtrip and integrity checks only. No serving, agent task inference, or leaderboard score."
+}
