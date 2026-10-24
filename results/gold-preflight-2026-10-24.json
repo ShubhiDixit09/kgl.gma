@@ -1,14 +1,164 @@
 {
   "date_ist": "2026-10-24",
-  "status": "version_7_setup_failure_before_controls_corrected_source_prepared",
-  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361690822",
-  "kaggle_version": 7,
-  "runtime_seconds": 16.4,
+  "status": "version_8_all_twelve_controls_reported",
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361692557",
+  "kaggle_version": 8,
   "accelerator": "None (CPU)",
-  "environment": "Pin to original environment (2026-07-01), internet off",
-  "control_results": [],
-  "error": "FileNotFoundError: nvidia-smi absent in CPU image",
-  "correction": "GPU diagnostic is now guarded with shutil.which; corrected prefix executed successfully without NVIDIA tooling.",
-  "notebook": "notebooks/gold-preflight-2026-10-24.ipynb",
-  "scope": "No reference patch has yet been evaluated in this attempt. Not a calibration result."
+  "draft_environment_selection": "Pin to original environment (2026-07-01), internet off",
+  "viewer_environment_label": "Latest Container Image",
+  "environment_caveat": "CPU image is not asserted byte-identical to the earlier GPU environment. Python 3.12.13 and installed package versions are recorded below.",
+  "summary": {
+    "manifest": {
+      "task_ids": [
+        "fastapi_14266",
+        "fastapi_11194",
+        "rich_3063",
+        "rich_3905",
+        "requests_7205",
+        "requests_6757"
+      ],
+      "tasks_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+      "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+      "packages": {
+        "swegemma": "0.2.11",
+        "adk-eval-core": "0.1.0",
+        "adk-submission": "0.2.13",
+        "pytest": "8.4.2",
+        "pydantic": "2.12.3",
+        "starlette": "0.52.1",
+        "httpx": "0.28.1"
+      },
+      "sandbox": "subprocess_default_unchanged",
+      "scope": "Scorer-only controls; no actor, no model serving, no task-specific dependency pins, no hidden-scorer equivalence claim."
+    },
+    "rows": [
+      {
+        "task_id": "fastapi_14266",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 2,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 9.161258836000002
+      },
+      {
+        "task_id": "fastapi_11194",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 8.46459526800004
+      },
+      {
+        "task_id": "rich_3063",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 5.4421998469999835
+      },
+      {
+        "task_id": "rich_3905",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 5.050176307000015
+      },
+      {
+        "task_id": "requests_7205",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 3.7846555370000488
+      },
+      {
+        "task_id": "requests_6757",
+        "control": "empty",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 76.20703391500001
+      },
+      {
+        "task_id": "fastapi_14266",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 2,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 6.134607557999971
+      },
+      {
+        "task_id": "fastapi_11194",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 4.727035507999972
+      },
+      {
+        "task_id": "rich_3063",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 3.500646614000061
+      },
+      {
+        "task_id": "rich_3905",
+        "control": "reference",
+        "resolved": true,
+        "test_exit_code": 0,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 3.9301156429999082
+      },
+      {
+        "task_id": "requests_7205",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 3.3858427620000384
+      },
+      {
+        "task_id": "requests_6757",
+        "control": "reference",
+        "resolved": false,
+        "test_exit_code": 1,
+        "error": "",
+        "execution_status": "completed",
+        "duration_seconds": 75.6605342869999
+      }
+    ],
+    "reference_resolved": 3,
+    "reference_total": 6,
+    "empty_resolved": 0,
+    "limits": "An empty-patch control may bypass verification. Reference failures identify uncalibrated tasks, not necessarily agent errors; passing references do not prove the hidden scorer matches."
+  },
+  "interpretation": "Three of six reference patches failed in the unchanged CPU subprocess evaluator. Diagnose verification logs before policy tuning. No retroactive reclassification or denominator change to frozen V6 actor results.",
+  "previous_attempt": {
+    "date_ist": "2026-10-24",
+    "status": "version_7_setup_failure_before_controls_corrected_source_prepared",
+    "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-research-pinned-official-smoke?scriptVersionId=361690822",
+    "kaggle_version": 7,
+    "runtime_seconds": 16.4,
+    "accelerator": "None (CPU)",
+    "environment": "Pin to original environment (2026-07-01), internet off",
+    "control_results": [],
+    "error": "FileNotFoundError: nvidia-smi absent in CPU image",
+    "correction": "GPU diagnostic is now guarded with shutil.which; corrected prefix executed successfully without NVIDIA tooling.",
+    "notebook": "notebooks/gold-preflight-2026-10-24.ipynb",
+    "scope": "No reference patch has yet been evaluated in this attempt. Not a calibration result."
+  }
 }
