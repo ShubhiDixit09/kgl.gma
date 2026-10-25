@@ -1,0 +1,19 @@
+{
+  "status": "prepared_for_participant_final_click",
+  "competition": "gemma-4-developer-agent",
+  "notebook": "shubhidixit06/gemma-research-pinned-official-smoke",
+  "notebook_version": 19,
+  "version_name": "CPU: tested 31B root submission ZIP",
+  "file": "submission.zip",
+  "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
+  "archive_members": [
+    "agent.yaml",
+    "eval_config.yaml"
+  ],
+  "description": "First 31B baseline. Five built-in tools, 5-minute budget, no LoRA.",
+  "original_code_license": "Apache-2.0",
+  "license_commit": "09a323a10d7bb34dc4ba0de42cf04c8c8e24b4d8",
+  "public_sharing_notice": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/752516",
+  "official_submission_sent_by_assistant": false,
+  "leaderboard_score": null
+}
