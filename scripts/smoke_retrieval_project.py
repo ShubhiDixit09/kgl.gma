@@ -5,7 +5,7 @@ import shutil
 import subprocess
 import tempfile
 
-from scripts.evaluate_retrieval import evaluate
+from scripts.evaluate_retrieval import evaluate, compare_methods
 
 ROOT=Path(__file__).resolve().parents[1]
 QUERIES=[('summarize_trace','scripts/audit_trace_efficiency.py'),
@@ -14,7 +14,7 @@ QUERIES=[('summarize_trace','scripts/audit_trace_efficiency.py'),
          ('summarize_wire_contrast','scripts/probe_thinking_request_mapping.py')]
 
 
-def run():
+def run(*, compare=False):
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp)
         for folder in ('scripts','tests','agent_tools'):
@@ -28,11 +28,13 @@ def run():
         for case in cases:
             if case['query'] not in (root/case['expected_paths'][0]).read_text():
                 raise ValueError('Identifier smoke fixture does not bind to current code')
-        report=evaluate(cases,top_k=6)
+        report=(compare_methods if compare else evaluate)(cases,top_k=6)
         report['scope']='Four explicit identifier lookups in our own source checkout. Easy engineering smoke, not issue localization accuracy, repair rate, or hidden transfer.'
         report['tracked_source_files']=len(list(root.rglob('*.py')))
         return report
 
 
 if __name__=='__main__':
-    print(json.dumps(run(),indent=2))
+    import argparse
+    p=argparse.ArgumentParser();p.add_argument('--compare',action='store_true');args=p.parse_args()
+    print(json.dumps(run(compare=args.compare),indent=2))

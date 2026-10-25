@@ -43,7 +43,9 @@ def sha(contents):
     return hashlib.sha256(contents.encode()).hexdigest()
 
 
-def build():
+def build(*, target=TARGET, protocol_path=None):
+    target = Path(target)
+    protocol_path = Path(protocol_path) if protocol_path else CANDIDATE / "build-protocol.json"
     notebook = json.loads(SOURCE.read_text())
     codes = [text(c) for c in notebook['cells'] if c['cell_type'] == 'code']
     if len(codes) != 4:
@@ -111,9 +113,11 @@ def build():
         *[{'cell_type': 'code', 'metadata': {}, 'source': code.splitlines(keepends=True),
            'execution_count': None, 'outputs': []} for code in codes],
     ]
-    TARGET.write_text(json.dumps(notebook, indent=2) + '\n')
-    protocol['notebook_sha256'] = hashlib.sha256(TARGET.read_bytes()).hexdigest()
-    (CANDIDATE / 'staged-run.json').write_text(json.dumps(protocol, indent=2) + '\n')
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(notebook, indent=2) + '\n')
+    protocol['notebook_sha256'] = hashlib.sha256(target.read_bytes()).hexdigest()
+    protocol_path.parent.mkdir(parents=True, exist_ok=True)
+    protocol_path.write_text(json.dumps(protocol, indent=2) + '\n')
     return protocol
 
 

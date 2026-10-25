@@ -65,6 +65,19 @@ class RetrievalTest(unittest.TestCase):
         second=retrieve(self.root,'target_symbol')
         self.assertNotEqual(first['results'][0]['sha256'],second['results'][0]['sha256'])
 
+    def test_paired_plain_control_records_wins_and_losses(self):
+        from scripts.evaluate_retrieval import compare_methods
+        self.put('a.py', 'value = needle_symbol()\n')
+        self.put('src/needle_symbol.py', 'def needle_symbol(): return 1\n')
+        cases=[{'repo_root':str(self.root),'query':'needle_symbol','expected_paths':[path]}
+               for path in ('src/needle_symbol.py','a.py')]
+        report=compare_methods(cases,top_k=1)
+        self.assertEqual(report['recall_wins'],1)
+        self.assertEqual(report['recall_losses'],1)
+        self.assertEqual(report['recall_ties'],0)
+        self.assertEqual(list(report['rows'][0]),['plain','lexical'])
+        self.assertEqual(list(report['rows'][1]),['lexical','plain'])
+
     def test_bad_query_and_subdirectory_rejected(self):
         self.put('sub/file.py','target_symbol=1')
         with self.assertRaises(ValueError):retrieve(self.root,'the and')

@@ -46,7 +46,9 @@ def symbols(source):
 
 
 def retrieve(root, query, *, top_k=6, max_output_chars=16000, max_files=5000,
-             max_total_bytes=32*1024**2, max_file_bytes=512*1024):
+             max_total_bytes=32*1024**2, max_file_bytes=512*1024, ranking="lexical"):
+    if ranking not in ('lexical', 'plain'):
+        raise ValueError('Unknown ranking method')
     if not isinstance(query, str) or not 1 <= len(query) <= 20000:
         raise ValueError('query must contain 1..20000 characters')
     if not 1 <= top_k <= 20 or not 2000 <= max_output_chars <= 64000:
@@ -107,10 +109,12 @@ def retrieve(root, query, *, top_k=6, max_output_chars=16000, max_files=5000,
         score = sum(math.log(1 + (len(docs)+1)/(df[t]+1)) *
                     ((1 + math.log(counts[t])) if counts[t] else 0) +
                     (3 if t in path_tokens else 0) for t in tokens)
+        if ranking == 'plain' and score > 0:
+            score = 1.0
         if score > 0:
             scored.append((score, name, source, raw))
     scored.sort(key=lambda x: (-x[0], x[1]))
-    report = {'schema_version': 1, 'scope': 'current_tracked_files_only',
+    report = {'schema_version': 1, 'scope': 'current_tracked_files_only', 'ranking': ranking,
               'scan': {'files_considered': considered, 'files_read': len(docs), 'bytes_read': total,
                        'incomplete': incomplete, 'skipped': dict(skipped)},
               'results': [], 'results_truncated': False,

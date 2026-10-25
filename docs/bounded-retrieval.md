@@ -28,3 +28,11 @@ A reproducible four-query smoke searches this project's current scripts/tests/he
 4. Freeze a candidate differing only in retrieval access/instructions, then run a paired agent comparison. It must improve resolved issues within the same full runtime envelope before promotion.
 
 The existing evidence-led prompt experiment remains separate; this helper is not silently injected into its frozen policies.
+
+## Matched plain-search control
+
+`python3 -m scripts.evaluate_retrieval /tmp/private-cases.json --compare` compares lexical ranking with alphabetical matching-file order using the same tokenizer, tracked-file scope, scan budgets, k and context rendering. This isolates ranking, not the total cost or capabilities of an interactive rg session. Method order alternates per case. Wins and losses use per-case file recall, with ties retained.
+
+The four-query project smoke ties on all four queries at k=6. Both methods retrieve every expected file, with no incomplete scans. No superiority or coding-score benefit is demonstrated. See `results/retrieval-control-smoke-2026-10-25.json`.
+
+Build metadata is now separate from the live run journal: the evidence-led notebook builder emits `build-protocol.json`; its tests write to temporary directories. Running tests must not reset `staged-run.json` or erase observed Kaggle status.

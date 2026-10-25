@@ -2,6 +2,7 @@ import hashlib
 import json
 from pathlib import Path
 import unittest
+import tempfile
 
 from scripts.build_evidence_led_notebook import (
     BASE, CANDIDATE, CONFIRMATION_IDS, SOURCE, TARGET, assignment, build, text,
@@ -10,9 +11,12 @@ from scripts.build_evidence_led_notebook import (
 
 class EvidenceLedNotebookTests(unittest.TestCase):
     def test_one_factor_frozen_and_no_task_reuse(self):
-        report = build()
+        with tempfile.TemporaryDirectory() as tmp:
+            target_path = Path(tmp) / 'candidate.ipynb'
+            report = build(target=target_path, protocol_path=Path(tmp) / 'protocol.json')
+            target_bytes = target_path.read_bytes()
         source = json.loads(SOURCE.read_text())
-        target = json.loads(TARGET.read_text())
+        target = json.loads(target_bytes)
         original = [text(c) for c in source['cells'] if c['cell_type'] == 'code']
         generated = [text(c) for c in target['cells'] if c['cell_type'] == 'code']
         self.assertEqual(len(generated), 4)
@@ -37,7 +41,7 @@ class EvidenceLedNotebookTests(unittest.TestCase):
         self.assertIn("('baseline', 'candidate') if index % 2 == 0 else ('candidate', 'baseline')",
                       generated[2])
         self.assertNotIn("start_model('thinking_2048')", generated[2])
-        self.assertEqual(report['notebook_sha256'], hashlib.sha256(TARGET.read_bytes()).hexdigest())
+        self.assertEqual(report['notebook_sha256'], hashlib.sha256(target_bytes).hexdigest())
 
 
 if __name__ == '__main__':

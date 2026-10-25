@@ -1,0 +1,125 @@
+{
+  "scope": "Four explicit identifier lookups in our own source checkout. Easy engineering smoke, not issue localization accuracy, repair rate, or hidden transfer.",
+  "control": "Alphabetical matching-file order; identical tokenizer, tracked-file scan and context rendering.",
+  "order": "Alternated by case; timings remain descriptive, not isolated hardware measurements.",
+  "top_k": 6,
+  "cases": 4,
+  "recall_wins": 0,
+  "recall_losses": 0,
+  "recall_ties": 4,
+  "by_method": {
+    "plain": {
+      "macro_file_recall": 1.0,
+      "all_files_hit_rate": 1,
+      "incomplete_scans": 0,
+      "mean_elapsed_seconds": 0.0287,
+      "mean_output_chars": 4038.5
+    },
+    "lexical": {
+      "macro_file_recall": 1.0,
+      "all_files_hit_rate": 1,
+      "incomplete_scans": 0,
+      "mean_elapsed_seconds": 0.025775,
+      "mean_output_chars": 4045
+    }
+  },
+  "rows": [
+    {
+      "plain": {
+        "expected_files": 1,
+        "retrieved_files": 3,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 4631,
+        "elapsed_seconds": 0.0254
+      },
+      "lexical": {
+        "expected_files": 1,
+        "retrieved_files": 3,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 4638,
+        "elapsed_seconds": 0.0255
+      }
+    },
+    {
+      "lexical": {
+        "expected_files": 1,
+        "retrieved_files": 3,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 3780,
+        "elapsed_seconds": 0.0266
+      },
+      "plain": {
+        "expected_files": 1,
+        "retrieved_files": 3,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 3773,
+        "elapsed_seconds": 0.0284
+      }
+    },
+    {
+      "plain": {
+        "expected_files": 1,
+        "retrieved_files": 2,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 2752,
+        "elapsed_seconds": 0.0223
+      },
+      "lexical": {
+        "expected_files": 1,
+        "retrieved_files": 2,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 2758,
+        "elapsed_seconds": 0.0258
+      }
+    },
+    {
+      "lexical": {
+        "expected_files": 1,
+        "retrieved_files": 3,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 5004,
+        "elapsed_seconds": 0.0252
+      },
+      "plain": {
+        "expected_files": 1,
+        "retrieved_files": 3,
+        "hits": 1,
+        "recall": 1.0,
+        "all_expected_retrieved": true,
+        "any_expected_retrieved": true,
+        "scan_incomplete": false,
+        "output_chars": 4998,
+        "elapsed_seconds": 0.0387
+      }
+    }
+  ],
+  "tracked_source_files": 40
+}
