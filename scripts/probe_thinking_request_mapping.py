@@ -23,8 +23,38 @@ def summarize_wire_contrast(rows):
         selected[budget] = requests[0]
     a, b = selected[2048], selected[512]
     differing = sorted(key for key in set(a) | set(b) if a.get(key) != b.get(key))
-    return {'wire_mapping_verified': bool(differing),
-            'reason': 'distinct_requests' if differing else 'identical_requests',
+    def budget_paths(value, target, prefix=()):
+        if isinstance(value, dict):
+            return {path for key, child in value.items()
+                    for path in budget_paths(child, target, prefix + (str(key),))}
+        if isinstance(value, list):
+            return {path for index, child in enumerate(value)
+                    for path in budget_paths(child, target, prefix + (str(index),))}
+        if type(value) is int and value == target and any('think' in key.lower() for key in prefix):
+            return {prefix}
+        return set()
+
+    matched = sorted(budget_paths(a, 2048) & budget_paths(b, 512))
+
+    def changed_paths(left, right, prefix=()):
+        if isinstance(left, dict) and isinstance(right, dict):
+            paths = set()
+            for key in set(left) | set(right):
+                path = prefix + (str(key),)
+                if key not in left or key not in right:
+                    paths.add(path)
+                else:
+                    paths.update(changed_paths(left[key], right[key], path))
+            return paths
+        return set() if left == right and type(left) is type(right) else {prefix}
+
+    changes = changed_paths(a, b)
+    verified = bool(matched) and changes == set(matched)
+    return {'wire_mapping_verified': verified,
+            'reason': 'numeric_thinking_budget_forwarded' if verified else
+                      ('identical_requests' if not differing else 'unverified_parameter_mapping'),
+            'changed_paths': ['.'.join(path) for path in sorted(changes)],
+            'budget_paths': ['.'.join(path) for path in matched],
             'differing_top_level_fields': differing}
 
 
@@ -79,7 +109,8 @@ async def probe_request_mapping(output):
                     contents=[types.Content(role='user', parts=[types.Part(text='Return OK')])],
                     config=types.GenerateContentConfig(temperature=0.2, seed=17, max_output_tokens=8192,
                         thinking_config=types.ThinkingConfig(thinking_budget=budget, include_thoughts=True)))
-                async for _ in model.generate_content_async(request, stream=False):
+                configured_model = generation_module.apply_thinking_config_to_model(model, request.config)
+                async for _ in configured_model.generate_content_async(request, stream=False):
                     pass
                 row = {'declared_thinking_budget': budget, 'status': 'completed',
                        'wire_requests': captured[before:]}

@@ -31,3 +31,19 @@ class RequestContrastTests(unittest.TestCase):
         result = probe.summarize_wire_contrast(self.rows({'max_tokens': 8192, 'thinking_budget': 512}))
         self.assertTrue(result['wire_mapping_verified'])
         self.assertEqual(result['differing_top_level_fields'], ['thinking_budget'])
+
+    def test_unrelated_setting_change_does_not_authorize_budget_pair(self):
+        rows = self.rows({'max_tokens': 4096, 'thinking_budget': 2048})
+        self.assertFalse(probe.summarize_wire_contrast(rows)['wire_mapping_verified'])
+
+    def test_nested_vllm_budget_is_detected(self):
+        rows = self.rows({})
+        for row in rows:
+            row['wire_requests'] = [{'extra_body': {'thinking_budget': row['declared_thinking_budget']}}]
+        result = probe.summarize_wire_contrast(rows)
+        self.assertTrue(result['wire_mapping_verified'])
+        self.assertEqual(result['budget_paths'], ['extra_body.thinking_budget'])
+
+    def test_second_changed_factor_blocks_gpu_pair(self):
+        rows = self.rows({'max_tokens': 4096, 'thinking_budget': 512})
+        self.assertFalse(probe.summarize_wire_contrast(rows)['wire_mapping_verified'])

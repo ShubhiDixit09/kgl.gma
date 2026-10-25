@@ -1,0 +1,17 @@
+{
+  "status": "candidate_frozen_unmeasured",
+  "hypothesis": "Clarifying paged read metadata and requiring behavioral counterexamples may reduce wasted calls and incomplete validation.",
+  "changed_factor": "agent instruction only",
+  "baseline_agent_sha256": "8570833ba645b7a4c3415e92ec263ef7668aae005b89a16d8012bced07f5c17d",
+  "candidate_agent_sha256": "70667d46a033071a115138d2ff09a875e94e6458dc57c03a6923338bbd8b976c",
+  "eval_config_sha256": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+  "planned_selection_seed": "gemma-evidence-led-v1-20261025",
+  "minimum_prior_exposures_to_exclude": 53,
+  "calibration": ["empty", "reference"],
+  "primary_metric": "paired task resolution on all frozen tasks",
+  "secondary_metrics": ["resolution on calibrated tasks", "empty patch rate", "wall time", "repeated reads"],
+  "no_outcome_based_task_replacement": true,
+  "promotion_rule": "Eight-task screening is insufficient to promote. A promising gain requires a larger independent confirmation panel with no major regressions.",
+  "promoted": false,
+  "new_leaderboard_submission": false
+}
