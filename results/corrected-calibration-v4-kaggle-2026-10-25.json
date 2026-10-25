@@ -1,0 +1,14 @@
+{
+  "status": "running",
+  "environment": "subprocess_dependency_repair_v4",
+  "date": "2026-10-25",
+  "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-corrected-reference-controls-v4",
+  "hardware": "CPU",
+  "internet": "off",
+  "planned_reference_controls": 24,
+  "planned_empty_controls": 24,
+  "planned_frozen_actor_patch_rescores": 48,
+  "all_code_cells_exactly_verified": true,
+  "local_unit_tests_passed": 29,
+  "scope": "CPU calibration and unchanged V23 patch rescoring. No new actor or leaderboard claim."
+}
