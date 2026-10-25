@@ -42,6 +42,20 @@ class EfficiencyAuditTest(unittest.TestCase):
         self.assertEqual(result['max_consecutive_submit_turns'], 3)
         self.assertNotIn('PRIVATE ERROR', json.dumps(result))
 
+    def test_successful_submit_and_later_edit_are_counted_separately(self):
+        steps = [
+            {'source': 'agent', 'tool_calls': [{'function_name': 'submit_patch'}],
+             'observation': {'content': json.dumps({'status': 'ok', 'patch_size': 23})}},
+            {'source': 'agent', 'tool_calls': [{'function_name': 'edit_file'}]},
+            {'source': 'agent', 'tool_calls': [{'function_name': 'submit_patch'}],
+             'observation': {'content': json.dumps({'status': 'ok', 'patch_size': 27})}},
+        ]
+        result = summarize_trace({'steps': steps})
+        self.assertEqual(result['first_submit_call_index'], 1)
+        self.assertEqual(result['edit_file_calls_after_first_submit'], 1)
+        self.assertEqual(result['distinct_submit_patch_sizes'], 2)
+        self.assertEqual(result['submit_statuses'], {'ok': 2})
+
     def test_missing_trace_rejected(self):
         with tempfile.TemporaryDirectory() as dirname:
             with self.assertRaises(ValueError):
