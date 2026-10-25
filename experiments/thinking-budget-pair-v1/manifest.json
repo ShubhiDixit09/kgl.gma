@@ -1,5 +1,5 @@
 {
-  "status": "prepared_not_evaluated",
+  "status": "blocked_pending_request_mapping_check",
   "changed_factor": "thinking_budget only: 2048 versus 512",
   "model": "gemma-4-31b-it-qat-w4a16-ct",
   "evaluation": {
@@ -22,10 +22,12 @@
   },
   "motivation": "V23 trajectory audit found no detected edit in 10 of 11 empty-patch runs. Lower thinking latency is a hypothesis, not a proven fix.",
   "required_next_steps": [
+    "Verify the declared thinking budget produces a distinct actual HTTP request on the pinned competition model registry; do not spend GPU quota on an ignored parameter.",
     "Freeze fresh metadata-selected tasks outside all known prior exposure before evaluating.",
     "Calibrate reference/empty controls without outcome-based replacement.",
     "Officially validate both packages.",
     "Compare resolution and time with counterbalanced task/arm order and one shared model server."
   ],
-  "promotion": "Neither arm is promoted by this preparation. Current submission candidate remains validated V19."
+  "promotion": "Neither arm is promoted by this preparation. Current submission candidate remains validated V19.",
+  "wire_mapping_verified": false
 }

@@ -1,0 +1,9 @@
+{
+  "status": "editor_transfer_or_launch_unverified",
+  "notebook": "notebooks/thinking-request-mapping-2026-10-25.ipynb",
+  "primary_upstream_issue": "https://github.com/google/adk-python/issues/7360",
+  "claim": "An upstream adapter bug is reported; this is not yet verified on the pinned Kaggle stack.",
+  "browser_blocker": "The multi-cell transfer/save attempt timed out. Subsequent page control returned Debugger unattached. Inspect the draft and version history before rerunning.",
+  "gpu_probe_status": "Prepared and syntax-checked but blocked by an explicit request-mapping gate; no new model comparison was launched.",
+  "promotion": "No thinking-budget candidate has been promoted."
+}

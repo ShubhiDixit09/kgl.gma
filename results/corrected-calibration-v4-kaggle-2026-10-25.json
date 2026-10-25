@@ -1,5 +1,5 @@
 {
-  "status": "reference_controls_completed_actor_rescoring_running",
+  "status": "completed_scalar_results_verified",
   "environment": "subprocess_dependency_repair_v4",
   "date": "2026-10-25",
   "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-corrected-reference-controls-v4",
@@ -10,7 +10,7 @@
   "planned_frozen_actor_patch_rescores": 48,
   "all_code_cells_exactly_verified": true,
   "local_unit_tests_passed": 29,
-  "scope": "Completed reference controls and partial unchanged-actor-patch rescoring under explicit V4 environment. No new model or leaderboard claim.",
+  "scope": "All 96 scalar outcomes verified, exact saved actor patches rescored under V4. No new actor generation or leaderboard score.",
   "last_observed_status": "Running: just now; Version 1",
   "source_commit": "ddf976962087ca5db3182a1b81e41dc8cc669459",
   "acquisition_version": 6,
@@ -713,6 +713,132 @@
       "execution_status": "completed",
       "duration_seconds": 6.252281274000325,
       "actor_patch_sha256": "39e33dc9dc9b508c9e9a12f727099e1b84d87ca7032416a526339952accb436e"
+    },
+    {
+      "task_id": "requests_7502",
+      "control": "concise",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 116.43552965200024,
+      "actor_patch_sha256": "21a6cbb568bd317a54546b7f4a1ad64477d0546cf60692ed0b32454cbc60b08c"
+    },
+    {
+      "task_id": "requests_7328",
+      "control": "concise",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 115.832315053,
+      "actor_patch_sha256": "2f6bfb726962d5c67dfdca6e15ff1efcdba31812f8586903e024254505c9497d"
+    },
+    {
+      "task_id": "requests_6644",
+      "control": "concise",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 11.329101854999863,
+      "actor_patch_sha256": "05cf7f697b69ca7df68b9d80b2e48d3487ee288667a216747c0a8b063c3bc44b"
+    },
+    {
+      "task_id": "fastapi_14794",
+      "control": "concise",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 13.614432456000031,
+      "actor_patch_sha256": "e19f588a48f7ad6848b76ebe8d73eb84fa308b9b77caf606c83ce87588994897"
+    },
+    {
+      "task_id": "rich_3675",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 8.074946311000076,
+      "actor_patch_sha256": "8c9c084695797429e7c001308ca269bca4a69de93ea365e3784fae47acbc7bec"
+    },
+    {
+      "task_id": "fastapi_9753",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 15.674565296999845,
+      "actor_patch_sha256": "ddac46fb52c2177c7162013351115fefa652a6b9dfd11ec9add630ac3b1f2682"
+    },
+    {
+      "task_id": "rich_4076",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 6.247187531000236,
+      "actor_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task_id": "fastapi_14372",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 13.279143780999675,
+      "actor_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task_id": "requests_6589",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 124,
+      "execution_status": "completed",
+      "duration_seconds": 313.062431649,
+      "actor_patch_sha256": "88560eb04646d07ad70d5d00ab46ee486fc97fcd8cd9828894753fd7d3ac95ed"
+    },
+    {
+      "task_id": "requests_7505",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 1,
+      "execution_status": "completed",
+      "duration_seconds": 116.40116444800015,
+      "actor_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task_id": "fastapi_15745",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 2,
+      "execution_status": "completed",
+      "duration_seconds": 16.570720451999932,
+      "actor_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task_id": "fastapi_14361",
+      "control": "concise",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 13.08423634599967,
+      "actor_patch_sha256": "f8d91c7bc7d5e2871959c51d5ff93b2968c3360b446f635603dd2b72fdcda921"
+    },
+    {
+      "task_id": "requests_6592",
+      "control": "concise",
+      "resolved": true,
+      "test_exit_code": 0,
+      "execution_status": "completed",
+      "duration_seconds": 111.83304523700008,
+      "actor_patch_sha256": "b43e59d37f9ef0610347c5bb9caa74fe01b22132f3beb2efe02770943b45c6e0"
+    },
+    {
+      "task_id": "rich_4006",
+      "control": "concise",
+      "resolved": false,
+      "test_exit_code": 124,
+      "execution_status": "completed",
+      "duration_seconds": 305.70071619500004,
+      "actor_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   ],
   "results_by_mode": {
@@ -732,8 +858,8 @@
       "planned": 24
     },
     "concise": {
-      "recorded": 10,
-      "resolved": 4,
+      "recorded": 24,
+      "resolved": 10,
       "planned": 24
     }
   },
@@ -741,5 +867,7 @@
   "verbose_resolved": 10,
   "verbose_total": 24,
   "previous_v3_verbose_resolved": 6,
-  "remaining": "Concise rescoring and private diagnosis of four failed reference controls. No new model result or official submission."
+  "remaining": "Private diagnosis of four failed reference controls; thinking-request transport check; submission licensing/share approval and participant final Submit.",
+  "concise_resolved": 10,
+  "concise_total": 24
 }
