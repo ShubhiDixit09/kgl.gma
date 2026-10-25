@@ -10,7 +10,26 @@ import threading
 import time
 
 
+def summarize_wire_contrast(rows):
+    """Only completed, one-request observations can authorize the GPU pair."""
+    selected = {}
+    for budget in (2048, 512):
+        matches = [row for row in rows if row.get('declared_thinking_budget') == budget]
+        if len(matches) != 1 or matches[0].get('status') != 'completed':
+            return {'wire_mapping_verified': False, 'reason': 'missing_or_failed_arm'}
+        requests = matches[0].get('wire_requests', [])
+        if len(requests) != 1:
+            return {'wire_mapping_verified': False, 'reason': 'unexpected_request_count'}
+        selected[budget] = requests[0]
+    a, b = selected[2048], selected[512]
+    differing = sorted(key for key in set(a) | set(b) if a.get(key) != b.get(key))
+    return {'wire_mapping_verified': bool(differing),
+            'reason': 'distinct_requests' if differing else 'identical_requests',
+            'differing_top_level_fields': differing}
+
+
 async def probe_request_mapping(output):
+    import importlib
     import importlib.metadata
     import litellm
     from google.adk.models.lite_llm import LiteLlm
@@ -22,6 +41,12 @@ async def probe_request_mapping(output):
     registry_source = inspect.getsource(VllmServer.create_model_registry)
     print('MODEL_REGISTRY_SOURCE', json.dumps({'sha256': hashlib.sha256(registry_source.encode()).hexdigest(),
                                               'source': registry_source}), flush=True)
+    generation_module = importlib.import_module(
+        VllmServer.create_model_registry.__globals__['__package__'] + '.resolvers.generation')
+    generation_module.install_litellm_reasoning_patch()
+    patch_source = inspect.getsource(generation_module)
+    print('REASONING_PATCH_SOURCE', json.dumps({'sha256': hashlib.sha256(patch_source.encode()).hexdigest(),
+                                               'source': patch_source}), flush=True)
     captured = []
 
     class Handler(BaseHTTPRequestHandler):
@@ -45,12 +70,12 @@ async def probe_request_mapping(output):
     litellm.drop_params = True
     rows = []
     try:
-        model = LiteLlm(model='openai/gemma-4-31b-it-qat-w4a16-ct',
+        model = LiteLlm(model='hosted_vllm/gemma-4-31b-it-qat-w4a16-ct',
                         api_base='http://127.0.0.1:' + str(server.server_port) + '/v1', api_key='EMPTY')
         for budget in (2048, 512, 0):
             before = len(captured)
             try:
-                request = LlmRequest(model='gemma-4-31b-it-qat-w4a16-ct',
+                request = LlmRequest(model=model.model,
                     contents=[types.Content(role='user', parts=[types.Part(text='Return OK')])],
                     config=types.GenerateContentConfig(temperature=0.2, seed=17, max_output_tokens=8192,
                         thinking_config=types.ThinkingConfig(thinking_budget=budget, include_thoughts=True)))
@@ -72,8 +97,9 @@ async def probe_request_mapping(output):
             versions[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
             versions[name] = None
-    report = {'rows': rows, 'packages': versions,
+    report = {'rows': rows, 'packages': versions, 'contrast': summarize_wire_contrast(rows),
               'scope': 'Synthetic local HTTP transport check only. No model, task data, protected tests or leaderboard submission.'}
     Path(output).write_text(json.dumps(report, indent=2) + '\n')
+    print('THINKING_REQUEST_CONTRAST', json.dumps(report['contrast']), flush=True)
     print('THINKING_REQUEST_MAPPING_COMPLETE', json.dumps(versions), flush=True)
     return report

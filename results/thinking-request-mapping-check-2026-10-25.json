@@ -1,9 +1,28 @@
 {
-  "status": "editor_transfer_or_launch_unverified",
-  "notebook": "notebooks/thinking-request-mapping-2026-10-25.ipynb",
-  "primary_upstream_issue": "https://github.com/google/adk-python/issues/7360",
-  "claim": "An upstream adapter bug is reported; this is not yet verified on the pinned Kaggle stack.",
-  "browser_blocker": "The multi-cell transfer/save attempt timed out. Subsequent page control returned Debugger unattached. Inspect the draft and version history before rerunning.",
-  "gpu_probe_status": "Prepared and syntax-checked but blocked by an explicit request-mapping gate; no new model comparison was launched.",
-  "promotion": "No thinking-budget candidate has been promoted."
+  "status": "corrected_official_path_running",
+  "initial_run": {
+    "script_version_id": 362044435,
+    "notebook_version": 3,
+    "completed": true,
+    "packages": {
+      "google-adk": "1.36.1",
+      "litellm": "1.82.4",
+      "google-genai": "2.11.0",
+      "swegemma": "0.2.11"
+    },
+    "observation": "All three direct adapter requests failed provider selection before HTTP. This run does not establish that thinking budgets are ignored.",
+    "registry_source_sha256": "f846788a23ecd348042fdc9dc732cf80e819364c7004df5737a167f174380c24",
+    "official_registry_installs_reasoning_patch": true
+  },
+  "corrected_run": {
+    "script_version_id": 362046231,
+    "notebook_version": 4,
+    "changes": [
+      "Install the same reasoning patch as VllmServer.create_model_registry.",
+      "Use hosted_vllm prefix in both the client and request model, avoiding the bare request model overriding provider routing."
+    ],
+    "status": "running"
+  },
+  "gpu_probe_status": "Still blocked; no GPU comparison launched.",
+  "promotion": "No new candidate promoted."
 }
