@@ -1,0 +1,27 @@
+{
+  "status": "prepared_not_submitted",
+  "candidate": "dist/submission-31b.zip",
+  "kaggle_notebook": "shubhidixit06/gemma-research-pinned-official-smoke",
+  "kaggle_version": 19,
+  "output_file": "submission.zip",
+  "sha256": "5d20121adc4d5b7e1f62327e426c0d91f785bb19be8b10f3a7a29c5f016434e7",
+  "local_zip_integrity_rechecked": true,
+  "official_validation_previously_passed": true,
+  "live_account_submissions": 0,
+  "daily_attempts_available": 1,
+  "daily_reset_display": "18 hours",
+  "maximum_submissions_per_day": 1,
+  "maximum_final_selections": 2,
+  "notebook_and_exact_version_selected_in_dialog": true,
+  "description_filled": true,
+  "submit_button_enabled": true,
+  "final_submit_clicked": false,
+  "pending_approvals": [
+    "Apply Apache 2.0 to original project code, preserving third-party terms.",
+    "Post the exact public-sharing notice in research/public-sharing-notice-proposed-2026-10-25.md to the competition discussion forum."
+  ],
+  "handoff": "Participant must perform final prize-competition Submit action.",
+  "rules_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/rules",
+  "queue_notice_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/discussion/747519",
+  "scope": "Initial baseline packaging and UI readiness. No leaderboard score or promoted agent improvement."
+}

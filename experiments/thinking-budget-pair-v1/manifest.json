@@ -1,0 +1,31 @@
+{
+  "status": "prepared_not_evaluated",
+  "changed_factor": "thinking_budget only: 2048 versus 512",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "evaluation": {
+    "evaluation": {
+      "timeout_seconds": 90,
+      "max_tool_calls": 40,
+      "max_time_minutes": 5,
+      "max_turns": 60
+    }
+  },
+  "arms": {
+    "thinking_2048": {
+      "agent_sha256": "b5e159aef32bda4b4b39ed9984e1cc95a1ad07742e129d0a2363ed9e04c8ead5",
+      "eval_sha256": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00"
+    },
+    "thinking_512": {
+      "agent_sha256": "8570833ba645b7a4c3415e92ec263ef7668aae005b89a16d8012bced07f5c17d",
+      "eval_sha256": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00"
+    }
+  },
+  "motivation": "V23 trajectory audit found no detected edit in 10 of 11 empty-patch runs. Lower thinking latency is a hypothesis, not a proven fix.",
+  "required_next_steps": [
+    "Freeze fresh metadata-selected tasks outside all known prior exposure before evaluating.",
+    "Calibrate reference/empty controls without outcome-based replacement.",
+    "Officially validate both packages.",
+    "Compare resolution and time with counterbalanced task/arm order and one shared model server."
+  ],
+  "promotion": "Neither arm is promoted by this preparation. Current submission candidate remains validated V19."
+}
