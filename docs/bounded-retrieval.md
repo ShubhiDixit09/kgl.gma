@@ -1,0 +1,30 @@
+# Bounded repository context retrieval
+
+Implementation: `agent_tools/retrieve_context.py`. It is a Python CLI/helper prototype, not an SDK-registered tool and not a promoted submission. It uses the standard library and Git. Call it from the repository containing this helper with:
+
+```bash
+python3 -m agent_tools.retrieve_context --root /path/to/target/repo --query 'split_graphemes' --top-k 6
+python3 -m scripts.evaluate_retrieval /tmp/private-localization-cases.json --top-k 6
+python3 -m scripts.smoke_retrieval_project
+```
+
+The target root must be a Git repository top level. Only current tracked source files are read. Deleted, untracked, vendored, generated, oversize and symlink paths are not treated as ordinary searchable source. The tool does not inspect history, import the target project, execute it, contact services, or accept evaluator labels.
+
+Each candidate includes a heuristic score, SHA-256 of bytes read, line count, matching lines, Python definition locations and up to three merged context windows. Text matches indicate possible callers/tests; this is not static call-graph resolution. Non-Python text is searchable without AST information; malformed Python remains searchable. Long lines, dropped results, query-token limits and incomplete scans are explicit. Source may change concurrently: reread before editing and compare hashes.
+
+Defaults: 5,000 considered source paths, 32 MiB read, 512 KiB/file, 64 non-stop query terms and 16,000 serialized output characters. Narrow identifiers work better than full prose issues. Lexical retrieval misses conceptual synonyms and ranks repeated identifiers heuristically; these limitations require real issue-localization evaluation.
+
+## Validation completed
+
+Six fixture-based retrieval tests cover symbol/caller/test retrieval, async/nested definitions, syntax errors, non-Python code, symlink/untracked exclusion, explicit budgets, deterministic ties, changed-source hashes and root/query validation. Two evaluator tests verify partial recall calculation and that expected file labels never enter the retrieval call.
+
+A reproducible four-query smoke searches this project's current scripts/tests/helpers. It is an easy identifier lookup and latency check, not a repair benchmark. See `results/retrieval-project-smoke-2026-10-25.json`. No private task text, gold patches, model messages or Google Docs content is included.
+
+## Next integration gate
+
+1. Run on frozen public-task baseline checkouts; retain evaluator-only expected source paths separately. Report file recall@k, all-file hit rate, incomplete scans, output size and latency, including misses.
+2. Compare against a fixed plain identifier-search control; do not interpret the easy smoke as evidence of a retrieval gain.
+3. Verify the pinned competition SDK's `run_skill_script` schema and sandbox script paths. Package only the helper, not the offline evaluator or labels. Until that succeeds, do not add invented tool names to agent.yaml.
+4. Freeze a candidate differing only in retrieval access/instructions, then run a paired agent comparison. It must improve resolved issues within the same full runtime envelope before promotion.
+
+The existing evidence-led prompt experiment remains separate; this helper is not silently injected into its frozen policies.

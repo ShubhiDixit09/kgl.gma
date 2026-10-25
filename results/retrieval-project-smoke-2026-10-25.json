@@ -1,0 +1,57 @@
+{
+  "scope": "Four explicit identifier lookups in our own source checkout. Easy engineering smoke, not issue localization accuracy, repair rate, or hidden transfer.",
+  "top_k": 6,
+  "cases": 4,
+  "macro_file_recall": 1.0,
+  "all_files_hit_rate": 1,
+  "any_file_hit_rate": 1,
+  "incomplete_scans": 0,
+  "mean_elapsed_seconds": 0.02815,
+  "rows": [
+    {
+      "expected_files": 1,
+      "retrieved_files": 3,
+      "hits": 1,
+      "recall": 1.0,
+      "all_expected_retrieved": true,
+      "any_expected_retrieved": true,
+      "scan_incomplete": false,
+      "output_chars": 4583,
+      "elapsed_seconds": 0.0299
+    },
+    {
+      "expected_files": 1,
+      "retrieved_files": 3,
+      "hits": 1,
+      "recall": 1.0,
+      "all_expected_retrieved": true,
+      "any_expected_retrieved": true,
+      "scan_incomplete": false,
+      "output_chars": 3741,
+      "elapsed_seconds": 0.0293
+    },
+    {
+      "expected_files": 1,
+      "retrieved_files": 2,
+      "hits": 1,
+      "recall": 1.0,
+      "all_expected_retrieved": true,
+      "any_expected_retrieved": true,
+      "scan_incomplete": false,
+      "output_chars": 2719,
+      "elapsed_seconds": 0.025
+    },
+    {
+      "expected_files": 1,
+      "retrieved_files": 3,
+      "hits": 1,
+      "recall": 1.0,
+      "all_expected_retrieved": true,
+      "any_expected_retrieved": true,
+      "scan_incomplete": false,
+      "output_chars": 4967,
+      "elapsed_seconds": 0.0284
+    }
+  ],
+  "tracked_source_files": 39
+}
