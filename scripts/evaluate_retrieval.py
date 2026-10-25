@@ -19,7 +19,9 @@ def evaluate(cases, *, top_k=6):
         if set(case) != {'repo_root','query','expected_paths'}:
             raise ValueError('Case fields changed')
         expected=case['expected_paths']
-        if not isinstance(expected,list) or not expected or len(set(expected)) != len(expected):
+        if (not isinstance(expected,list) or not expected
+                or any(not isinstance(name,str) for name in expected)
+                or len(set(expected)) != len(expected)):
             raise ValueError('Expected distinct nonempty source paths')
         for name in expected:
             if not isinstance(name,str) or not name or PurePosixPath(name).is_absolute() or '..' in PurePosixPath(name).parts or '\\' in name:

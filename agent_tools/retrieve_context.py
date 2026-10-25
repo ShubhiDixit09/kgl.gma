@@ -90,6 +90,8 @@ def retrieve(root, query, *, top_k=6, max_output_chars=16000, max_files=5000,
                 raw = stream.read(max_file_bytes + 1)
             if len(raw) > max_file_bytes:
                 skipped['oversize'] += 1; continue
+            if total + len(raw) > max_total_bytes:
+                incomplete = True; break
             total += len(raw)
             source = raw.decode('utf-8')
             if '\0' in source:
