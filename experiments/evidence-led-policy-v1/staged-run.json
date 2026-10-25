@@ -1,0 +1,31 @@
+{
+  "status": "staged_not_run",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "changed_factor": "instruction only; both arms have thinking_budget=512",
+  "arms": {
+    "baseline": {
+      "agent_sha256": "8570833ba645b7a4c3415e92ec263ef7668aae005b89a16d8012bced07f5c17d",
+      "eval_sha256": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00"
+    },
+    "candidate": {
+      "agent_sha256": "70667d46a033071a115138d2ff09a875e94e6458dc57c03a6923338bbd8b976c",
+      "eval_sha256": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00"
+    }
+  },
+  "selection_seed": "gemma-evidence-led-v1-20261025",
+  "planned_tasks": 8,
+  "prior_exposures_excluded": 53,
+  "tasks_manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "wire_mapping_verified": true,
+  "calibration": "Empty and reference before actors; preserve all tasks, errors, and failed controls.",
+  "metrics": [
+    "paired all-task resolution",
+    "calibrated-subset resolution",
+    "empty patches",
+    "recorded tool calls",
+    "wall time"
+  ],
+  "scope": "Eight new public development tasks from FastAPI/Rich, metadata-only selection. No hidden-score, pretraining-clean, or repository-transfer claim.",
+  "promotion": "Eight-task screening cannot establish promotion. A promising gain triggers a separate larger independent confirmation; no leaderboard submission from this staging.",
+  "notebook_sha256": "3084399f5ff6bf45bc40bf773b347217747ef1c8b34f4d5e1d0b2146c7c98eef"
+}
