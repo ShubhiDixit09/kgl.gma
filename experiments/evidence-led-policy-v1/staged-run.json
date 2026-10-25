@@ -1,5 +1,5 @@
 {
-  "status": "staged_not_run",
+  "status": "cancelled_invalid_remote_script_format",
   "model": "gemma-4-31b-it-qat-w4a16-ct",
   "changed_factor": "instruction only; both arms have thinking_budget=512",
   "arms": {
@@ -27,5 +27,7 @@
   ],
   "scope": "Eight new public development tasks from FastAPI/Rich, metadata-only selection. No hidden-score, pretraining-clean, or repository-transfer claim.",
   "promotion": "Eight-task screening cannot establish promotion. A promising gain triggers a separate larger independent confirmation; no leaderboard submission from this staging.",
-  "notebook_sha256": "3084399f5ff6bf45bc40bf773b347217747ef1c8b34f4d5e1d0b2146c7c98eef"
+  "notebook_sha256": "3084399f5ff6bf45bc40bf773b347217747ef1c8b34f4d5e1d0b2146c7c98eef",
+  "format_issue": "Remote Script contains serialized notebook JSON instead of executable experiment Python. No actor result is claimed. Verified script export prepared; remote readback required.",
+  "cancel_verified": "Kaggle Logs: Version 4 was canceled; output 0 B."
 }
