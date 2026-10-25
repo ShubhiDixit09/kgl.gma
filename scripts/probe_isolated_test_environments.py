@@ -53,7 +53,23 @@ print(json.dumps({'python':sys.version,'is_virtual_environment':sys.prefix!=sys.
 '''
 
 
-def run(bundle_root, frozen_groups, wheel_roots, output):
+def interface_checks_passed(row, expected_modules):
+    """Require every requested observation; an empty import map cannot pass."""
+    probe = row.get('probe', {})
+    modules = probe.get('modules', {})
+    passed = (row.get('install_returncode') == 0 and row.get('probe_returncode') == 0
+              and probe.get('is_virtual_environment') is True
+              and probe.get('outside_environment_package_paths') == 0
+              and bool(expected_modules) and set(modules) == set(expected_modules)
+              and all(v.get('imported') is True for v in modules.values()))
+    if row['group'].startswith('requests-'):
+        passed = passed and row.get('fixture_returncode') == 0 and set(row.get('fixture_names_observed', [])) == {'httpbin','httpbin_secure'}
+    if row['group'] == 'rich-lexer-only':
+        passed = passed and probe.get('lexer', {}).get('name') == 'Python'
+    return bool(passed)
+
+
+def run(bundle_root, frozen_groups, wheel_roots, output, *, extra_requirements_by_group=None):
     if sys.version_info[:2] != (3, 12):
         raise RuntimeError('This probe requires Python 3.12')
     verify_bundle(bundle_root, frozen_groups)
@@ -68,10 +84,14 @@ def run(bundle_root, frozen_groups, wheel_roots, output):
         ('requests-httpbin21', ['pytest-httpbin==2.1.0','httpbin==0.10.0','pytest==8.3.4'], ['pytest_httpbin','httpbin']),
         ('rich-lexer-only', ['pygments==2.21.0','pytest==8.3.4'], ['pygments']),
     ]
+    extras = extra_requirements_by_group or {}
+    if not set(extras) <= {p[0] for p in plans}:
+        raise ValueError('Compatibility constraint names an unknown group')
     rows = []
     clean = {k:v for k,v in os.environ.items() if not k.startswith(('PYTHON','PIP_'))}
     clean['PYTHONNOUSERSITE'] = '1'
     for name, requirements, modules in plans:
+        requirements = requirements + list(extras.get(name, []))
         started = time.monotonic()
         destination = output / name
         venv.EnvBuilder(with_pip=False, system_site_packages=False).create(destination)
@@ -84,7 +104,8 @@ def run(bundle_root, frozen_groups, wheel_roots, output):
         for directory in links:
             command += ['--find-links',str(directory)]
         command += requirements
-        row = {'group':name,'requirements':requirements,'system_site_packages':False}
+        row = {'group':name,'requirements':requirements,'system_site_packages':False,
+               'expected_modules':modules,'all_interface_checks_passed':False}
         try:
             result = subprocess.run(command, env=clean, capture_output=True, text=True, timeout=180)
             (output / (name+'-private-install.log')).write_text(result.stdout+'\n'+result.stderr)
@@ -104,18 +125,14 @@ def run(bundle_root, frozen_groups, wheel_roots, output):
                     row['fixture_returncode'] = fixtures.returncode
                     row['fixture_names_observed'] = [f for f in ('httpbin','httpbin_secure')
                         if re.search(r'^'+f+r'(?:\s|$)',fixtures.stdout,re.M)]
-            probe = row.get('probe', {})
-            passed = (bool(probe) and probe.get('is_virtual_environment') is True
-                      and probe.get('outside_environment_package_paths') == 0
-                      and all(v.get('imported') is True for v in probe.get('modules', {}).values()))
-            if name.startswith('requests-'):
-                passed = passed and row.get('fixture_returncode') == 0 and set(row.get('fixture_names_observed', [])) == {'httpbin','httpbin_secure'}
-            if name == 'rich-lexer-only':
-                passed = passed and probe.get('lexer', {}).get('name') == 'Python'
+            passed = interface_checks_passed(row, modules)
             row['all_interface_checks_passed'] = bool(passed)
             row['status'] = 'passed' if passed else 'installation_or_interface_check_failed'
         except subprocess.TimeoutExpired:
             row['status'] = 'timed_out'
+        except (ValueError, OSError) as exc:
+            row['status'] = 'probe_observation_error'
+            row['error_type'] = type(exc).__name__
         row['duration_seconds'] = time.monotonic()-started
         rows.append(row)
         print('ISOLATED_ENVIRONMENT_PROBE',json.dumps(row),flush=True)

@@ -134,5 +134,24 @@
     "leaderboard_score": null,
     "tests": "25 available unittests pass",
     "browser_blocker": "Repeated browser MCP timeouts; compatibility code transfer/save not verified. Inspect acquisition editor and version history before retrying; do not assume a new run exists."
+  },
+  "local_compatibility_repair_2026_10_25": {
+    "status": "local_all_four_interfaces_and_six_integration_tests_passed",
+    "runtime": "CPython3.12.14 local workspace; Kaggle3.12.13 repeat pending",
+    "browser_status": "Originating Chrome context unavailable to this chat",
+    "compatibility_constraints": [
+      "Werkzeug==2.3.8",
+      "Flask==2.2.5",
+      "flasgger==0.9.7.1"
+    ],
+    "built_source": "Unmodified PyPI flasgger0.9.7.1 source, SHA-256 pinned; setuptools80.9.0/wheel0.45.1/packaging26.3",
+    "reacquisition": "Three groups reacquired; every filename,size,hash and rebuilt wheel digest matched",
+    "interface_results": "4/4 passed in isolated local environments",
+    "integration_results": "3/3 original own HTTP/TLS checks for each pytest-httpbin2.0.0 and2.1.0,6 total",
+    "unit_tests": 27,
+    "new_score_claim": false,
+    "full_reference_calibration_rerun": false,
+    "agent_policy_changed": false,
+    "next": "Run hash-locked notebook on pinned Kaggle CPU, resolve complete snapshot dependencies, then rerun all24 reference/empty controls. Check historical Requests pytest<=6.2.5 declaration before claiming full requirements fidelity."
   }
 }

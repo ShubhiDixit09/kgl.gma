@@ -1,0 +1,26 @@
+{
+  "runtime": "local CPython3.12.14",
+  "rows": [
+    {
+      "pytest_httpbin": "2.0.0",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "pytest_httpbin": "2.1.0",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "checks": [
+    "Repository-style fixture override resolves its provider",
+    "HTTP endpoint returns expected JSON",
+    "HTTPS certificate chain and hostname verified with fixture CA",
+    "Default trust store rejects the private fixture certificate"
+  ],
+  "scope": "Own environment integration tests only. No Kaggle tasks, protected tests, reference patches or TLS verification bypass. Not calibration or an agent score."
+}
