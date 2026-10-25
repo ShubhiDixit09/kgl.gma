@@ -1,0 +1,12 @@
+{
+  "notebook_version": 6,
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-evidence-led-policy-pilot/log?scriptVersionId=362208215",
+  "status_at_check": "Queued on GPU L4 x4; no actor result yet",
+  "body_sha256": "4e31868affa4b7b79ee98f8581afe98af08cd32a32768966c5a171c7c26bbd53",
+  "remote_sha256": "b7d63a962cc7e7be2013ec6c99e359793f7a32b4960e7aa6a22d78110fe55d88",
+  "remote_chars": 129492,
+  "body_chars": 129480,
+  "body_exact_match": true,
+  "normalization": "Remove one leading # %% [code] newline only",
+  "previous_version_4": "Canceled before execution; no output. Serialized notebook JSON was not treated as a valid experiment."
+}
