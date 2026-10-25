@@ -1,0 +1,15 @@
+{
+  "competition": "gemma-4-developer-agent",
+  "observed_date": "2026-10-25",
+  "status": "blocked_by_daily_quota",
+  "remaining_today": 0,
+  "reset_display": "7 hours",
+  "submit_button_enabled": false,
+  "existing_submission_status": "Notebook Running",
+  "existing_submission_age_display": "10 hours",
+  "public_score": null,
+  "new_attempt_sent": false,
+  "candidate_uploaded": false,
+  "retrieval_helper_in_submission": false,
+  "source": "Signed-in competition Submissions page and Submit to Competition dialog."
+}

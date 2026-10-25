@@ -1,0 +1,12 @@
+{
+  "status": "completed_source_inspection",
+  "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-sdk-preflight?scriptVersionId=362211758",
+  "version": 1,
+  "accelerator": "None",
+  "sdk_source_members_found": 2,
+  "data_root": "/kaggle/input/competitions/gemma-4-developer-agent",
+  "snapshot_format": "Per-task .tgz archives",
+  "reference_or_test_patch_content_exported": false,
+  "actor_evaluation_performed": false,
+  "scope": "CPU read of official attached SDK/harness text and scalar dataset layout. Inherited trace-audit cells also executed; no new actor or scorer evaluation."
+}
