@@ -1,5 +1,5 @@
 {
-  "status": "running",
+  "status": "launched_result_unverified",
   "environment": "subprocess_dependency_repair_v4",
   "date": "2026-10-25",
   "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-corrected-reference-controls-v4",
@@ -10,5 +10,11 @@
   "planned_frozen_actor_patch_rescores": 48,
   "all_code_cells_exactly_verified": true,
   "local_unit_tests_passed": 29,
-  "scope": "CPU calibration and unchanged V23 patch rescoring. No new actor or leaderboard claim."
+  "scope": "CPU calibration and unchanged V23 patch rescoring. No new actor or leaderboard claim.",
+  "last_observed_status": "Running: just now; Version 1",
+  "result_retrieval_blocker": "Chrome lists the saved notebook tabs, but both DOM control and screenshots fail with Debugger unattached. Reclaiming the observed tab did not restore control.",
+  "source_commit": "ddf976962087ca5db3182a1b81e41dc8cc669459",
+  "acquisition_version": 6,
+  "acquisition_script_version_id": 362027554,
+  "acquisition_completed_marker_observed": true
 }

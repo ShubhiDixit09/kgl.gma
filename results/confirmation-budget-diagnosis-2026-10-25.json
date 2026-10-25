@@ -1,0 +1,19 @@
+{
+  "scope": "Descriptive observations from the completed V23 scalar results. Near-cap duration is not a trace-proven timeout diagnosis.",
+  "threshold_seconds": 295,
+  "arms": {
+    "verbose": {
+      "tasks": 24,
+      "duration_at_least_threshold": 17,
+      "empty_patches": 6,
+      "nonempty_failed_patches": 12
+    },
+    "concise": {
+      "tasks": 24,
+      "duration_at_least_threshold": 16,
+      "empty_patches": 5,
+      "nonempty_failed_patches": 13
+    }
+  },
+  "next_intervention": "After corrected calibration, test a lower thinking budget against unchanged baseline on a fresh panel at the same wall-clock limit. Do not promote without measured resolution gain."
+}
