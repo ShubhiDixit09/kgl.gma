@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-25",
+  "scope": "Local own integration suite only; not full upstream tests or Kaggle calibration.",
+  "python": "3.12.14",
+  "pytest": "6.2.5",
+  "pytest_httpbin": "2.0.0",
+  "httpbin": "0.10.0",
+  "Flask": "2.2.5",
+  "Werkzeug": "2.3.8",
+  "flasgger": "0.9.7.1",
+  "returncode": 0,
+  "junit_counts": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "warnings": 82,
+  "assertion_rewriting": "default; not disabled",
+  "tls_certificate_validation": "enabled",
+  "upstream_historical_pytest_cap_satisfied": true,
+  "remaining": "Repeat this legacy dependency profile on Kaggle and run the frozen reference controls."
+}

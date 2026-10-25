@@ -1,6 +1,6 @@
-# Local compatibility repair: demonstrated, Kaggle repeat pending
+# Compatibility repair: local validation and Kaggle repeat
 
-The connected Chrome context is unavailable to this chat. Work continued locally using CPython3.12.14. Kaggle's pinned CPU runtime is3.12.13; these results are local reproductions, not Kaggle runs or new reference-control scores.
+At the initial local-validation checkpoint, the connected Chrome context was unavailable. Work continued locally using CPython3.12.14. Kaggle's pinned CPU runtime is3.12.13; these results are local reproductions, not Kaggle runs or new reference-control scores.
 
 ## Results
 
@@ -27,10 +27,18 @@ The probe now applies explicit compatibility requirements during installation. M
 
 `scripts/acquire_compatible_test_wheels.py` consumes `results/local-compatibility-wheel-manifest-v2-2026-10-25.json`, builds the upstream wheel and downloads locked artifacts with required hashes. It fails if the rebuilt artifact or acquired inventory differs. It installs build tools only into its separate build venv.
 
-`notebooks/hash-locked-compatibility-repair-2026-10-25.ipynb` combines acquisition, offline isolated probes and the six own HTTP/TLS integration checks. It asserts Python3.12 and is prepared for the pinned Kaggle CPU environment. It has not run on Kaggle. Internet is required for PyPI acquisition; target-package installation uses offline wheel sources.
+`notebooks/hash-locked-compatibility-repair-2026-10-25.ipynb` combines acquisition, offline isolated probes and the six own HTTP/TLS integration checks. It asserts Python3.12 and is prepared for the pinned Kaggle CPU environment. The later Kaggle Version 5 repeat passed all four interface groups and both own fixture suites; see results/kaggle-compatibility-repair-2026-10-25.json. Internet is required for PyPI acquisition; target-package installation uses offline wheel sources.
 
 ## Calibration boundary
 
 The full24-task reference/empty-control rerun remains pending. There is another constraint to resolve before claiming complete snapshot setup: public Requests base commit7a13c041dbef42f9f3feb14110f02626f6892e9a declares pytest>=2.8.0,<=6.2.5. Our smoke setting8.3.4 does not honor that historical upper bound. This requirement was read from an untouched public checkout; no reference patch was fetched. Do not describe a modern-pytest compatibility variant as exact historical dependency reproduction.
 
 Keep the original V3 experiment immutable. Its completed policy comparison remains6/24 versus6/24. A dependency/interface repair cannot be counted as a model repair, and none of these results is a leaderboard score. All27 available local unit checks pass in addition to the six environment integration checks.
+
+## Connected Chrome follow-up
+
+Chrome access was restored on 25 October. The hash-locked code was pasted into the pinned CPU notebook and verified byte-for-byte through the editor clipboard before saving Version 5 (scriptVersionId=362025364). Kaggle reproduced all three wheel groups, passed all four isolated interface probes on Python3.12.13 with zero inherited package paths, and both own HTTP/TLS suites exited successfully. The final ENVIRONMENT_SMOKE_READY_NOT_CALIBRATION marker was observed. Competition input was removed from this smoke notebook before internet acquisition; no competition snapshots or model were needed. Earlier experiment versions remain immutable. Full reference/empty calibration is still pending, including the historical pytest constraint described above.
+
+## Historical pytest cap: additional local check
+
+A fresh isolated Python3.12.14 venv using pytest6.2.5, pytest-httpbin2.0.0 and the same compatible HTTP stack passed all three own HTTP/TLS integration tests (0 failures, 0 errors, 0 skipped). Default pytest assertion rewriting and certificate verification remained enabled. It emitted82 deprecation warnings. This satisfies the known historical pytest cap for the smoke suite; upstream repository tests and the Kaggle legacy-profile repeat are still pending. See results/local-legacy-pytest-cap-2026-10-25.json. Kaggle Version5 used pytest8.3.4 and completed successfully in72.7 seconds.
