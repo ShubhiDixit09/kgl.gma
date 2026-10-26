@@ -1,0 +1,12 @@
+{
+  "source_sha256": "4511872768c1fc71b9757bff414ad63e794b6f9c9e0ad4667eb6d572ff035905",
+  "source_bytes": 14642,
+  "planned_actors": 48,
+  "model_requests": 0,
+  "accelerator": "None",
+  "status": "built_not_run",
+  "corrected_resolved": {
+    "verbose": 10,
+    "concise": 10
+  }
+}

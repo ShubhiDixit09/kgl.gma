@@ -20,7 +20,14 @@ class RetrievalPairNotebookTest(unittest.TestCase):
         before=SOURCE.read_bytes()
         with tempfile.TemporaryDirectory() as folder:
             target=Path(folder)/'pair.ipynb'
-            protocol=build(target=target,protocol_path=Path(folder)/'protocol.json',sdk_receipt=self.receipt())
+            # Synthetic receipt tests the gate/builder only; it is never saved
+            # in the actual experiment directory or reported as runtime proof.
+            runtime={'status':'passed','actor_sha256':self.receipt()['actor_sha256'],
+                     'sandbox_backend':'subprocess', **{k:True for k in (
+                         'official_tool_registry','official_sandbox_executor',
+                         'skill_script_success','nonempty_patch','grader_passed')}}
+            protocol=build(target=target,protocol_path=Path(folder)/'protocol.json',
+                           sdk_receipt=self.receipt(),runtime_receipt=runtime)
             nb=json.loads(target.read_text());source=''.join(nb['cells'][3]['source'])
             payloads=assignment(source,'PAYLOADS')
             self.assertEqual(len(payloads['baseline']),2)
@@ -36,3 +43,11 @@ class RetrievalPairNotebookTest(unittest.TestCase):
         for receipt in [{'status':'failed','model_requests':0},
                         {'status':'passed','model_requests':0,'actor_sha256':{}}]:
             with self.assertRaises(ValueError):build(sdk_receipt=receipt)
+
+    def test_sdk_fixture_alone_does_not_unlock_gpu_experiment(self):
+        with tempfile.TemporaryDirectory() as folder:
+            target=Path(folder)/'pair.ipynb'
+            with self.assertRaisesRegex(ValueError,'runtime qualification'):
+                build(target=target,protocol_path=Path(folder)/'protocol.json',
+                      sdk_receipt=self.receipt(),runtime_receipt={})
+            self.assertFalse(target.exists())

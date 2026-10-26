@@ -22,7 +22,7 @@ EVIDENCE_IDS=('rich_3470','fastapi_5624','rich_3934','fastapi_14986',
               'rich_3942','fastapi_14463','rich_3006','fastapi_14349')
 
 
-def build(*, target=TARGET, protocol_path=None, sdk_receipt=None):
+def build(*, target=TARGET, protocol_path=None, sdk_receipt=None, runtime_receipt=None):
     target=Path(target)
     protocol_path=Path(protocol_path) if protocol_path else ROOT/'experiments/retrieval-skill-v1/build-protocol.json'
     sdk_receipt=sdk_receipt if sdk_receipt is not None else json.loads(
@@ -50,6 +50,19 @@ def build(*, target=TARGET, protocol_path=None, sdk_receipt=None):
     expected={p:hashlib.sha256(s.encode()).hexdigest() for p,s in payloads['candidate'].items()}
     if sdk_receipt.get('actor_sha256')!=expected:
         raise ValueError('SDK check does not cover the exact candidate files')
+    # Compiling with stub tools and a subprocess fixture checks the SDK API,
+    # but cannot establish real workspace paths, budget gates or patch capture.
+    # Do not emit a runnable GPU experiment until those transitions are tested.
+    if runtime_receipt is None:
+        runtime_path=ROOT/'results/retrieval-harness-runtime-completed.json'
+        runtime_receipt=json.loads(runtime_path.read_text()) if runtime_path.exists() else {}
+    checks=('official_tool_registry','official_sandbox_executor','skill_script_success',
+            'nonempty_patch','grader_passed')
+    if (runtime_receipt.get('status')!='passed' or
+        runtime_receipt.get('actor_sha256')!=expected or
+        runtime_receipt.get('sandbox_backend') not in ('subprocess','docker') or
+        any(runtime_receipt.get(k) is not True for k in checks)):
+        raise ValueError('Exact actor needs official tool/executor, skill, patch capture and grader runtime qualification first')
     protocol={'status':'staged_not_run','changed_factor':'Optional retrieval skill and a short usage appendix.',
               'model':baseline['model'],'wire_mapping_verified':True,'planned_tasks':8,
               'selection_seed':SEED,'known_actor_exposures_excluded':61,
@@ -58,7 +71,7 @@ def build(*, target=TARGET, protocol_path=None, sdk_receipt=None):
                          'eval_sha256':hashlib.sha256(v['eval_config.yaml'].encode()).hexdigest(),
                          'files_sha256':{p:hashlib.sha256(s.encode()).hexdigest() for p,s in v.items()}}
                       for a,v in payloads.items()},
-              'sdk_validation':sdk_receipt,
+              'sdk_validation':sdk_receipt,'harness_runtime_validation':runtime_receipt,
               'calibration':'Reference and empty controls first. Keep errors and failed controls in the primary denominator.',
               'scope':'Eight new metadata-selected public FastAPI/Rich tasks, same pinned subprocess environment; not production sandbox parity or hidden-score estimate.',
               'promotion':'Screen only. No automatic promotion or competition submission; require separate confirmation of any gain.'}
