@@ -1,11 +1,11 @@
 {
   "isolated_official_wrapper": "passed",
-  "result": "results/retrieval-skill-wrapper-completed-2026-10-26.json",
-  "full_sdk_compile": "curated_no_deps_cpu_run_saved",
+  "result": "results/retrieval-sdk-compile-completed-2026-10-26.json",
+  "full_sdk_compile": "passed_with_fixture_executor",
   "production_sandbox_binding": "not_validated",
   "repair_accuracy": "not_measured",
-  "full_sdk_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-skill-wrapper-smoke/log?scriptVersionId=362568917",
-  "verified_editor_source_sha256": "3b53d5b90a698a4a26222cff109549f9039b6182b3dcff35576295b61237c09b",
+  "full_sdk_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-skill-wrapper-smoke/log?scriptVersionId=362573150",
+  "verified_editor_source_sha256": "5f5b9d87abbcfc7a2cfebb23a8ccc4bcb92c1c974f2c8aab8a634c45f810202f",
   "editor_readback_exact_match": true,
   "previous_attempt": {
     "version": 2,
@@ -14,7 +14,7 @@
     "output_bytes_at_last_check": 0,
     "stage": "Kaggle Starting; no code-execution result"
   },
-  "replacement_source_sha256": "3b53d5b90a698a4a26222cff109549f9039b6182b3dcff35576295b61237c09b",
+  "replacement_source_sha256": "5f5b9d87abbcfc7a2cfebb23a8ccc4bcb92c1c974f2c8aab8a634c45f810202f",
   "replacement_editor_readback_exact_match": true,
   "failed_diagnostic": {
     "version": 3,
@@ -28,5 +28,18 @@
     "stage": "offline_dependency_resolution",
     "missing_optional_requirement": "google-cloud-bigquery-storage>=2",
     "candidate_was_compiled": false
+  },
+  "curated_input_failure": {
+    "version": 5,
+    "script_version_id": 362568917,
+    "stage": "find_official_wheelhouse",
+    "reason": "Model-client wheels were searched only beside harness wheels; dependency dataset is a separate input",
+    "candidate_was_compiled": false
+  },
+  "model_client_not_needed": "Compiler/skill fixture uses a type-correct BaseLlm stub that raises if called; no LiteLLM wheel is required for this test.",
+  "previous_curated_wheel_attempt": {
+    "version": 6,
+    "script_version_id": 362571078,
+    "status": "No curated wheel matches litellm-*.whl; no candidate compile occurred"
   }
 }

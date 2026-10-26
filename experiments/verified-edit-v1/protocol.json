@@ -8,7 +8,7 @@
     "agent.yaml": "07318e6cc54f91613bad2f6bc016058a184ad3f3149f2336ed90ee2f041bb8b7",
     "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
     "skills/verified-source-edit/SKILL.md": "64211bca7804491e13d771247df577024744709b5d8a10a4a5869eed66ecfdf0",
-    "skills/verified-source-edit/scripts/verified_line_edit.py": "44b80eb859157adbcb7e7049370d3ddbd4837dad256da2d61b8938beeedc21b6"
+    "skills/verified-source-edit/scripts/verified_line_edit.py": "199a0470ce7cfeacae5ee3e1cf6f266cf36288ad9a20e5e28aa791611c1bba7f"
   },
   "gates": [
     "Packaged CLI fixtures",

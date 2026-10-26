@@ -1,0 +1,41 @@
+{
+  "scope": "Real pinned SDK compile with stub repository tools and an uncalled model; real ADK script executor with a subprocess fixture. Not production harness binding or issue accuracy.",
+  "status": "passed",
+  "model_requests": 0,
+  "stage": "execute_fixture_with_real_sdk",
+  "curated_wheels": [
+    {
+      "filename": "google_adk-1.36.1-py3-none-any.whl",
+      "sha256": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0"
+    },
+    {
+      "filename": "adk_submission-0.2.13-py3-none-any.whl",
+      "sha256": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d"
+    },
+    {
+      "filename": "google_genai-2.11.0-py3-none-any.whl",
+      "sha256": "5bc8186100e1d34d691fbe0cba392b7e04e98d286ca952323a6672d054accf95"
+    }
+  ],
+  "dependency_plan": {
+    "packages": 3,
+    "wheel_bytes": 3928421,
+    "offline_only": true
+  },
+  "compiled_agent_class": "LlmAgent",
+  "compiled_agent_name": "repair",
+  "execution_status": "success",
+  "fixture_found": true,
+  "repository_source_unchanged": true,
+  "compiled_skill_present": true,
+  "actor_file_count": 4,
+  "kaggle_script_version_id": 362573150,
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-skill-wrapper-smoke/log?scriptVersionId=362573150",
+  "actor_sha256": {
+    "agent.yaml": "cad5dceacc3cd4882e4a990656532a17fd00c0e68b4651b030b0221d7aa26e11",
+    "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+    "skills/bounded-repo-context/SKILL.md": "29e35e11908c300e058e3565a0b3c10f757645e4068d00f3074bd6ffe4581729",
+    "skills/bounded-repo-context/scripts/retrieve_context.py": "3055f1e4ecba943942b3198964360914dc95e020aa99a8e9818632d1ae49f182"
+  },
+  "source_sha256": "5f5b9d87abbcfc7a2cfebb23a8ccc4bcb92c1c974f2c8aab8a634c45f810202f"
+}

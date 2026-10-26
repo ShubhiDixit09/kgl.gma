@@ -1,0 +1,21 @@
+{
+  "status": "packaged_for_user_review_not_submitted",
+  "archive": "dist/concise-512-2026-10-26/submission.zip",
+  "sha256": "cd188aaa51942d506793b73ecf9c4eddac41043ff63769915dad079599616275",
+  "bytes": 1871,
+  "members": {
+    "agent.yaml": "8570833ba645b7a4c3415e92ec263ef7668aae005b89a16d8012bced07f5c17d",
+    "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00"
+  },
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "thinking_budget": 512,
+  "latest_private_comparison": {
+    "baseline_resolved": 4,
+    "planned": 8,
+    "reference_passes": 8,
+    "empty_passes": 0
+  },
+  "current_prior_public_score": 0.15,
+  "new_public_score": null,
+  "scope": "Exploratory submission of the measured concise 512 policy; not a claim of improved leaderboard score."
+}

@@ -43,6 +43,7 @@ class VerifiedEditTest(unittest.TestCase):
         (self.root/'link.py').symlink_to(self.file)
         subprocess.run(['git','-C',str(self.root),'add','link.py'],check=True)
         for path,code in [('untracked.py','UNTRACKED'),('tests/check.py','OUT_OF_SCOPE'),
+                          ('grading/run.py','OUT_OF_SCOPE'),('.github/workflow.py','OUT_OF_SCOPE'),
                           ('link.py','SYMLINK'),('../escape.py','INVALID_PATH')]:
             with self.assertRaises(EditRejected) as error:edit(self.root,path,self.sha,1,1,'value=2\n')
             self.assertEqual(error.exception.code,code)

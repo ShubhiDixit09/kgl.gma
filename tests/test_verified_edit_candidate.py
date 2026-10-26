@@ -29,3 +29,8 @@ class VerifiedEditCandidateTest(unittest.TestCase):
                                    cwd=root,capture_output=True,text=True,check=True)
             self.assertTrue(json.loads(changed.stdout)['applied'])
             self.assertEqual((repo/'source.py').read_text(),'answer = 2\n')
+            missing=subprocess.run([sys.executable,str(helper),'--root',str(root/'missing'),
+                                   '--path','source.py','--start-line','1','--end-line','1','--view'],
+                                  cwd=root,capture_output=True,text=True)
+            self.assertEqual(missing.returncode,2)
+            self.assertEqual(json.loads(missing.stdout)['error_code'],'READ_OR_WRITE_ERROR')

@@ -21,8 +21,8 @@ def read_source(root, path):
     rel=PurePosixPath(path)
     if not path or rel.is_absolute() or '..' in rel.parts or '\\' in path or '\0' in path:
         raise EditRejected('INVALID_PATH','Use a relative repository source path.')
-    if (rel.suffix!='.py' or set(rel.parts)&{'.git','tests','test','vendor','node_modules','.venv','venv'}
-            or rel.name=='conftest.py' or rel.name.startswith('test_') or rel.name.endswith('_test.py')):
+    if (rel.suffix!='.py' or set(rel.parts)&{'.git','.github','.gitlab','tests','test','grading','_grading','vendor','node_modules','.venv','venv'}
+            or rel.name in {'conftest.py','grader.py','grading.py'} or rel.name.startswith('test_') or rel.name.endswith('_test.py')):
         raise EditRejected('OUT_OF_SCOPE','This helper edits Python implementation files, not tests or grading assets.')
     root=Path(root).resolve(strict=True)
     target=root/str(rel)
@@ -127,6 +127,10 @@ def main():
             result=edit(args.root,args.path,args.expected_sha256,args.start_line,args.end_line,args.new_text,dry_run=args.dry_run)
     except EditRejected as exc:
         print(json.dumps({'status':'rejected','error_code':exc.code,'message':str(exc)}))
+        return 2
+    except (OSError,subprocess.SubprocessError):
+        print(json.dumps({'status':'rejected','error_code':'READ_OR_WRITE_ERROR',
+                          'message':'Repository/source access failed; inspect the path and permissions before retrying.'}))
         return 2
     print(json.dumps(result,ensure_ascii=False));return 0
 

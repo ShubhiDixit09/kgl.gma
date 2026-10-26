@@ -56,7 +56,7 @@ try:
     # SDK/model-client wheels; do not fetch unrelated cloud packages online.
     chosen=[]
     for pattern in ('google_adk-1.36.1-*.whl','adk_submission-0.2.13-*.whl',
-                    'google_genai-*.whl','litellm-*.whl'):
+                    'google_genai-*.whl'):
         matches=sorted({p for wh in official_roots for p in wh.glob(pattern)})
         if not matches: raise ValueError('No curated wheel matches '+pattern)
         from packaging.utils import parse_wheel_filename
@@ -93,10 +93,14 @@ try:
     from adk_submission import compile_submission, ModelRegistry, ToolRegistry
     from google.adk.tools import FunctionTool
     from google.adk.skills import load_skill_from_dir
-    from google.adk.models.lite_llm import LiteLlm
+    from google.adk.models.base_llm import BaseLlm
     from google.adk.code_executors.base_code_executor import BaseCodeExecutor
     from google.adk.code_executors.code_execution_utils import CodeExecutionResult
     from google.adk.tools.skill_toolset import _SkillScriptCodeExecutor
+    class UnusedModel(BaseLlm):
+        async def generate_content_async(self,llm_request,stream=False):
+            raise RuntimeError('Compile-only model must never receive a request')
+            yield  # Preserve the BaseLlm async-generator contract.
     class FixtureExecutor(BaseCodeExecutor):
         def execute_code(self, invocation_context, code_execution_input):
             done=subprocess.run([sys.executable,'-c',code_execution_input.code],
@@ -114,8 +118,7 @@ try:
             stub.__name__=name
             tools.register(name,FunctionTool(stub))
         models=ModelRegistry()
-        models.register(config['model'],LiteLlm(model='openai/'+config['model'],
-                        api_base='http://127.0.0.1:1',api_key='EMPTY'))
+        models.register(config['model'],UnusedModel(model=config['model']))
         executor=FixtureExecutor()
         stage('compile_exact_actor')
         compiled=compile_submission(submission_dir=staged,tool_registry=tools,
