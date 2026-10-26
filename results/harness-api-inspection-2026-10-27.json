@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "source": "Attached official wheelhouse; no task records read",
+  "kaggle_script_version_id": 362629530,
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-harness-binding-probe/log?scriptVersionId=362629530",
+  "wheels": [
+    {
+      "file": "adk_eval_core-0.1.0-py3-none-any.whl",
+      "sha256": "e614e1b2fe8d886a634871e4c57f9887e1cc66e8c27300f8503a43c6e3ca82f3"
+    },
+    {
+      "file": "adk_submission-0.2.13-py3-none-any.whl",
+      "sha256": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d"
+    },
+    {
+      "file": "swegemma-0.2.11-py3-none-any.whl",
+      "sha256": "9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3"
+    }
+  ],
+  "module_sha256": {
+    "adk_eval_core/sandbox/base.py": "da53e3bb0dfb7d2490d63195740d94560291c37001c4ebae4d12733cf4856007",
+    "swegemma/context.py": "272168834495f424dac54cfcc3d470c1b8e42b75a1125e7501586eb5f4fb73c0",
+    "swegemma/harness/agent_runner.py": "4d7eccabd203c26f7c39e882684d2fd851f383f6a5c76c4a75b0e559cd5d6a18",
+    "swegemma/harness/verification.py": "99e2a5fdab2be2b5e0388de29080da9d6e7003cf8b53299cda790464f4ecd2aa",
+    "swegemma/sandbox/__init__.py": "ba3725efee8f6d0fba2321851d66d4497ae3cda5863edc0d4a8ef232f1fdb775",
+    "swegemma/sandbox/subprocess.py": "a26e9265d93f0387dd0a820ea451d1c530884bebca41583738f3ab2cc31df1f2"
+  },
+  "first_probe": {
+    "version": 1,
+    "script_version_id": 362628486,
+    "status": "failed",
+    "reason": "Harness wheels are in the dependency wheelhouse, not the competition task input"
+  },
+  "scope": "API inspection only, not runtime qualification or repair accuracy."
+}

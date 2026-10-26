@@ -1,0 +1,21 @@
+{
+  "source_sha256": "f4f2dab0789da5e28e5434903bf87258e765ce28ab42d0af220efbf3026dbf30",
+  "source_bytes": 38555,
+  "accelerator": "None",
+  "gemma_inference_requests": 0,
+  "status": "built_not_run",
+  "actors_sha256": {
+    "retrieval": {
+      "agent.yaml": "cad5dceacc3cd4882e4a990656532a17fd00c0e68b4651b030b0221d7aa26e11",
+      "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+      "skills/bounded-repo-context/SKILL.md": "29e35e11908c300e058e3565a0b3c10f757645e4068d00f3074bd6ffe4581729",
+      "skills/bounded-repo-context/scripts/retrieve_context.py": "3055f1e4ecba943942b3198964360914dc95e020aa99a8e9818632d1ae49f182"
+    },
+    "verified_edit": {
+      "agent.yaml": "07318e6cc54f91613bad2f6bc016058a184ad3f3149f2336ed90ee2f041bb8b7",
+      "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+      "skills/verified-source-edit/SKILL.md": "64211bca7804491e13d771247df577024744709b5d8a10a4a5869eed66ecfdf0",
+      "skills/verified-source-edit/scripts/verified_line_edit.py": "199a0470ce7cfeacae5ee3e1cf6f266cf36288ad9a20e5e28aa791611c1bba7f"
+    }
+  }
+}
