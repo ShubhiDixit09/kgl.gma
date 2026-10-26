@@ -39,17 +39,38 @@ def source_path(name):
 def patch_paths(patch):
     """File paths only, from developer patch headers; ignore patch bodies."""
     found = set()
+    old_path = None
+    old_left = new_left = 0
     for line in patch.splitlines():
-        if not line.startswith('diff --git '):
+        hunk = re.match(r'^@@ -\d+(?:,(\d+))? \+\d+(?:,(\d+))? @@', line)
+        if hunk:
+            old_left = int(hunk[1]) if hunk[1] is not None else 1
+            new_left = int(hunk[2]) if hunk[2] is not None else 1
+            old_path = None
             continue
-        parts = shlex.split(line)
-        if len(parts) != 4 or not parts[2].startswith('a/') or not parts[3].startswith('b/'):
-            raise ValueError('Unsupported diff header')
-        # The destination path covers new and renamed files too. Missing source
-        # labels remain misses rather than being silently dropped.
-        path = parts[3][2:]
-        if source_path(path):
-            found.add(path)
+        if old_left or new_left:
+            if line.startswith(' '): old_left -= 1; new_left -= 1
+            elif line.startswith('-'): old_left -= 1
+            elif line.startswith('+'): new_left -= 1
+            elif line.startswith('\\ No newline'): continue
+            else: raise ValueError('Malformed unified hunk')
+            if old_left < 0 or new_left < 0:
+                raise ValueError('Inconsistent unified hunk size')
+            continue
+        if line.startswith('--- '):
+            old_path = line[4:].split('\t',1)[0]
+        elif line.startswith('+++ ') and old_path is not None:
+            path = line[4:].split('\t',1)[0]
+            path = old_path if path == '/dev/null' else path
+            if path.startswith('"'):
+                parsed = shlex.split(path)
+                if len(parsed) != 1: raise ValueError('Unsupported quoted patch path')
+                path = parsed[0]
+            if path.startswith(('a/','b/')): path = path[2:]
+            if source_path(path): found.add(path)
+            old_path = None
+    if old_left or new_left:
+        raise ValueError('Truncated unified hunk')
     return sorted(found)
 
 

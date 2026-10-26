@@ -40,7 +40,7 @@ class SnapshotRetrievalTest(unittest.TestCase):
                 with self.assertRaises(ValueError):project_sources(base/'snapshot.tgz',target)
 
     def test_paths_and_panel_use_only_intended_fields(self):
-        patch='diff --git a/pkg/a.py b/pkg/a.py\n+BODY_SECRET\ndiff --git a/docs/readme.md b/docs/readme.md\n'
+        patch='diff --git a/pkg/a.py b/pkg/a.py\n--- a/pkg/a.py\n+++ b/pkg/a.py\n@@ -0,0 +1 @@\n+BODY_SECRET\n'
         self.assertEqual(patch_paths(patch),['pkg/a.py'])
         tasks=[{'instance_id':str(i),'repo':repo,'patch':'SECRET'} for i,repo in enumerate(['a','a','b','b'])]
         selected=select_panel(tasks,1)
@@ -53,7 +53,7 @@ class SnapshotRetrievalTest(unittest.TestCase):
             data=Path(folder);(data/'snapshots').mkdir()
             self.archive(data/'snapshots/one.tgz',[('a.py','needle_symbol=1',None)])
             tasks=[{'instance_id':name,'repo':'fixture','problem_statement':'needle_symbol',
-                    'patch':'diff --git a/new.py b/new.py\n+GOLD_SECRET', 'test_patch':'TEST_SECRET'}
+                    'patch':'--- /dev/null\n+++ b/new.py\n@@ -0,0 +1 @@\n+GOLD_SECRET', 'test_patch':'TEST_SECRET'}
                    for name in ('one','missing')]
             (data/'tasks.jsonl').write_text('\n'.join(json.dumps(t) for t in tasks))
             report=run(data,data/'result.json',per_repo=2)
@@ -65,3 +65,9 @@ class SnapshotRetrievalTest(unittest.TestCase):
             encoded=json.dumps(report)
             self.assertNotIn('GOLD_SECRET',encoded);self.assertNotIn('TEST_SECRET',encoded)
             self.assertNotIn('needle_symbol',encoded)
+
+    def test_plain_unified_header_and_header_like_body(self):
+        patch='--- a/real.py\n+++ b/real.py\n@@ -1 +1,3 @@\n-old\n+-- a/fake.py\n+++ b/fake.py\n+new\n'
+        self.assertEqual(patch_paths(patch),['real.py'])
+        self.assertEqual(patch_paths('--- a/deleted.py\n+++ /dev/null\n@@ -1 +0,0 @@\n-old\n'),['deleted.py'])
+        with self.assertRaises(ValueError):patch_paths('--- a/a.py\n+++ b/a.py\n@@ -1 +1 @@\n')

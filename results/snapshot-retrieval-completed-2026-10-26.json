@@ -1,0 +1,149 @@
+{
+  "scope": "Source-file localization on public development snapshots; not repair accuracy or leaderboard score.",
+  "source_scope": "Regular supported archive source files projected into a new Git index; original tracked-file parity unverified.",
+  "selection_seed": "gemma-snapshot-localization-v1-20261026",
+  "per_repo": 8,
+  "manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "query": "First 20000 characters of problem_statement only; hints and patch/test text excluded.",
+  "label": "Distinct supported destination paths in developer patch; absent paths count as misses.",
+  "control": "Alphabetical matching-file order, not interactive grep; all other retrieval budgets identical.",
+  "top_k": 6,
+  "model_runs": 0,
+  "aggregate": {
+    "selected": 25,
+    "eligible": 25,
+    "completed": 25,
+    "errors": 0,
+    "no_supported_source_label": 0,
+    "recall_wins": 16,
+    "recall_losses": 0,
+    "recall_ties": 9,
+    "by_method": {
+      "plain": {
+        "macro_file_recall": 0.005714285714285714,
+        "all_files_hit_rate": 0,
+        "incomplete_scans": 0,
+        "mean_query_seconds_completed": 0.223196
+      },
+      "lexical": {
+        "macro_file_recall": 0.5784126984126984,
+        "all_files_hit_rate": 0.52,
+        "incomplete_scans": 0,
+        "mean_query_seconds_completed": 1.017208
+      }
+    }
+  },
+  "by_repo": {
+    "Textualize/rich": {
+      "selected": 8,
+      "eligible": 8,
+      "completed": 8,
+      "errors": 0,
+      "no_supported_source_label": 0,
+      "recall_wins": 6,
+      "recall_losses": 0,
+      "recall_ties": 2,
+      "by_method": {
+        "plain": {
+          "macro_file_recall": 0,
+          "all_files_hit_rate": 0,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 0.1864
+        },
+        "lexical": {
+          "macro_file_recall": 0.6527777777777778,
+          "all_files_hit_rate": 0.625,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 1.0506499999999999
+        }
+      }
+    },
+    "encode/httpx": {
+      "selected": 1,
+      "eligible": 1,
+      "completed": 1,
+      "errors": 0,
+      "no_supported_source_label": 0,
+      "recall_wins": 1,
+      "recall_losses": 0,
+      "recall_ties": 0,
+      "by_method": {
+        "plain": {
+          "macro_file_recall": 0.14285714285714285,
+          "all_files_hit_rate": 0,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 0.1114
+        },
+        "lexical": {
+          "macro_file_recall": 0.5714285714285714,
+          "all_files_hit_rate": 0,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 0.1834
+        }
+      }
+    },
+    "fastapi/fastapi": {
+      "selected": 8,
+      "eligible": 8,
+      "completed": 8,
+      "errors": 0,
+      "no_supported_source_label": 0,
+      "recall_wins": 3,
+      "recall_losses": 0,
+      "recall_ties": 5,
+      "by_method": {
+        "plain": {
+          "macro_file_recall": 0,
+          "all_files_hit_rate": 0,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 0.378475
+        },
+        "lexical": {
+          "macro_file_recall": 0.3333333333333333,
+          "all_files_hit_rate": 0.25,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 1.4503625
+        }
+      }
+    },
+    "psf/requests": {
+      "selected": 8,
+      "eligible": 8,
+      "completed": 8,
+      "errors": 0,
+      "no_supported_source_label": 0,
+      "recall_wins": 6,
+      "recall_losses": 0,
+      "recall_ties": 2,
+      "by_method": {
+        "plain": {
+          "macro_file_recall": 0,
+          "all_files_hit_rate": 0,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 0.1186875
+        },
+        "lexical": {
+          "macro_file_recall": 0.75,
+          "all_files_hit_rate": 0.75,
+          "incomplete_scans": 0,
+          "mean_query_seconds_completed": 0.6548375
+        }
+      }
+    }
+  },
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-snapshot-retrieval-benchmark/log?scriptVersionId=362554515",
+  "status": "completed_cpu_diagnostic",
+  "format_audit": {
+    "rows": 129,
+    "nonempty_patch": 129,
+    "git_header": 0,
+    "unified_header": 129
+  },
+  "note": "All-source archive projection; alphabetical control is weak; 13/25 all-file hits do not demonstrate agent repair improvement.",
+  "previous_version": {
+    "version": 1,
+    "script_version_id": 362552190,
+    "status": "invalid_for_ranking_comparison",
+    "reason": "Parser assumed Git diff headers; all 25 tasks had no parsed labels. No ranking result was measured."
+  }
+}

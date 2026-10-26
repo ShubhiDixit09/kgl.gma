@@ -1,0 +1,27 @@
+{
+  "status": "completed_not_promoted",
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-evidence-led-policy-pilot/log?scriptVersionId=362208215",
+  "planned_tasks": 8,
+  "reference_passes": 8,
+  "empty_passes": 0,
+  "baseline_resolved": 4,
+  "candidate_resolved": 3,
+  "baseline_only_wins": 1,
+  "candidate_only_wins": 0,
+  "decision": "Retain concise baseline; candidate does not improve this development screen.",
+  "scope": "Small public development comparison, not leaderboard score or reliable generalization estimate.",
+  "final_checkpoint": {
+    "sha256": "a145a1ad5554264b9214c5f82781ef07639b0649fa6bff5a0100a5e8e0b6e1e3",
+    "bytes": 541971,
+    "files": 200
+  },
+  "trace_observation": "Some failed runs changed only scratch reproducers; this motivates measuring source localization, not a proven causal diagnosis.",
+  "scalar_actor_rows_read_from_logs": 14,
+  "actor_rows_planned_and_recorded_per_final_summary": 16,
+  "limitation": "Two actor log lines were not recovered from the rendered log; per-run efficiency aggregates remain incomplete.",
+  "controls_read_from_logs": {
+    "reference": 8,
+    "empty": 8,
+    "calibrated": 8
+  }
+}

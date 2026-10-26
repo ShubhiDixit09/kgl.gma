@@ -34,6 +34,12 @@ data_roots = [p.parent for p in Path('/kaggle/input').rglob('tasks.jsonl')
               if (p.parent/'snapshots').is_dir() and 'competitions' in p.parts]
 if len(data_roots) != 1:
     raise ValueError('Expected exactly one competition task manifest')
+manifest_rows = [json.loads(line) for line in (data_roots[0]/'tasks.jsonl').read_text().splitlines() if line.strip()]
+print('RETRIEVAL_MANIFEST_FORMAT',json.dumps({
+    'rows':len(manifest_rows),
+    'nonempty_patch':sum(bool(row.get('patch')) for row in manifest_rows),
+    'git_header':sum('diff --git ' in row.get('patch','') for row in manifest_rows),
+    'unified_header':sum('+++ ' in row.get('patch','') for row in manifest_rows)}),flush=True)
 report = run(data_roots[0], '/kaggle/working/snapshot-retrieval-v1.json', per_repo=8)
 
 # Inspect primary compiler and executor source; no imported wheel code runs.

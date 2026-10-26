@@ -1,5 +1,5 @@
 {
-  "status": "staged_not_run",
+  "status": "completed_not_promoted",
   "model": "gemma-4-31b-it-qat-w4a16-ct",
   "changed_factor": "instruction only; both arms have thinking_budget=512",
   "arms": {
@@ -27,5 +27,12 @@
   ],
   "scope": "Eight new public development tasks from FastAPI/Rich, metadata-only selection. No hidden-score, pretraining-clean, or repository-transfer claim.",
   "promotion": "Eight-task screening cannot establish promotion. A promising gain triggers a separate larger independent confirmation; no leaderboard submission from this staging.",
-  "notebook_sha256": "3084399f5ff6bf45bc40bf773b347217747ef1c8b34f4d5e1d0b2146c7c98eef"
+  "notebook_sha256": "3084399f5ff6bf45bc40bf773b347217747ef1c8b34f4d5e1d0b2146c7c98eef",
+  "notebook_version": 6,
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-evidence-led-policy-pilot/log?scriptVersionId=362208215",
+  "baseline_resolved": 4,
+  "candidate_resolved": 3,
+  "reference_passes": 8,
+  "empty_passes": 0,
+  "result_record": "results/evidence-led-completed-2026-10-26.json"
 }
