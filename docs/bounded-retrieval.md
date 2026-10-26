@@ -36,3 +36,13 @@ The existing evidence-led prompt experiment remains separate; this helper is not
 The four-query project smoke ties on all four queries at k=6. Both methods retrieve every expected file, with no incomplete scans. No superiority or coding-score benefit is demonstrated. See `results/retrieval-control-smoke-2026-10-25.json`.
 
 Build metadata is now separate from the live run journal: the evidence-led notebook builder emits `build-protocol.json`; its tests write to temporary directories. Running tests must not reset `staged-run.json` or erase observed Kaggle status.
+
+## Competition snapshot diagnostic
+
+`scripts/run_snapshot_retrieval.py` freezes up to eight tasks per repository using metadata-only SHA-256 ordering and seed `gemma-snapshot-localization-v1-20261026`. It compares the same two ranking methods at k=6. Queries contain only the first 20,000 characters of `problem_statement`; hints and developer/test patches are not sent to retrieval. Distinct supported destination paths from developer patch headers are offline labels. Absent/new files count as misses; processing errors remain zeroes in the primary denominator. Tasks with no supported source label are counted separately.
+
+Snapshots are streamed one at a time. Only regular supported source files are copied to a temporary directory and indexed in a fresh Git repository; archived Git config, history, links and non-source assets are excluded. This is an archive-source projection, **not verified parity with the original tracked checkout**. The report records extracted bytes, unavailable labels and incomplete scans. A projection budget failure is an explicit error, not a truncated success. No source modules are imported or executed. No model or scorer runs.
+
+`python3 -m scripts.build_snapshot_retrieval_script` produces a self-contained Kaggle CPU Script and module/source hashes. Copy the complete Script text back from the editor and compare it exactly before running. Its output contains scalar metrics and hashed task IDs, not queries, patches or retrieved code. Timing excludes projection when reported as query latency; `total_seconds` includes it.
+
+This diagnostic deliberately measures localization, not whether an agent can formulate the same query, apply a correct edit, or pass tests. A ranking advantage would justify a separate SDK integration and full-envelope paired repair test, not automatic promotion.

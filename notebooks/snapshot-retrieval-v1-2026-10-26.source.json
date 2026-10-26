@@ -1,0 +1,13 @@
+{
+  "source_sha256": "194caf8638226aed1031e19b2bbb4829cd57fd2dabc640f4723b2f6cb7d5a2cb",
+  "source_bytes": 25585,
+  "kernel_type": "script",
+  "accelerator": "None",
+  "module_sha256": {
+    "agent_tools/retrieve_context.py": "3055f1e4ecba943942b3198964360914dc95e020aa99a8e9818632d1ae49f182",
+    "scripts/evaluate_retrieval.py": "07948b2776191f8b9e06858b81e6ca1ade602818a007c505ad152c96b5bc17fb",
+    "scripts/run_snapshot_retrieval.py": "884f5a5307f026156f8a99aa6eb9cfe64de3c8fce09e1af7b7053b1e35188d9d"
+  },
+  "evaluation": "CPU file localization only; no model or repair runs.",
+  "required_check": "Copy the complete Script editor text and compare exactly before Save & Run."
+}
