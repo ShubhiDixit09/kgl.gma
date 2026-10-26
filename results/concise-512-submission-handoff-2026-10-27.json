@@ -1,0 +1,22 @@
+{
+  "status": "ready_for_user_final_submit_not_submitted",
+  "notebook": "shubhidixit06/gemma-concise-512-submission",
+  "version": 3,
+  "script_version_id": 362626831,
+  "output": "submission.zip",
+  "archive_sha256": "cd188aaa51942d506793b73ecf9c4eddac41043ff63769915dad079599616275",
+  "archive_bytes": 1871,
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "thinking_budget": 512,
+  "model_accuracy_claim": "No demonstrated leaderboard improvement yet",
+  "current_public_score": 0.15,
+  "packaging_run_seconds": 9.4,
+  "accelerator": "None",
+  "package_logs_hash_match": true,
+  "kaggle_submit_enabled": true,
+  "daily_slots_available": 1,
+  "description": "31B concise policy, 512-token thinking, 5-minute task budget; no adapters.",
+  "proof": "proofs/concise-512-submission-ready-2026-10-27.png",
+  "source_code_commit": "a6574b1f793859ad80f0ffab92fcf7f0cd162145",
+  "latest_implementation_commit": "ee6dcc6b145797a0dcb4cf2de5db8b6c0ff58759"
+}
