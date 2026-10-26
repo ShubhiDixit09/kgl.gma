@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "scope": "Isolated official wrapper-generator fixture test, not full SDK compilation or production sandbox execution.",
+  "sdk_source_sha256": "fa3267855239bf6951ddbd40671b5385c6f60962ee4fbd5b9ac04b51c53a9fc6",
+  "helper_sha256": "3055f1e4ecba943942b3198964360914dc95e020aa99a8e9818632d1ae49f182",
+  "generator_body_unchanged": true,
+  "signature_annotations_removed_only": true,
+  "repository_source_unchanged": true,
+  "cases": [
+    {
+      "absolute_root": true,
+      "exit_code": 0,
+      "fixture_found": true
+    },
+    {
+      "absolute_root": false,
+      "exit_code": 1,
+      "fixture_found": false
+    }
+  ],
+  "model_runs": 0,
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-skill-wrapper-smoke/log?scriptVersionId=362557904",
+  "verified_editor_source_sha256": "d9022f9755b453bd00b0419149305f5df4eacea55577181c8c26ed0473e23fe9",
+  "editor_readback_exact_match": true
+}

@@ -1,0 +1,38 @@
+import ast
+import hashlib
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+from scripts.build_evidence_led_notebook import assignment
+from scripts.build_retrieval_pair_notebook import CANDIDATE, SOURCE, build
+from scripts.build_verified_kaggle_script import convert
+
+
+class RetrievalPairNotebookTest(unittest.TestCase):
+    def receipt(self):
+        return {'status':'passed','model_requests':0,'actor_sha256':{
+            str(p.relative_to(CANDIDATE)):hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in CANDIDATE.rglob('*') if p.is_file()}}
+
+    def test_build_isolated_exact_candidate_and_frozen_exclusions(self):
+        before=SOURCE.read_bytes()
+        with tempfile.TemporaryDirectory() as folder:
+            target=Path(folder)/'pair.ipynb'
+            protocol=build(target=target,protocol_path=Path(folder)/'protocol.json',sdk_receipt=self.receipt())
+            nb=json.loads(target.read_text());source=''.join(nb['cells'][3]['source'])
+            payloads=assignment(source,'PAYLOADS')
+            self.assertEqual(len(payloads['baseline']),2)
+            self.assertEqual(len(payloads['candidate']),4)
+            self.assertEqual(len(assignment(source,'EXPOSED')),61)
+            self.assertIn('diagnostic_ids.update(ranked[:8])',source)
+            self.assertIn('destination.parent.mkdir(parents=True,exist_ok=True)',source)
+            self.assertEqual(protocol['status'],'staged_not_run')
+            compile(convert(nb),'<retrieval-pair>','exec')
+        self.assertEqual(SOURCE.read_bytes(),before)
+
+    def test_requires_successful_validation_of_exact_actor(self):
+        for receipt in [{'status':'failed','model_requests':0},
+                        {'status':'passed','model_requests':0,'actor_sha256':{}}]:
+            with self.assertRaises(ValueError):build(sdk_receipt=receipt)

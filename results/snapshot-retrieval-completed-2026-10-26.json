@@ -145,5 +145,8 @@
     "script_version_id": 362552190,
     "status": "invalid_for_ranking_comparison",
     "reason": "Parser assumed Git diff headers; all 25 tasks had no parsed labels. No ranking result was measured."
-  }
+  },
+  "verified_editor_source_sha256": "00ef6a0904af3d56d94daf5e06bdc7d50bb011a7d7ccc51bec31c84c8baada1a",
+  "verified_editor_source_bytes": 27059,
+  "editor_readback_exact_match": true
 }
