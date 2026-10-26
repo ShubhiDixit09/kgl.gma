@@ -1,0 +1,11 @@
+{
+  "scope": "Signed-in Kaggle Submissions page observation, not a development estimate",
+  "competition": "gemma-4-developer-agent",
+  "public_score": 0.15,
+  "status": "Succeeded",
+  "submission": "First 31B baseline. Five built-in tools, 5-minute budget, no LoRA.",
+  "notebook_version_id": 361863642,
+  "private_score": null,
+  "submission_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/submissions",
+  "new_submission_made": false
+}

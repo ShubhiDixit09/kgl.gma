@@ -1,10 +1,32 @@
 {
   "isolated_official_wrapper": "passed",
   "result": "results/retrieval-skill-wrapper-completed-2026-10-26.json",
-  "full_sdk_compile": "private_cpu_run_started",
+  "full_sdk_compile": "curated_no_deps_cpu_run_saved",
   "production_sandbox_binding": "not_validated",
   "repair_accuracy": "not_measured",
-  "full_sdk_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-skill-wrapper-smoke/log?scriptVersionId=362559976",
-  "verified_editor_source_sha256": "32b1bbcb4031e8826fe4e20f071f675ccf212337b2f4f23149e49aee5b8752b9",
-  "editor_readback_exact_match": true
+  "full_sdk_run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-skill-wrapper-smoke/log?scriptVersionId=362568917",
+  "verified_editor_source_sha256": "3b53d5b90a698a4a26222cff109549f9039b6182b3dcff35576295b61237c09b",
+  "editor_readback_exact_match": true,
+  "previous_attempt": {
+    "version": 2,
+    "script_version_id": 362559976,
+    "status": "Cancelled after 0 seconds",
+    "output_bytes_at_last_check": 0,
+    "stage": "Kaggle Starting; no code-execution result"
+  },
+  "replacement_source_sha256": "3b53d5b90a698a4a26222cff109549f9039b6182b3dcff35576295b61237c09b",
+  "replacement_editor_readback_exact_match": true,
+  "failed_diagnostic": {
+    "version": 3,
+    "script_version_id": 362563727,
+    "error": "Missing signal import in generated CPU diagnostic; failed before SDK checks",
+    "fix": "Generated source now imports os/signal; startup error-path execution test passes"
+  },
+  "dependency_resolution_failure": {
+    "version": 4,
+    "script_version_id": 362564934,
+    "stage": "offline_dependency_resolution",
+    "missing_optional_requirement": "google-cloud-bigquery-storage>=2",
+    "candidate_was_compiled": false
+  }
 }

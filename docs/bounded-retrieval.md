@@ -16,7 +16,7 @@ Defaults: 5,000 considered source paths, 32 MiB read, 512 KiB/file, 64 non-stop 
 
 ## Validation completed
 
-Six fixture-based retrieval tests cover symbol/caller/test retrieval, async/nested definitions, syntax errors, non-Python code, symlink/untracked exclusion, explicit budgets, deterministic ties, changed-source hashes and root/query validation. Two evaluator tests verify partial recall calculation and that expected file labels never enter the retrieval call.
+Fixture-based retrieval tests cover symbol/caller/test retrieval, async/nested definitions, syntax errors, non-Python code, symlink/untracked exclusion, explicit budgets, deterministic ties, changed-source hashes and root/query validation. Evaluator tests verify partial recall calculation and that expected file labels never enter the retrieval call. Additional tests cover archive projection, unified patch parsing, missing labels/error denominators, minimal skill packaging, generated diagnostic startup/error reporting and the fresh-pair validation gate. The current complete local suite passes 70 tests.
 
 A reproducible four-query smoke searches this project's current scripts/tests/helpers. It is an easy identifier lookup and latency check, not a repair benchmark. See `results/retrieval-project-smoke-2026-10-25.json`. No private task text, gold patches, model messages or Google Docs content is included.
 

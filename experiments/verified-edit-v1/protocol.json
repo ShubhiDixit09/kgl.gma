@@ -1,0 +1,19 @@
+{
+  "status": "staged_not_sdk_validated_not_measured_not_promoted",
+  "factor": "Optional verified line-edit skill and short usage appendix; no retrieval skill.",
+  "source": "Independent implementation informed by public failure reports; no copied implementation.",
+  "scope": "Python implementation editing only; not a general editor or proof of behavioral correctness.",
+  "baseline": "thinking-budget-pair-v1/thinking_512",
+  "files": {
+    "agent.yaml": "07318e6cc54f91613bad2f6bc016058a184ad3f3149f2336ed90ee2f041bb8b7",
+    "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+    "skills/verified-source-edit/SKILL.md": "64211bca7804491e13d771247df577024744709b5d8a10a4a5869eed66ecfdf0",
+    "skills/verified-source-edit/scripts/verified_line_edit.py": "44b80eb859157adbcb7e7049370d3ddbd4837dad256da2d61b8938beeedc21b6"
+  },
+  "gates": [
+    "Packaged CLI fixtures",
+    "Pinned SDK compile and executor fixture",
+    "Separate paired repair comparison with unchanged complete runtime envelope"
+  ],
+  "next": "Measure stale/no-op rejections, successful source mutations, repetition, resolution and total time."
+}
