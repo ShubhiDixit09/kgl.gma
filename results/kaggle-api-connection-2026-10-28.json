@@ -1,0 +1,36 @@
+{
+  "date_ist": "2026-10-28",
+  "status": "private_api_connection_created_authentication_pending",
+  "endpoint": "https://www.kaggle.com/mcp",
+  "protocol_version": "2025-03-26",
+  "server_info": {
+    "name": "Kaggle.Web",
+    "version": "1.0.0.0"
+  },
+  "tool_discovery_count": 76,
+  "read_only_unauthenticated_probe": {
+    "tool": "get_notebook_info",
+    "error": "Permission 'kernels.get' was denied"
+  },
+  "plugin_id": "plugins_6ae10e0219f481918435fb13497683ce",
+  "release_id": "pluginrel_6ae10e04aae4819184c727f87c1b1158",
+  "plugin_url": "https://chatgpt.com/plugins/plugins_6ae10e0219f481918435fb13497683ce",
+  "plugin_visibility": "PRIVATE",
+  "authentication_type": "api_key",
+  "header_scheme": "bearer",
+  "credential_values_in_package": false,
+  "authenticated_notebook_access_verified": false,
+  "notebook_import_completed": false,
+  "model_inference_started": false,
+  "competition_submission_made": false,
+  "file_import_attempt": {
+    "run_id": "6d18a5ce-2470-47e8-a9cb-eadc8f5db8fe",
+    "download_reported": true,
+    "native_file_picker_access": false,
+    "url_import_clean_source": false,
+    "clean_import_executed": false,
+    "new_draft_reported": true,
+    "new_draft_url": null,
+    "limitation": "Native file chooser unavailable to automation; URL import reported pulling damaged source. Do not repeat this route."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kaggle-workspace",
+  "version": "0.1.0",
+  "description": "Private connection to Kaggle official MCP tools for notebook and experiment workflows.",
+  "author": {
+    "name": "Shubhi Dixit"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Kaggle Workspace",
+        "shortDescription": "Manage Kaggle notebooks",
+        "longDescription": "Connect to Kaggle\u2019s official MCP service to read notebook metadata, manage notebook source and runs, inspect outputs and accelerator quota. Authentication is handled by the connection form. This private connection is not an official Kaggle-published ChatGPT plugin.",
+        "developerName": "Shubhi Dixit",
+        "capabilities": [],
+        "defaultPrompt": "Inspect my private Gemma notebook and its actual saved source and run outputs. Do not submit to competitions."
+      }
+    }
+  }
+}
