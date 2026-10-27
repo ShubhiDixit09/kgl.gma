@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-27",
+  "repo": "ShubhiDixit09/kgl.gma",
+  "source_commit": "1053d577665dc3ffe4ba44f222c28232b68b169e",
+  "status": "research_plan_completed_not_executed",
+  "last_verified_public_score": 0.15,
+  "latest_preflight_evidence": "User screenshot: nonempty code and Version 2 running; completion/output/hash not verified.",
+  "browser_access": "Rejected: missing originating browser context",
+  "research_scope": "Own scalar outcomes, official competition posts, research papers, public participant implementation reports, dataset cards. Not exhaustive internet coverage.",
+  "major_findings": [
+    "Organizer reports development repositories absent from hidden tests: add repository-disjoint confirmation.",
+    "Original audited actors: 11/48 empty patches; 33/48 at least295sec; associations are not causal diagnoses.",
+    "Existing two corrected policies have oracle union13/24 vs10/24 each; no executable selector demonstrated.",
+    "Newer organizer announcement supports smaller same-variant Gemma agents; no mixed-model submission.",
+    "Retrieval overhead, test-selection error and adapter runtime application must be measured rather than assumed."
+  ],
+  "order": [
+    "Recover actual preflight outputs",
+    "Run unchanged frozen retrieval eight-task contrast",
+    "Test next failure stage independently",
+    "Confirm on separately frozen external repositories",
+    "Only then controlled model/training variants if justified"
+  ],
+  "plan": "research/score-improvement-plan-2026-10-27.md",
+  "source_register_entries": 18,
+  "new_model_inference": false,
+  "new_training": false,
+  "new_competition_submission": false,
+  "predicted_score": null,
+  "guaranteed_score_improvement": false
+}
