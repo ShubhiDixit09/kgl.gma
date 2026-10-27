@@ -1,0 +1,15 @@
+{
+  "scope": "Authenticated TinyFish UI observation; not a development result",
+  "browser_run_id": "c5ca0f5b-8715-4a2c-9869-1034e2f918d1",
+  "account": "shubhidixit06",
+  "submission_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/submissions",
+  "submissions": [
+    {"notebook": "Gemma concise 512 submission", "script_version_id": 362626831, "status": "Notebook Running", "displayed_age": "8 hours ago", "public_score": null},
+    {"notebook": "Gemma research — pinned official smoke", "script_version_id": 361863642, "status": "Succeeded", "displayed_age": "2 days ago", "public_score": 0.15}
+  ],
+  "last_scored_public_result": 0.15,
+  "new_score_available": false,
+  "competition_submission_made_by_this_check": false,
+  "old_comparison_editor": {"session": "Draft Session Error", "inputs": "none observed", "accelerator": "CPU", "numeric_gpu_quota": null},
+  "next_action": "Create a clean private comparison copy, verify input artifacts on CPU, then launch only with adequate GPU resources."
+}

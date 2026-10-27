@@ -1,0 +1,8 @@
+{
+  "status": "built_not_run",
+  "source_sha256": "81537dcc8a4cc07b7c9e8fdce80b752ef89f050f3b258da2565a669edc3df707",
+  "source_bytes": 10620,
+  "accelerator": "None",
+  "gemma_inference_requests": 0,
+  "comparison_source_sha256": "679082267d5b45c10fd7f6f70e2b60fe917732450fb2867a3f8fdc8775f818ce"
+}

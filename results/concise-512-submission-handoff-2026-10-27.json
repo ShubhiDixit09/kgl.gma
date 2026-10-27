@@ -1,5 +1,5 @@
 {
-  "status": "user_authorized_submission_blocked_by_automation_wallet",
+  "status": "accepted_notebook_running",
   "notebook": "shubhidixit06/gemma-concise-512-submission",
   "version": 3,
   "script_version_id": 362626831,
@@ -21,11 +21,20 @@
   "latest_implementation_commit": "ee6dcc6b145797a0dcb4cf2de5db8b6c0ff58759",
   "kaggle_modal_cancelled": true,
   "user_instruction": "Submit the already tested concise 31B/512 package now; continue improvements separately for a later entry.",
-  "latest_submit_attempt": {
+  "historical_wallet_blocked_attempt": {
     "status": "not_started",
     "reason": "TinyFish reported insufficient wallet funds before opening the browser task. No submission action occurred.",
     "accepted": false,
     "new_score": null,
     "recommended_manual_action": "Open competition submissions on phone, select gemma-concise-512-submission Version3 (362626831), submission.zip, and click Submit if a daily slot is available."
+  },
+  "latest_verified_entry": {
+    "status": "Notebook Running",
+    "accepted": true,
+    "script_version_id": 362626831,
+    "new_score": null,
+    "displayed_age": "8 hours ago",
+    "observation_record": "results/live-kaggle-check-2026-10-27.json",
+    "browser_run_id": "c5ca0f5b-8715-4a2c-9869-1034e2f918d1"
   }
 }
