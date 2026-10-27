@@ -1,0 +1,13 @@
+{
+  "scope": "Browser transfer wrapper; exact frozen third cell is hash-verified before execution. Not a new agent or model experiment.",
+  "full_script_sha256": "31482707909db33ccfbef28cdb076c5b8c45377b04acde99d91561943f3c09d2",
+  "full_script_bytes": 110949,
+  "prefix_sha256": "7522df00c983a5c58d965078fe72f1915deb8f631564973c27e1e4e01328dc1f",
+  "first_cell_sha256": "d362890870bf6cdec920d1a09ed6eae4960a69eda3fbcfdf51e488982762644c",
+  "second_cell_sha256": "4fecd36b4c5f7c9763b06a6fbe1958661c0b5a5e777651aa2e1544d48604fe84",
+  "body_sha256": "7004775c683d17c65c1aa442c8d552987b696d58a603b9a25004eab3bcaf7ce9",
+  "body_bytes": 56430,
+  "tail_sha256": "e5b3eeeceec171263e379ec07dabbae95de6c1fcba4f89e1f34dd99e10ee5ab5",
+  "tail_bytes": 23641,
+  "status": "built_compile_checked_not_run"
+}

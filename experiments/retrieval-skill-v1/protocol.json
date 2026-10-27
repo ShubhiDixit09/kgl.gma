@@ -1,5 +1,5 @@
 {
-  "status": "staged_not_full_sdk_validated_not_promoted",
+  "status": "runtime_qualified_not_repair_evaluated_not_promoted",
   "baseline": "thinking-budget-pair-v1/thinking_512",
   "changed_factor": "Optional retrieval skill access and a short usage appendix.",
   "unchanged": "Base instruction, tools, model, generation settings and evaluation caps.",
@@ -8,13 +8,15 @@
     "agent.yaml": "cad5dceacc3cd4882e4a990656532a17fd00c0e68b4651b030b0221d7aa26e11",
     "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
     "skills/bounded-repo-context/SKILL.md": "29e35e11908c300e058e3565a0b3c10f757645e4068d00f3074bd6ffe4581729",
-    "skills/bounded-repo-context/scripts/retrieve_context.py": "3055f1e4ecba943942b3198964360914dc95e020aa99a8e9818632d1ae49f182"
+    "skills/bounded-repo-context/scripts/retrieve_context.py": "a606b955c3ff35077a7c8aa6ba8fa7fc97d5cecf1bbeccafbd95a9e6991c1a82"
   },
   "excluded": "Offline evaluator, labels, task manifest, gold/test patches, research and run records.",
   "next_gates": [
-    "Official SDK script-wrapper fixture smoke, including temporary cwd.",
-    "Full pinned SDK compile and sandbox execution.",
-    "Paired repair comparison in the same complete time envelope."
+    "Fresh eight-task budget-matched repair comparison; keep failed controls and errors in the planned denominator.",
+    "Independent larger confirmation if the initial comparison has a plausible net gain.",
+    "Exact submission packaging and official validator, followed by the user final Submit click."
   ],
-  "promotion": "No promotion or leaderboard submission based on localization metrics."
+  "promotion": "No promotion or leaderboard submission based on localization metrics.",
+  "runtime_evidence": "results/retrieval-harness-runtime-completed.json",
+  "runtime_scope": "Released runner, real tool registry, subprocess executor, scripted model, authored fixture and independent grader; no Gemma repair result or Docker parity."
 }

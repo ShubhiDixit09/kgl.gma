@@ -1,0 +1,30 @@
+{
+  "status": "built_bootstrap_verified_not_run",
+  "scope": "Transport only; no change to candidate, baseline, controls, task selection, generation or evaluation settings.",
+  "wrapper_sha256": "d0e7d50abb23930c685ed1aad6a1aea8c52e70cbf8f98fd946ebefd4e1897787",
+  "wrapper_bytes": 46809,
+  "core_sha256": "f796aecbd52997cad179e64bcd1ba2f50a71bc0e2648e0e6c031e098a78056b0",
+  "core_bytes": 81080,
+  "frozen_body_sha256": "7004775c683d17c65c1aa442c8d552987b696d58a603b9a25004eab3bcaf7ce9",
+  "source_pack_sha256": "2203f3b46d5ff718f8cf60886b968ca262b3d8261b3c453abe1507b7d7927a02",
+  "omitted_documentation": [
+    "data/official/HARNESS_README.md",
+    "research/agent-literature.md",
+    "research/frozen-screening-v2-findings.md"
+  ],
+  "retained_files_sha256": {
+    "data/pilots/tool-interface-v1/guided_edits/agent.yaml": "c4e10d1b381d55956e5ea0ef44579eeb0e5ff0706ee34bde7265bebb798083b0",
+    "data/pilots/tool-interface-v1/guided_edits/eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+    "data/pilots/tool-interface-v1/tools_only/agent.yaml": "638c30e6ccab275d5bc6185b92e48680118460b5e1fb821b0c6f73c6a117305a",
+    "data/pilots/tool-interface-v1/tools_only/eval_config.yaml": "0dcc4dcdbe0463e0ad3c26a2697d8e2a4ad04b866468b9bbd01e07240d666649",
+    "experiments/measured-smoke-2026-10-21/checkpoint_recovery_with_hygiene_gate.json": "1d8aee5b7d656dd8fefe5355d04bb7a284769a457c94bbcbc2001af99e0bcb91",
+    "experiments/measured-smoke-2026-10-21/manifest.json": "88a5cbcca9dd1fbd9b21d7e590e40dcaf3003d1c7d4162ec6b369942ac02fabe",
+    "experiments/tool-interface-pilot-v1.json": "925ad4203c22a7f0ae9aa89a347d0fdc7a99f592a51ee71c879823ba6010ec50",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/build_pilot.py": "a39bdbacad5f4b83fa9cf9135ea17107b2b5cbacbf95cd1417d2a56f08804f51",
+    "scripts/build_tool_interface_pilot.py": "4a684a26e650aeba54c9a1e5e7caf8f453dbed89604cb8d813f15e390430dba1",
+    "scripts/experiment_backup.py": "da605f9acef85434b7695ba0a94da1f5dfb3a1d545c3481356a0f9f39a905db8",
+    "scripts/kaggle_smoke.py": "32c22c501dd9407336e87dee0b33477dcebc292e0fc8ece959c727e4777a41be"
+  },
+  "bootstrap_files_verified": 12
+}
