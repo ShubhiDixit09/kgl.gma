@@ -47,24 +47,35 @@
   },
   "focused_retry": {
     "browser_run_id": "3116838b-e052-4f70-8166-5fa3e563498c",
-    "status": "saved_version_reported_receipt_unverified",
+    "status": "invalid_execution_saved_source_empty",
     "url": "https://www.kaggle.com/code/shubhidixit06/gemma-repair-inputs-cpu-check",
     "version_number": 1,
-    "script_version_id": null,
+    "script_version_id": 362902643,
     "reported_runtime_seconds": 18.5,
     "reported_run_status": "successful",
     "reported_output_files": 0,
     "receipt": null,
     "preflight_passed": false,
-    "warning": "A successful notebook badge with no diagnostic JSON does not establish that expected source executed. Inspect saved code and logs before GPU launch.",
+    "warning": "Read-only inspection disproved editor automation claim: saved source is empty. Successful badge reflects an empty notebook export, not preflight execution.",
     "privacy": "private",
     "accelerator": "None",
     "browser_duration_seconds": 612,
     "transport_sha256": "096f2e5d5718b2b6d0e0579249c724248e3beec579f98ca70d5c8e6c1ab53011",
-    "decoded_source_sha256": "81537dcc8a4cc07b7c9e8fdce80b752ef89f050f3b258da2565a669edc3df707"
+    "decoded_source_sha256": "81537dcc8a4cc07b7c9e8fdce80b752ef89f050f3b258da2565a669edc3df707",
+    "saved_code_cells": 1,
+    "saved_source_empty": true,
+    "application_stdout_present": false,
+    "preflight_executed": false
   },
   "read_only_inspection": {
     "browser_run_id": "6a6ba6ad-1d0b-4139-b198-e5f2b1e08896",
-    "status": "started"
-  }
+    "status": "completed",
+    "script_version_id": 362902643,
+    "saved_source_empty": true,
+    "application_output_present": false,
+    "output_files": 0,
+    "observed_log_python_path": "/usr/local/lib/python3.13/dist-packages",
+    "scope": "Authenticated saved-version UI and logs inspection. No edits or new execution."
+  },
+  "next_action": "Require verified nonempty saved source and exact input/runtime identity before any GPU comparison; repeated blind editor automation is not justified."
 }
