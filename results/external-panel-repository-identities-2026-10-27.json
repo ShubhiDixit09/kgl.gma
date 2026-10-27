@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-27",
+  "scope": "Public GitHub metadata, not benchmark content or exhaustive alias/fork detection",
+  "canonical_repositories": [
+    {
+      "canonical": "fastapi/fastapi",
+      "id": 160919119
+    },
+    {
+      "canonical": "Textualize/rich",
+      "id": 220809393
+    },
+    {
+      "canonical": "psf/requests",
+      "id": 1362490
+    }
+  ],
+  "redirects": [
+    {
+      "from": "tiangolo/fastapi",
+      "target_id": 160919119,
+      "to": "fastapi/fastapi"
+    },
+    {
+      "from": "willmcgugan/rich",
+      "target_id": 220809393,
+      "to": "textualize/rich"
+    },
+    {
+      "from": "requests/requests",
+      "target_id": 1362490,
+      "to": "psf/requests"
+    }
+  ],
+  "known_forks": [
+    {
+      "repo": "kennethreitz/requests",
+      "parent": "psf/requests",
+      "source": "psf/requests",
+      "fork": true,
+      "action": "exclude; do not relabel as upstream"
+    }
+  ],
+  "provenance_checks": [
+    "GET /repos/{old_owner}/{repo}: redirect numeric repository IDs",
+    "GET /repos/{canonical_owner}/{repo}: matching repository IDs",
+    "GET /repos/kennethreitz/requests: fork, parent and source fields"
+  ],
+  "exhaustive": false,
+  "hidden_repository_disjointness_proven": false
+}

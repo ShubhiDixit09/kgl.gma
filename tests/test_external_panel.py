@@ -23,7 +23,9 @@ class ExternalPanelTests(unittest.TestCase):
 
     def test_public_repository_alias_case_cannot_enter_panel(self):
         public = [{'instance_id': 'public'+str(i), 'repo': r} for i, r in enumerate(
-                  ['FASTAPI/FastAPI', 'Textualize/Rich', 'PSF/Requests', 'Encode/HTTPX'])]
+                  ['FASTAPI/FastAPI', 'Textualize/Rich', 'PSF/Requests', 'Encode/HTTPX',
+                   'Tiangolo/FastAPI', 'willmcgugan/rich', 'requests/requests',
+                   'kennethreitz/requests'])]
         result = freeze_external(self.rows + public, [], [])
         self.assertFalse(set(result['selected_task_ids']) & {r['instance_id'] for r in public})
 

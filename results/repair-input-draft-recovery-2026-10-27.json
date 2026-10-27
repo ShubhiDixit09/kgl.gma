@@ -1,0 +1,24 @@
+{
+  "status": "draft_source_restored",
+  "restoration_browser_run_id": "8d23a75b-02bc-46c3-9ab7-7dd8ab2b8300",
+  "restored_from_script_version_id": 362918773,
+  "method": "File > Version History > Version2 > Revert to version",
+  "cell_count": 1,
+  "reported_source_lines": 132,
+  "first_line": "\"\"\"Read-only CPU preflight for the frozen Kaggle repair comparison.",
+  "last_statement": "if receipt['status'] != 'passed': raise RuntimeError('Repair inputs incomplete; do not launch GPU run')",
+  "saved_source_sha256_verified": false,
+  "draft_saved": true,
+  "visibility": "private",
+  "accelerator": "None",
+  "preserved_inputs": [
+    "competition",
+    "metric/gemma-4-developer-agent-wheelhouse"
+  ],
+  "model_attached": false,
+  "calibration_output_attached": false,
+  "attachment_verification_scope": "Visible draft settings only; no new diagnostic run yet",
+  "remaining_attachment_browser_run_id": "ec625da5-e09c-428e-8fc5-0b70f7416fe1",
+  "gpu_run_started": false,
+  "competition_submission_made": false
+}

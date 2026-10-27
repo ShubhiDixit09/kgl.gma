@@ -13,12 +13,19 @@ from scripts.freeze_confirmation_panel import canonical, freeze
 
 PUBLIC_DEVELOPMENT_REPOSITORIES = frozenset((
     'fastapi/fastapi', 'textualize/rich', 'psf/requests', 'encode/httpx'))
+# Verified against GitHub repository IDs on 2026-10-27. A known fork is excluded
+# separately: it is not relabeled as the canonical upstream repository.
+KNOWN_REDIRECTS = {'tiangolo/fastapi': 'fastapi/fastapi',
+                   'willmcgugan/rich': 'textualize/rich',
+                   'requests/requests': 'psf/requests'}
+KNOWN_DEVELOPMENT_FORKS = frozenset(('kennethreitz/requests',))
 
 
 def repository(value):
     if not isinstance(value, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', value):
         raise ValueError('Require explicit owner/repository metadata')
-    return value.lower()
+    normalized = value.lower()
+    return KNOWN_REDIRECTS.get(normalized, normalized)
 
 
 def freeze_external(metadata, excluded_repositories, exposed_ids, *, count=24,
@@ -29,7 +36,8 @@ def freeze_external(metadata, excluded_repositories, exposed_ids, *, count=24,
             raise ValueError('Panel size, repository minimum and cap must be positive integers')
     if count < min_repositories or not isinstance(seed, str) or not seed:
         raise ValueError('Panel must accommodate the repository minimum and have a seed')
-    blocked = PUBLIC_DEVELOPMENT_REPOSITORIES | {repository(r) for r in excluded_repositories}
+    blocked = (PUBLIC_DEVELOPMENT_REPOSITORIES | KNOWN_DEVELOPMENT_FORKS
+               | {repository(r) for r in excluded_repositories})
     exposed = set(exposed_ids)
     if any(not isinstance(t, str) or not t or t.strip() != t for t in exposed):
         raise ValueError('Exposure registry requires normalized task IDs')
