@@ -1,0 +1,20 @@
+{
+  "scope": "Authenticated notebook preparation; no repair measurement",
+  "browser_run_id": "4bce1de1-4678-416f-b8c3-45cd19220bff",
+  "status": "private_draft_prepared",
+  "account": "shubhidixit06",
+  "url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-retrieval-repair-comparison/edit",
+  "title": "Gemma private retrieval repair comparison",
+  "visibility": "private",
+  "accelerator": "None",
+  "inputs_observed": ["Gemma 4 competition", "Gemma 4 Developer Agent Wheelhouse", "Gemma 4 V2 models", "Gemma research pinned official smoke output", "Gemma isolated environment calibration output"],
+  "artifact_hash_verification": "pending CPU preflight; visible names are insufficient proof of mount identity",
+  "gpu_quota": {"warning": "almost out of quota", "remaining_hours": null},
+  "cpu_preflight_automation_run_id": "b9d65a9b-5617-4859-b2d4-25dd7f1e135d",
+  "cpu_preflight_status": "automation cancelled at user request to switch to direct Chrome; no completed receipt recovered",
+  "cancellation_time_utc": "2026-10-27T15:50:37.267Z",
+  "draft_source_integrity": "unverified after interrupted editor workflow; inspect exact contents before execution",
+  "direct_chrome_status": "originating browser context unavailable; user asked to open this chat in connected Chrome",
+  "gpu_comparison_started": false,
+  "competition_submission_made": false
+}
