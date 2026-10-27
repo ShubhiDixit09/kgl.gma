@@ -26,8 +26,14 @@ def build(*, target=TARGET, protocol_path=None, sdk_receipt=None, runtime_receip
     target=Path(target)
     protocol_path=Path(protocol_path) if protocol_path else ROOT/'experiments/retrieval-skill-v1/build-protocol.json'
     sdk_receipt=sdk_receipt if sdk_receipt is not None else json.loads(
-        (ROOT/'results/retrieval-sdk-compile-completed-2026-10-26.json').read_text())
-    if sdk_receipt.get('status')!='passed' or sdk_receipt.get('model_requests')!=0:
+        (ROOT/'results/retrieval-harness-runtime-completed.json').read_text())
+    # The full released runner compiles the actor before executing tools. Its
+    # scripted model makes requests, but consumes no Gemma inference. Preserve
+    # that distinction rather than relabelling scripted calls as zero requests.
+    runner_compile=(sdk_receipt.get('official_compiler_via_runner') is True and
+                    sdk_receipt.get('gemma_inference_requests')==0 and
+                    sdk_receipt.get('scripted_model_turns',0)>0)
+    if sdk_receipt.get('status')!='passed' or not (runner_compile or sdk_receipt.get('model_requests')==0):
         raise ValueError('Real pinned SDK compile and fixture execution must pass first')
     notebook=json.loads(SOURCE.read_text())
     codes=[text(c) for c in notebook['cells'] if c['cell_type']=='code']
@@ -50,9 +56,8 @@ def build(*, target=TARGET, protocol_path=None, sdk_receipt=None, runtime_receip
     expected={p:hashlib.sha256(s.encode()).hexdigest() for p,s in payloads['candidate'].items()}
     if sdk_receipt.get('actor_sha256')!=expected:
         raise ValueError('SDK check does not cover the exact candidate files')
-    # Compiling with stub tools and a subprocess fixture checks the SDK API,
-    # but cannot establish real workspace paths, budget gates or patch capture.
-    # Do not emit a runnable GPU experiment until those transitions are tested.
+    # Stub compilation alone cannot establish real workspace paths, budget
+    # gates or patch capture. Require independent full-runner proof as well.
     if runtime_receipt is None:
         runtime_path=ROOT/'results/retrieval-harness-runtime-completed.json'
         runtime_receipt=json.loads(runtime_path.read_text()) if runtime_path.exists() else {}

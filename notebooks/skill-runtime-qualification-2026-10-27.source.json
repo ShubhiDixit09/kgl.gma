@@ -1,6 +1,6 @@
 {
-  "source_sha256": "f4f2dab0789da5e28e5434903bf87258e765ce28ab42d0af220efbf3026dbf30",
-  "source_bytes": 38555,
+  "source_sha256": "24cb0df27c54d133b52e6bc7d3f8222d74502373674c92f9d5e8f5fe6104e164",
+  "source_bytes": 40904,
   "accelerator": "None",
   "gemma_inference_requests": 0,
   "status": "built_not_run",
@@ -9,7 +9,7 @@
       "agent.yaml": "cad5dceacc3cd4882e4a990656532a17fd00c0e68b4651b030b0221d7aa26e11",
       "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
       "skills/bounded-repo-context/SKILL.md": "29e35e11908c300e058e3565a0b3c10f757645e4068d00f3074bd6ffe4581729",
-      "skills/bounded-repo-context/scripts/retrieve_context.py": "3055f1e4ecba943942b3198964360914dc95e020aa99a8e9818632d1ae49f182"
+      "skills/bounded-repo-context/scripts/retrieve_context.py": "a606b955c3ff35077a7c8aa6ba8fa7fc97d5cecf1bbeccafbd95a9e6991c1a82"
     },
     "verified_edit": {
       "agent.yaml": "07318e6cc54f91613bad2f6bc016058a184ad3f3149f2336ed90ee2f041bb8b7",

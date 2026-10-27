@@ -1,0 +1,36 @@
+{
+  "scope": "Released harness runner, real tools/executor and verifier on an authored synthetic fixture with a scripted model. Not Gemma repair accuracy or Docker parity.",
+  "status": "failed",
+  "gemma_inference_requests": 0,
+  "stage": "construct_authored_fixture",
+  "curated_wheels": [
+    {
+      "filename": "google_adk-1.36.1-py3-none-any.whl",
+      "sha256": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0"
+    },
+    {
+      "filename": "adk_submission-0.2.13-py3-none-any.whl",
+      "sha256": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d"
+    },
+    {
+      "filename": "google_genai-2.11.0-py3-none-any.whl",
+      "sha256": "5bc8186100e1d34d691fbe0cba392b7e04e98d286ca952323a6672d054accf95"
+    },
+    {
+      "filename": "adk_eval_core-0.1.0-py3-none-any.whl",
+      "sha256": "e614e1b2fe8d886a634871e4c57f9887e1cc66e8c27300f8503a43c6e3ca82f3"
+    },
+    {
+      "filename": "swegemma-0.2.11-py3-none-any.whl",
+      "sha256": "9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3"
+    }
+  ],
+  "dependency_plan": {
+    "packages": 5,
+    "wheel_bytes": 4138151,
+    "offline_only": true
+  },
+  "error_type": "AttributeError",
+  "error_message": "type object 'Task' has no attribute 'model_fields'",
+  "kaggle_script_version_id": 362630865
+}

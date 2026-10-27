@@ -61,8 +61,12 @@ def retrieve(root, query, *, top_k=6, max_output_chars=16000, max_files=5000,
         raise ValueError('Query needs at least one non-stop identifier')
     root = Path(root).resolve(strict=True)
     started = time.monotonic()
-    listing = subprocess.run(['git', '-C', str(root), 'ls-files', '-z', '--cached'],
-                             capture_output=True, check=True, timeout=10).stdout
+    try:
+        listing = subprocess.run(['git', '-C', str(root), 'ls-files', '-z', '--cached'],
+                                 capture_output=True, check=True, timeout=10).stdout
+    except subprocess.CalledProcessError as exc:
+        detail=exc.stderr.decode('utf-8',errors='replace')[-600:] if isinstance(exc.stderr,bytes) else str(exc.stderr or '')[-600:]
+        raise ValueError('Tracked source listing failed; verify the observed repository root. '+detail) from exc
     # Refuse subdirectories: git paths must be relative to the declared root.
     prefix = subprocess.run(['git', '-C', str(root), 'rev-parse', '--show-prefix'],
                             capture_output=True, check=True, timeout=10).stdout.strip()

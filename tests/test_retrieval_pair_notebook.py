@@ -51,3 +51,17 @@ class RetrievalPairNotebookTest(unittest.TestCase):
                 build(target=target,protocol_path=Path(folder)/'protocol.json',
                       sdk_receipt=self.receipt(),runtime_receipt={})
             self.assertFalse(target.exists())
+
+    def test_full_runner_compilation_preserves_scripted_request_count(self):
+        receipt=self.receipt()
+        receipt.pop('model_requests')
+        receipt.update(official_compiler_via_runner=True,gemma_inference_requests=0,
+                       scripted_model_turns=7,sandbox_backend='subprocess')
+        receipt.update({k:True for k in ('official_tool_registry','official_sandbox_executor',
+                                       'skill_script_success','nonempty_patch','grader_passed')})
+        with tempfile.TemporaryDirectory() as folder:
+            protocol=build(target=Path(folder)/'pair.ipynb',
+                           protocol_path=Path(folder)/'protocol.json',
+                           sdk_receipt=receipt,runtime_receipt=receipt)
+            self.assertEqual(protocol['sdk_validation']['scripted_model_turns'],7)
+            self.assertNotIn('model_requests',protocol['sdk_validation'])

@@ -29,6 +29,10 @@ def build(*, target=None):
     source=source.replace('Real pinned SDK compile with stub repository tools and an uncalled model; real ADK script executor with a subprocess fixture. Not production harness binding or issue accuracy.',
         'Released harness runner, real tools/executor and verifier on an authored synthetic fixture with a scripted model. Not Gemma repair accuracy or Docker parity.')
     source=source.replace("signal.alarm(360)","signal.alarm(600)")
+    source=source.replace('Private CPU real-SDK configuration check; no model requests or issue evaluation.',
+                          'Private CPU harness qualification with a scripted model; no Gemma inference or issue-accuracy measurement.')
+    source=source.replace('CPU validation exceeded six-minute wall budget','CPU validation exceeded ten-minute wall budget')
+    source=source.replace('RETRIEVAL_REAL_SDK_STAGE','HARNESS_RUNTIME_STAGE')
     source=source.replace("'google_genai-*.whl')", "'google_genai-2.11.0-*.whl','adk_eval_core-0.1.0-*.whl','swegemma-0.2.11-*.whl')")
     body=(ROOT/'scripts/skill_runtime_fixture.py').read_text()
     source+='\n'.join('    '+line if line else '' for line in body.splitlines())+'\n'

@@ -9,6 +9,11 @@ from agent_tools.retrieve_context import retrieve
 
 
 class RetrievalTest(unittest.TestCase):
+    def test_non_repository_root_reports_git_diagnostic(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaisesRegex(ValueError,'Tracked source listing failed'):
+                retrieve(directory,'needle')
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)

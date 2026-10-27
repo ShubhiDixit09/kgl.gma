@@ -1,0 +1,7 @@
+{
+  "source_sha256": "679082267d5b45c10fd7f6f70e2b60fe917732450fb2867a3f8fdc8775f818ce",
+  "source_bytes": 143832,
+  "kernel_type": "script",
+  "entrypoint": "asyncio.run(run_probe(...))",
+  "required_remote_check": "Read the saved Script DOM code text and compare exact source digest before Save & Run All. A JSON object beginning with metadata/cells is invalid Python experiment source."
+}

@@ -1,0 +1,107 @@
+{
+  "scope": "Released harness runner, real tools/executor and verifier on an authored synthetic fixture with a scripted model. Not Gemma repair accuracy or Docker parity.",
+  "status": "passed",
+  "gemma_inference_requests": 0,
+  "stage": "qualify_verified_edit",
+  "curated_wheels": [
+    {
+      "filename": "google_adk-1.36.1-py3-none-any.whl",
+      "sha256": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0"
+    },
+    {
+      "filename": "adk_submission-0.2.13-py3-none-any.whl",
+      "sha256": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d"
+    },
+    {
+      "filename": "google_genai-2.11.0-py3-none-any.whl",
+      "sha256": "5bc8186100e1d34d691fbe0cba392b7e04e98d286ca952323a6672d054accf95"
+    },
+    {
+      "filename": "adk_eval_core-0.1.0-py3-none-any.whl",
+      "sha256": "e614e1b2fe8d886a634871e4c57f9887e1cc66e8c27300f8503a43c6e3ca82f3"
+    },
+    {
+      "filename": "swegemma-0.2.11-py3-none-any.whl",
+      "sha256": "9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3"
+    }
+  ],
+  "dependency_plan": {
+    "packages": 5,
+    "wheel_bytes": 4138151,
+    "offline_only": true
+  },
+  "task_constructor_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement",
+    "patch",
+    "test_patch",
+    "hints_text",
+    "created_at",
+    "FAIL_TO_PASS",
+    "PASS_TO_PASS",
+    "environment_setup_commit"
+  ],
+  "task_required_fields": [
+    "instance_id",
+    "repo",
+    "base_commit",
+    "problem_statement"
+  ],
+  "fixture_snapshot_has_git": true,
+  "sandbox_backend": "subprocess",
+  "empty_control": {
+    "resolved": false,
+    "exit_code": 1,
+    "error": null
+  },
+  "actors": {
+    "retrieval": {
+      "actor_sha256": {
+        "agent.yaml": "cad5dceacc3cd4882e4a990656532a17fd00c0e68b4651b030b0221d7aa26e11",
+        "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+        "skills/bounded-repo-context/SKILL.md": "29e35e11908c300e058e3565a0b3c10f757645e4068d00f3074bd6ffe4581729",
+        "skills/bounded-repo-context/scripts/retrieve_context.py": "a606b955c3ff35077a7c8aa6ba8fa7fc97d5cecf1bbeccafbd95a9e6991c1a82"
+      },
+      "scripted_model_turns": 7,
+      "skill_script_success": true,
+      "observed_absolute_root": true,
+      "verified_edit_applied": null,
+      "official_tool_registry": true,
+      "official_sandbox_executor": true,
+      "nonempty_patch": true,
+      "patch_sha256": "bbc907adac2dca70b00927eb231d913e6302f9d49cea137fc40d0234a32c1385",
+      "agent_error": null,
+      "sandbox_backend": "subprocess",
+      "status": "passed",
+      "grader_passed": true,
+      "grader_exit_code": 0
+    },
+    "verified_edit": {
+      "actor_sha256": {
+        "agent.yaml": "07318e6cc54f91613bad2f6bc016058a184ad3f3149f2336ed90ee2f041bb8b7",
+        "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00",
+        "skills/verified-source-edit/SKILL.md": "64211bca7804491e13d771247df577024744709b5d8a10a4a5869eed66ecfdf0",
+        "skills/verified-source-edit/scripts/verified_line_edit.py": "199a0470ce7cfeacae5ee3e1cf6f266cf36288ad9a20e5e28aa791611c1bba7f"
+      },
+      "scripted_model_turns": 7,
+      "skill_script_success": true,
+      "observed_absolute_root": true,
+      "verified_edit_applied": true,
+      "official_tool_registry": true,
+      "official_sandbox_executor": true,
+      "nonempty_patch": true,
+      "patch_sha256": "bbc907adac2dca70b00927eb231d913e6302f9d49cea137fc40d0234a32c1385",
+      "agent_error": null,
+      "sandbox_backend": "subprocess",
+      "status": "passed",
+      "grader_passed": true,
+      "grader_exit_code": 0
+    }
+  },
+  "fixture_only": true,
+  "docker_parity": false,
+  "kaggle_version_id": 362633773,
+  "kaggle_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-harness-binding-probe?scriptVersionId=362633773"
+}

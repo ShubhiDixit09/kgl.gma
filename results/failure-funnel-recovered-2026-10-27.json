@@ -1,0 +1,41 @@
+{
+  "status": "partial_scalar_recovery",
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/gemma-private-failure-funnel/output?scriptVersionId=362624934",
+  "kaggle_runtime_seconds": 17.3,
+  "scope": "Original V3 actor traces joined to corrected V4 grading of unchanged patches. Associations are not causal diagnoses. No new agent repairs generated.",
+  "planned_actors": 48,
+  "traces_observed": 48,
+  "missing_or_invalid_traces": 0,
+  "by_arm": {
+    "verbose": {
+      "planned": 24, "resolved": 10, "nonempty_patches": 18,
+      "calls": {"edit_file": 65, "get_status": 31, "read_file": 217, "run_command": 368, "submit_patch": 123},
+      "edit_intent_calls": 69, "explicit_tool_errors": 71,
+      "successful_submit_replies": 123, "test_command_intent_calls": 31,
+      "unambiguous_structured_replies": 804,
+      "repeated_identical_nonstatus_calls": 67, "explicit_edit_errors": 3,
+      "associations": {
+        "explicit_edit_failure_observed": {"present": {"actors": 2, "resolved": 0, "nonempty_patches": 2}, "absent": {"actors": 22, "resolved": 10, "nonempty_patches": 16}},
+        "no_edit_intent_observed": {"present": {"actors": 7, "resolved": 0, "nonempty_patches": 1}, "absent": {"actors": 17, "resolved": 10, "nonempty_patches": 17}}
+      }
+    },
+    "concise": {
+      "planned": 24, "resolved": 10, "nonempty_patches": 19,
+      "calls": {"edit_file": 103, "get_status": 3, "read_file": 219, "run_command": 320, "submit_patch": 47},
+      "edit_intent_calls": 104, "explicit_tool_errors": 63,
+      "successful_submit_replies": 47, "test_command_intent_calls": 29,
+      "unambiguous_structured_replies": 692,
+      "repeated_identical_nonstatus_calls": 90, "explicit_edit_errors": 16,
+      "associations": {
+        "explicit_edit_failure_observed": {"present": {"actors": 5, "resolved": 2, "nonempty_patches": 5}, "absent": {"actors": 19, "resolved": 8, "nonempty_patches": 14}},
+        "no_edit_intent_observed": {"present": {"actors": 6, "resolved": 0, "nonempty_patches": 2}, "absent": {"actors": 18, "resolved": 10, "nonempty_patches": 17}}
+      }
+    }
+  },
+  "recovery_limits": [
+    "The private output contains 48 rows and ten association classes. Only aggregate counts and two association classes have been recovered here.",
+    "All recovered association cells had zero unknown outcomes.",
+    "Regex-based edit/test intent is not changed-byte or semantic evidence: three runs without detected edit intent still had nonempty patches.",
+    "Wasted wall time, localization correctness and semantic failure causes are not inferable from these counts."
+  ]
+}
