@@ -39,8 +39,32 @@
   },
   "recovery": {
     "browser_run_id": "9c8ef3f2-36e3-4947-b276-6ee6658efc13",
-    "status": "automation_started",
+    "status": "automation_failed_provider_internal_error",
     "action": "Create a new private CPU diagnostic notebook without forking the broken draft; execute exact input preflight.",
-    "notebook_url": null
+    "notebook_url": null,
+    "error": "Something went wrong on our side while running this task.",
+    "duration_seconds": 335
+  },
+  "focused_retry": {
+    "browser_run_id": "3116838b-e052-4f70-8166-5fa3e563498c",
+    "status": "saved_version_reported_receipt_unverified",
+    "url": "https://www.kaggle.com/code/shubhidixit06/gemma-repair-inputs-cpu-check",
+    "version_number": 1,
+    "script_version_id": null,
+    "reported_runtime_seconds": 18.5,
+    "reported_run_status": "successful",
+    "reported_output_files": 0,
+    "receipt": null,
+    "preflight_passed": false,
+    "warning": "A successful notebook badge with no diagnostic JSON does not establish that expected source executed. Inspect saved code and logs before GPU launch.",
+    "privacy": "private",
+    "accelerator": "None",
+    "browser_duration_seconds": 612,
+    "transport_sha256": "096f2e5d5718b2b6d0e0579249c724248e3beec579f98ca70d5c8e6c1ab53011",
+    "decoded_source_sha256": "81537dcc8a4cc07b7c9e8fdce80b752ef89f050f3b258da2565a669edc3df707"
+  },
+  "read_only_inspection": {
+    "browser_run_id": "6a6ba6ad-1d0b-4139-b198-e5f2b1e08896",
+    "status": "started"
   }
 }
