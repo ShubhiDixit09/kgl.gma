@@ -11,10 +11,18 @@
   },
   "compact_import": {
     "browser_run_id": "9b1447ed-3676-4220-bce7-759b80a65ee3",
-    "status": "browser_task_started_kaggle_launch_not_yet_confirmed",
+    "status": "completed_without_kaggle_launch",
     "wrapper_sha256": "d0e7d50abb23930c685ed1aad6a1aea8c52e70cbf8f98fd946ebefd4e1897787",
-    "core_sha256": "f796aecbd52997cad179e64bcd1ba2f50a71bc0e2648e0e6c031e098a78056b0"
+    "core_sha256": "f796aecbd52997cad179e64bcd1ba2f50a71bc0e2648e0e6c031e098a78056b0",
+    "confirmed_blockers": [
+      "Browser automation could not reliably replace/delete notebook code cells.",
+      "Browser automation search could not locate/attach the required calibration notebook output. This does not prove the saved resource is absent."
+    ],
+    "tool_hash_diagnosis": "The browser agent confused the outer wrapper SHA256 d0e7d50abb23930c685ed1aad6a1aea8c52e70cbf8f98fd946ebefd4e1897787 with the decoded experiment SHA256 f796aecbd52997cad179e64bcd1ba2f50a71bc0e2648e0e6c031e098a78056b0. Different wrapper/core hashes are expected. Local compile, decode and bootstrap verification passed; no byte mismatch was demonstrated.",
+    "kaggle_version_id": null,
+    "gemma_inference_started": false
   },
   "competition_submission": "held_pending_measured_improvement; no new submission made",
-  "github_runtime_checkpoint": "5122868e779115eb76b31ec2da6e2332b2ccdfd6"
+  "github_runtime_checkpoint": "5122868e779115eb76b31ec2da6e2332b2ccdfd6",
+  "next_step": "Resume with a browser that can perform exact editor import and attach the saved calibration output. Do not wait for a nonexistent GPU benchmark or schedule a completion alert for it."
 }

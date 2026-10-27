@@ -1,0 +1,49 @@
+{
+  "scope": "Descriptive rates from the saved partial scalar recovery; no new trajectories, repairs or causal claims.",
+  "source_record": "results/failure-funnel-recovered-2026-10-27.json",
+  "planned_actors": 48,
+  "traces_observed": 48,
+  "resolved": 20,
+  "unresolved": 28,
+  "indicators": {
+    "no_edit_intent_observed": {
+      "present": {
+        "actors": 13,
+        "resolved": 0,
+        "nonempty_patches": 3
+      },
+      "absent": {
+        "actors": 35,
+        "resolved": 20,
+        "nonempty_patches": 34
+      },
+      "prevalence_fraction": 0.2708333333333333,
+      "resolved_fraction_present": 0.0,
+      "resolved_fraction_absent": 0.5714285714285714
+    },
+    "explicit_edit_failure_observed": {
+      "present": {
+        "actors": 7,
+        "resolved": 2,
+        "nonempty_patches": 7
+      },
+      "absent": {
+        "actors": 41,
+        "resolved": 18,
+        "nonempty_patches": 30
+      },
+      "prevalence_fraction": 0.14583333333333334,
+      "resolved_fraction_present": 0.2857142857142857,
+      "resolved_fraction_absent": 0.43902439024390244
+    }
+  },
+  "explicit_edit_error_calls": 19,
+  "no_detected_edit_intent_fraction_of_unresolved": 0.4642857142857143,
+  "limitations": [
+    "The private output contains 48 rows and ten association classes. Only aggregate counts and two association classes have been recovered here.",
+    "All recovered association cells had zero unknown outcomes.",
+    "Regex-based edit/test intent is not changed-byte or semantic evidence: three runs without detected edit intent still had nonempty patches.",
+    "Wasted wall time, localization correctness and semantic failure causes are not inferable from these counts."
+  ],
+  "decision": "Test retrieval against the same baseline first, then editing independently. Regex edit intent is not evidence of changed bytes; no indicator proves the cause of failure."
+}
