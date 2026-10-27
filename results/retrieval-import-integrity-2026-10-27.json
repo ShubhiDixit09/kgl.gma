@@ -1,0 +1,14 @@
+{
+  "status": "built_not_run",
+  "artifact": "notebooks/retrieval-skill-pair-v1-import-2026-10-27.ipynb",
+  "source_origin": "notebooks/retrieval-skill-pair-v1-2026-10-26.py at1053d577665dc3ffe4ba44f222c28232b68b169e",
+  "source_bytes": 143832,
+  "source_sha256": "679082267d5b45c10fd7f6f70e2b60fe917732450fb2867a3f8fdc8775f818ce",
+  "exact_source_hash_verified_locally": true,
+  "compiled": true,
+  "cell_count": 1,
+  "outputs": 0,
+  "execution_count": null,
+  "gemma_inference_started": false,
+  "scope": "File import transport only; no policy, budget, panel, model or environment changes. Runtime/source verification still required after Kaggle import."
+}
