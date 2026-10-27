@@ -74,3 +74,8 @@ class RepairInputPreflightTest(unittest.TestCase):
         self.assertNotIn('subprocess',source)
         self.assertNotIn('exec(compile',source)
         self.assertEqual(receipt['accelerator'],'None')
+        notebook=json.loads((Path(__file__).parents[1]/'notebooks/repair-input-preflight-2026-10-27.ipynb').read_text())
+        self.assertEqual(''.join(notebook['cells'][0]['source']),source)
+        self.assertEqual(notebook['metadata']['preflight_source_sha256'],receipt['source_sha256'])
+        self.assertEqual(notebook['cells'][0]['outputs'],[])
+        self.assertIsNone(notebook['cells'][0]['execution_count'])

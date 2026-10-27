@@ -1,12 +1,19 @@
 {
   "scope": "Editor integrity recovery, not repair accuracy",
   "browser_run_id": "ff4aef55-8cd0-459d-9a7f-87d1925dc8b7",
-  "status": "in_progress",
+  "status": "blocked_bulk_text_input_does_not_reach_codemirror",
   "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-repair-inputs-cpu-check/edit",
   "expected_marker": "GEMMA_EDITOR_WRITE_CHECK_20261027",
   "saved_source_verified": false,
   "artifact_recovered": false,
   "gpu_comparison_started": false,
   "local_verifier": "scripts/verify_notebook_execution.py",
-  "local_tests_passed": 94
+  "local_tests_passed": 94,
+  "saved_new_version": false,
+  "automation_steps": 47,
+  "automation_duration_seconds": 442,
+  "observed_behavior": "input_text_tool reports success without retained editor text; individual press_key_tool keystrokes appear. No complete source or marker retained.",
+  "import_alternative": "notebooks/repair-input-preflight-2026-10-27.ipynb",
+  "import_source_sha256": "81537dcc8a4cc07b7c9e8fdce80b752ef89f050f3b258da2565a669edc3df707",
+  "direct_chrome_status": "originating browser context unavailable"
 }

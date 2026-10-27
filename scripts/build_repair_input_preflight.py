@@ -24,6 +24,17 @@ def build():
     compile(source, '<repair-input-preflight>', 'exec')
     target = ROOT / 'notebooks/repair-input-preflight-2026-10-27.py'
     target.write_text(source)
+    # A file import avoids the unreliable browser text-entry path. This is a
+    # source artifact only; importing it must not be reported as execution.
+    notebook = {'nbformat': 4, 'nbformat_minor': 5,
+                'metadata': {'kernelspec': {'display_name': 'Python 3',
+                                           'language': 'python', 'name': 'python3'},
+                             'language_info': {'name': 'python'},
+                             'preflight_source_sha256': hashlib.sha256(source.encode()).hexdigest()},
+                'cells': [{'id': 'repair-input-check', 'cell_type': 'code',
+                           'metadata': {}, 'source': source.splitlines(keepends=True),
+                           'execution_count': None, 'outputs': []}]}
+    target.with_suffix('.ipynb').write_text(json.dumps(notebook, indent=2)+'\n')
     receipt = {'status': 'built_not_run', 'source_sha256': hashlib.sha256(source.encode()).hexdigest(),
                'source_bytes': len(source.encode()), 'accelerator': 'None', 'gemma_inference_requests': 0,
                'comparison_source_sha256': hashlib.sha256(frozen.read_bytes()).hexdigest()}
