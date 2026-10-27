@@ -1,0 +1,12 @@
+{
+  "scope": "Editor integrity recovery, not repair accuracy",
+  "browser_run_id": "ff4aef55-8cd0-459d-9a7f-87d1925dc8b7",
+  "status": "in_progress",
+  "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-repair-inputs-cpu-check/edit",
+  "expected_marker": "GEMMA_EDITOR_WRITE_CHECK_20261027",
+  "saved_source_verified": false,
+  "artifact_recovered": false,
+  "gpu_comparison_started": false,
+  "local_verifier": "scripts/verify_notebook_execution.py",
+  "local_tests_passed": 94
+}
