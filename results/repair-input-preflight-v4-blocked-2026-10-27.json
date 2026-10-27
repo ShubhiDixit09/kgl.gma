@@ -1,0 +1,37 @@
+{
+  "status": "blocked_source_integrity",
+  "latest_executed_version": 4,
+  "script_version_id": 362931076,
+  "runtime_seconds": 25.6,
+  "error": {
+    "file": "<tokenize>",
+    "line": 27,
+    "message": "unindent does not match any outer indentation level",
+    "code_snippet": "part = PurePosixPath( ame)",
+    "exception_type": "IndentationError"
+  },
+  "preflight_receipt_present": false,
+  "source_hash_verified": false,
+  "attachments_observed_in_sidebar": [
+    "competition",
+    "metric/gemma-4-developer-agent-wheelhouse",
+    "google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2",
+    "shubhidixit06/gemma-isolated-environment-calibration output"
+  ],
+  "artifact_hash_checks_after_attachment_changes": "not executed; syntax failure occurred first",
+  "controlled_rerun_browser_id": "83e4ea2d-eb91-483a-af12-a2ceb48581fb",
+  "source_mutation_policy": "Stop automated editing/restoration attempts: repeated UI restores did not produce the expected executable source.",
+  "clean_import": "notebooks/repair-input-preflight-clean-2026-10-27.ipynb",
+  "clean_import_source_sha256": "81537dcc8a4cc07b7c9e8fdce80b752ef89f050f3b258da2565a669edc3df707",
+  "clean_import_source_bytes": 10620,
+  "clean_import_compiled_locally": true,
+  "original_version2_receipt_record": "results/repair-input-preflight-v2-2026-10-27.json",
+  "intermediate_audit": {
+    "reported_version3_id": 362928669,
+    "receipt_accepted": false,
+    "reason": "Contradictory committed/draft state and reused V2 diagnostics; do not count as new execution."
+  },
+  "gpu_comparison_started": false,
+  "model_inference_started": false,
+  "competition_submission_made": false
+}

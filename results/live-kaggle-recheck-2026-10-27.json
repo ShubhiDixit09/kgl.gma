@@ -1,0 +1,26 @@
+{
+  "status": "authenticated_read_only_check",
+  "browser_run_id": "1e7819f1-1216-4861-9d75-b9ebb4a6e64a",
+  "entries": [
+    {
+      "title": "Gemma concise 512 submission",
+      "script_version_id": 362626831,
+      "status": "Notebook Running",
+      "public_score": null,
+      "displayed_age": "11h ago",
+      "elapsed_runtime_seconds": null
+    },
+    {
+      "title": "Gemma research — pinned official smoke",
+      "script_version_id": 361863642,
+      "status": "Succeeded",
+      "public_score": 0.15,
+      "displayed_age": "2d ago",
+      "elapsed_runtime_seconds": null
+    }
+  ],
+  "last_scored_public_result": 0.15,
+  "private_score": null,
+  "submission_made": false,
+  "scope": "Current displayed submission rows; relative ages are not elapsed runtime measurements. No rank or daily quota inferred."
+}
