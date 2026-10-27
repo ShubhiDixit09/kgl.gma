@@ -1,0 +1,62 @@
+{
+  "status": "completed_blocked_preflight",
+  "script_version_id": 362918773,
+  "version": 2,
+  "notebook_url": "https://www.kaggle.com/code/shubhidixit06/gemma-repair-inputs-cpu-check?scriptVersionId=362918773",
+  "browser_run_id": "6211a8e0-27cf-4966-bda6-a6604956039e",
+  "evidence": "Authenticated saved Version2 application stdout and traceback; code visibly nonempty.",
+  "saved_source_sha256_verified": false,
+  "output_artifact_recovered": false,
+  "reported_kernel_python": "3.13",
+  "runtime_seconds": 20,
+  "receipt": {
+    "status": "blocked",
+    "checks": [
+      {
+        "check": "python",
+        "passed": false,
+        "error_type": "ValueError",
+        "message": "Use Python 3.12 for pinned official binary wheels"
+      },
+      {
+        "check": "competition",
+        "passed": true,
+        "detail": {
+          "manifest_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+          "snapshot_contents_read": false
+        }
+      },
+      {
+        "check": "official_wheelhouse",
+        "passed": false,
+        "error_type": "ValueError",
+        "message": "Official wheelhouse missing required wheel prefixes: adk_submission-, swegemma-, adk_eval_core-, vllm-, torch-"
+      },
+      {
+        "check": "31b_model",
+        "passed": false,
+        "error_type": "FileNotFoundError",
+        "message": "[Errno 2] No such file or directory: '/kaggle/input/models/google/gemma-4/other/gemma-4-31b-it-qat-w4a16-ct/2/config.json'"
+      },
+      {
+        "check": "frozen_compatibility_wheels",
+        "passed": false,
+        "error_type": "FileNotFoundError",
+        "message": "[Errno 2] No such file or directory: '/kaggle/input/notebooks/shubhidixit06/gemma-isolated-environment-calibration/hash-locked-compatibility-repair/bundles/fastapi-missing-modules/asttokens-3.0.2-py3-none-any.whl'"
+      },
+      {
+        "check": "acquired_test_wheels",
+        "passed": false,
+        "error_type": "FileNotFoundError",
+        "message": "[Errno 2] No such file or directory: '/kaggle/input/notebooks/shubhidixit06/gemma-isolated-environment-calibration/calibration-additional-wheels/manifest.json'"
+      }
+    ],
+    "gemma_inference_requests": 0,
+    "model_loaded": false,
+    "scope": "CPU attachment and artifact checks only; not SDK execution, calibration, GPU quota or repair accuracy."
+  },
+  "traceback": "RuntimeError: Repair inputs incomplete; do not launch GPU run",
+  "gpu_run_started": false,
+  "competition_submission_made": false,
+  "input_repair_browser_run_id": "d1538009-05c6-4ce2-97c8-0095e88f9b45"
+}
