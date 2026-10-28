@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-28",
+  "scope": "Authenticated read-only Kaggle submissions observation",
+  "account": "shubhidixit06",
+  "competition": "gemma-4-developer-agent",
+  "browser_run_id": "ce6bd663-5cfc-4a6a-b0d9-ce2a0c7a278d",
+  "submission_url": "https://www.kaggle.com/competitions/gemma-4-developer-agent/submissions",
+  "entries": [
+    {
+      "script_version_id": 362626831,
+      "notebook": "gemma-concise-512-submission",
+      "version": 3,
+      "status": "Succeeded",
+      "public_score": 0.12,
+      "displayed_age": "1d ago"
+    },
+    {
+      "script_version_id": 361863642,
+      "notebook": "gemma-research-pinned-official-smoke",
+      "version": 19,
+      "status": "Succeeded",
+      "public_score": 0.15,
+      "displayed_age": "3d ago"
+    }
+  ],
+  "score_change": -0.03,
+  "best_observed_public_score": 0.15,
+  "private_score": null,
+  "rank": null,
+  "diagnosis": "Observed score regression. No per-task logs exposed in inspected submission detail. Succeeded does not rule out individual task timeouts, tool failures, or setup issues. Prompt and thinking budget changed together; neither is causally isolated. Sampling variation cannot be quantified from this aggregate alone.",
+  "artifact_size_claim": "Initial82KiB/69KiB report rejected. Dedicated Version3 audit sees submission.zip1.87kB and runtime marker1871bytes. What the original numbers represented remains unknown.",
+  "decision": "Do not promote concise512 on development results. Preserve original0.15 archive as best scored baseline. No submission/final-selection changes. Do not modify the frozen retrieval experiment after outcomes.",
+  "submission_made": false,
+  "final_selection_changed": false,
+  "privacy_changed": false,
+  "artifact_audit": {
+    "browser_run_id": "e85d1ac8-6810-49c9-9f6e-7b6f5e2685d4",
+    "script_version_id": 362626831,
+    "observed_output_size": "1.87 kB",
+    "logged_archive_bytes": 1871,
+    "logged_archive_sha256": "cd188aaa51942d506793b73ecf9c4eddac41043ff63769915dad079599616275",
+    "saved_source_model": "gemma-4-31b-it-qat-w4a16-ct",
+    "saved_source_thinking_budget": 512,
+    "logged_member_hashes": {
+      "agent.yaml": "8570833ba645b7a4c3415e92ec263ef7668aae005b89a16d8012bced07f5c17d",
+      "eval_config.yaml": "0ec2fff2b1375749006abeca9c0dbf886e34e519b4108d89d7bfe863d1465f00"
+    },
+    "independent_downloaded_archive_hash_verified": false,
+    "scope": "Saved source and application output inspected through authenticated browser. No actual ZIP download/hash independently inspected; automation's suggested CLI methods were not executed or accepted as evidence."
+  }
+}
