@@ -1,0 +1,29 @@
+{
+  "status": "completed_rejected",
+  "control_source": "reconstructed, byte-identical to archive hash printed by M1 V1 saved output",
+  "m1_version": 372658473,
+  "archives": {
+    "control-A.zip": {
+      "sha256": "6ff73d104725cc31deadd18787f3f55e5ce534889cec82387e3b280637d34887",
+      "members": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+        "prompts/system.md": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6"
+      }
+    },
+    "candidate-B.zip": {
+      "sha256": "31ea77379045d002cb0188b2134ce8d175385af6535bbe1b90e166c9ce69be37",
+      "members": {
+        "agent.yaml": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+        "configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+        "eval_config.yaml": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+        "prompts/system.md": "4544d41d80b8dbae9af0af31d41c63f99c4553c679435f6d815ae827e77a11e4"
+      }
+    }
+  },
+  "official_grader_tasks_completed": 24,
+  "model_inference_started": true,
+  "competition_submission_made": false,
+  "run_version": 375713857
+}

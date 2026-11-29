@@ -1,0 +1,437 @@
+[
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/models.py"
+    ],
+    "duration_seconds": 238.669184955,
+    "elapsed_setup_agent_seconds": 238.76913133199992,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 724,
+    "patch_sha256": "7aeb2fa04d17b0d05da92661e51e96856b489f14018f3b001d4bcf80ce4860f6",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_6644",
+    "test_exit_code": 0,
+    "tool_calls": 28
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/models.py"
+    ],
+    "duration_seconds": 255.75158885299993,
+    "elapsed_setup_agent_seconds": 255.8487101159999,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 499,
+    "patch_sha256": "e48a7479f850b7c0530c8ec7e6c66764b939e82ac1f83923cbfc7ac1ba2bbd7f",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_6644",
+    "test_exit_code": 0,
+    "tool_calls": 21
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/status_codes.py"
+    ],
+    "duration_seconds": 205.24680448800018,
+    "elapsed_setup_agent_seconds": 205.35275062300025,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 579,
+    "patch_sha256": "a2057aa2d0ea3a3d2086542e8393ada16d8a467a9ab2d5e879fa18d534778133",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_6592",
+    "test_exit_code": 0,
+    "tool_calls": 19
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/status_codes.py"
+    ],
+    "duration_seconds": 190.08777618199974,
+    "elapsed_setup_agent_seconds": 190.1965781580002,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 579,
+    "patch_sha256": "b43e59d37f9ef0610347c5bb9caa74fe01b22132f3beb2efe02770943b45c6e0",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_6592",
+    "test_exit_code": 0,
+    "tool_calls": 13
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/sessions.py"
+    ],
+    "duration_seconds": 596.2302436969999,
+    "elapsed_setup_agent_seconds": 596.3370080219997,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 536,
+    "patch_sha256": "2f6bfb726962d5c67dfdca6e15ff1efcdba31812f8586903e024254505c9497d",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_7328",
+    "test_exit_code": 0,
+    "tool_calls": 23
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/sessions.py"
+    ],
+    "duration_seconds": 596.5675566059999,
+    "elapsed_setup_agent_seconds": 596.6769860129998,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 885,
+    "patch_sha256": "1ce60a0fc7d81c90b1e668acd0fd8cf045a1018f664d39331128dd2ed2f3032c",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_7328",
+    "test_exit_code": 1,
+    "tool_calls": 24
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/utils.py"
+    ],
+    "duration_seconds": 81.55329013599976,
+    "elapsed_setup_agent_seconds": 81.65095772899986,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 692,
+    "patch_sha256": "f84805d4ceeff8a61256d72eae21a4a2ce610e0585e4a43f61d77730b8885826",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_7309",
+    "test_exit_code": 0,
+    "tool_calls": 12
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "src/requests/utils.py"
+    ],
+    "duration_seconds": 197.8784034209998,
+    "elapsed_setup_agent_seconds": 197.97440900699985,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 692,
+    "patch_sha256": "f84805d4ceeff8a61256d72eae21a4a2ce610e0585e4a43f61d77730b8885826",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "requests_7309",
+    "test_exit_code": 0,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "rich/file_proxy.py"
+    ],
+    "duration_seconds": 317.6171366330004,
+    "elapsed_setup_agent_seconds": 317.68358580999984,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 473,
+    "patch_sha256": "1263e56ba1c9caa697ed7622f2addc087f19d7ac20065ca0fadcd006d5358469",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_4077",
+    "test_exit_code": 0,
+    "tool_calls": 28
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "rich/file_proxy.py"
+    ],
+    "duration_seconds": 194.7654171109998,
+    "elapsed_setup_agent_seconds": 194.83202768400042,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 468,
+    "patch_sha256": "ae120482612f4372912e1467ca5f0a60c106e2e5c8618f53de689e8cdbe38475",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_4077",
+    "test_exit_code": 0,
+    "tool_calls": 19
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "rich/highlighter.py"
+    ],
+    "duration_seconds": 112.73380424300012,
+    "elapsed_setup_agent_seconds": 112.79742834099943,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 655,
+    "patch_sha256": "a9f9dcce3c6737e474127daef2158cf59f6af8f77e15f6fd8a57e282bd0faeb5",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_3067",
+    "test_exit_code": 0,
+    "tool_calls": 19
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "rich/highlighter.py"
+    ],
+    "duration_seconds": 295.1366985349996,
+    "elapsed_setup_agent_seconds": 295.2033329549995,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 655,
+    "patch_sha256": "a9f9dcce3c6737e474127daef2158cf59f6af8f77e15f6fd8a57e282bd0faeb5",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_3067",
+    "test_exit_code": 0,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [],
+    "duration_seconds": 483.3177003259998,
+    "elapsed_setup_agent_seconds": 483.3309732859998,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 0,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_4006",
+    "test_exit_code": -1,
+    "tool_calls": 8
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [],
+    "duration_seconds": 483.3500777529998,
+    "elapsed_setup_agent_seconds": 483.36334646499927,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 0,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_4006",
+    "test_exit_code": -1,
+    "tool_calls": 5
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "rich/console.py"
+    ],
+    "duration_seconds": 375.1810632399993,
+    "elapsed_setup_agent_seconds": 375.24753146699913,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 1064,
+    "patch_sha256": "af1692b557379fb764565f089079b4dd0dd99c7137c54fb950ff0484cfa4421c",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_3938",
+    "test_exit_code": 1,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [],
+    "duration_seconds": 334.63795996299996,
+    "elapsed_setup_agent_seconds": 334.7038465730002,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 0,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "rich_3938",
+    "test_exit_code": 1,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/params.py"
+    ],
+    "duration_seconds": 179.42165559399928,
+    "elapsed_setup_agent_seconds": 179.55253479600015,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 1352,
+    "patch_sha256": "5553642080fa3d69c9f478caf77e282cd57a56e8369d9424e0c42e9d177da51c",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_14372",
+    "test_exit_code": 0,
+    "tool_calls": 27
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/params.py"
+    ],
+    "duration_seconds": 187.15133562400024,
+    "elapsed_setup_agent_seconds": 187.28445027199996,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 653,
+    "patch_sha256": "221e908c4095785853eb143754e0b2ab2d12b12c5be111750905ac2f26b45ec7",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_14372",
+    "test_exit_code": 0,
+    "tool_calls": 28
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/_compat/v2.py"
+    ],
+    "duration_seconds": 421.61930425899936,
+    "elapsed_setup_agent_seconds": 421.7535271910001,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 967,
+    "patch_sha256": "aaaa728205035ad7f5bc75200c9347343d49d8e72dbcd3c7b82e862535cf823e",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_14246",
+    "test_exit_code": 1,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/_compat/v2.py"
+    ],
+    "duration_seconds": 495.80510140800016,
+    "elapsed_setup_agent_seconds": 495.937877329,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 1637,
+    "patch_sha256": "2362f08b9fc33a9a4b12e0dec57e773d7f4945d1a3b418ea3d70ac20779421d9",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_14246",
+    "test_exit_code": 1,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/sse.py"
+    ],
+    "duration_seconds": 167.26098911200006,
+    "elapsed_setup_agent_seconds": 167.41564745100004,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 1672,
+    "patch_sha256": "d1dce85b4da6c146c2bd489063c0a3a4a23e3617058a19ee3cb7432bfbf909fa",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_15588",
+    "test_exit_code": 1,
+    "tool_calls": 16
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/sse.py"
+    ],
+    "duration_seconds": 291.420369946999,
+    "elapsed_setup_agent_seconds": 291.5765912170009,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 641,
+    "patch_sha256": "f89da4bdf49657de5b5b4368442fc7fb8638f74613c0ca4608ef353ee92b9156",
+    "resolved": false,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_15588",
+    "test_exit_code": 2,
+    "tool_calls": 28
+  },
+  {
+    "arm": "candidate",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/dependencies/utils.py",
+      "repro.py",
+      "repro2.py",
+      "repro3.py",
+      "repro4.py",
+      "repro5.py",
+      "repro6.py",
+      "repro7.py"
+    ],
+    "duration_seconds": 426.3880283999988,
+    "elapsed_setup_agent_seconds": 426.5283752390005,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 7026,
+    "patch_sha256": "6ba97fcaa5171bf8cbc0ed3b2cb3931649881f5f6804208eb7710c18f235e93f",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_14794",
+    "test_exit_code": 0,
+    "tool_calls": 28
+  },
+  {
+    "arm": "baseline",
+    "calibrated": true,
+    "changed_paths": [
+      "fastapi/dependencies/utils.py",
+      "reproduce_issue.py"
+    ],
+    "duration_seconds": 292.6030436860001,
+    "elapsed_setup_agent_seconds": 292.7405630100002,
+    "execution_status": "completed",
+    "model": "gemma-4-31b-it-qat-w4a16-ct",
+    "patch_chars": 1948,
+    "patch_sha256": "6320d0ee80f2b5c6a62d824456ef54362d7bd5a938edf16d412e289abde081a7",
+    "resolved": true,
+    "scope": "operational_smoke_not_held_out_or_security_isolation_test",
+    "task_id": "fastapi_14794",
+    "test_exit_code": 0,
+    "tool_calls": 22
+  }
+]

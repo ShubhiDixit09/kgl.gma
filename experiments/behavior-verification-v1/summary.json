@@ -1,0 +1,39 @@
+{
+  "status": "completed_rejected",
+  "date_ist": "2026-11-29",
+  "run_version": 375713857,
+  "run_url": "https://www.kaggle.com/code/shubhidixit06/fork-of-gemma-isolated-environment-calibration/log?scriptVersionId=375713857",
+  "total_run_seconds": 8810.9,
+  "python": "3.12.13",
+  "hardware": "4 NVIDIA L4",
+  "model_startup_seconds": 371.468621859,
+  "calibrated_tasks": 12,
+  "actor_runs": 24,
+  "candidate_only_wins": [],
+  "baseline_only_wins": [
+    "requests_7328"
+  ],
+  "net_gain": -1,
+  "metrics": {
+    "baseline": {
+      "resolved": 8,
+      "mean_total_seconds": 315.72215779266656,
+      "max_total_seconds": 596.2302436969999,
+      "conservative_120_task_hours": 10.783095480218792
+    },
+    "candidate": {
+      "resolved": 7,
+      "mean_total_seconds": 302.644053388333,
+      "max_total_seconds": 596.5675566059999,
+      "conservative_120_task_hours": 10.354611676359525
+    }
+  },
+  "decision": "Reject candidate B. Accuracy gate requires at least two net additional solves across at least two repositories. No new competition submission.",
+  "limitations": [
+    "Previously exposed public development tasks. Subprocess replica, with no hidden Docker parity established.",
+    "duration_seconds and elapsed_setup_agent_seconds include grading. The latter field name is misleading. These values do not isolate setup plus agent time.",
+    "Conservative runtime extrapolation includes grading and is not an exact competition runtime estimate.",
+    "Both agents left reproduction scripts in the passing fastapi_14794 patch. Candidate added seven repro files.",
+    "Two initial attempts failed before inference due to script await syntax and Python 3.13; the completed run used the recovered pinned Python 3.12 image."
+  ]
+}
