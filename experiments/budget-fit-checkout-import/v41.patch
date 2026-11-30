@@ -1,0 +1,7 @@
+--- a/prompts/system.md
++++ b/prompts/system.md
+@@ -19,3 +19,4 @@
+ ### 3. Run Targeted Tests Only (Existing Tests May Be Broken)
+ - **Run ONLY Targeted Tests**: Run only the specific test file or test method directly verifying the bug or feature you modified (e.g. `pytest tests/test_target.py -k test_feature` or `python3 -m unittest tests.test_target`).
++- Run the targeted test from the checkout root with `python -m pytest` (or `python -m unittest`). For a package under `src/`, prefix that same command with `PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"` so the test imports the edited source. Use the existing verification call.
+ - **Be Aware That Existing Tests May Be Broken**: Many repositories contain pre-existing test breakages, missing test data fixtures (e.g. `/test_data`), or environment import errors unrelated to your task.
